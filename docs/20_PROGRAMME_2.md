@@ -573,6 +573,20 @@ metrics start 2021-12, so the sample cannot grow backwards) or on a
 second venue's OI (Bybit's is mirrored for funding only) — a new
 pre-registration, not a re-run.
 
+**25 November 2026, 07:15 Dubai — box disk maintenance, the top-up (`qr-box-disk-24nov`; fired 24 November, its first
+command was declined, then run on the owner's "full task"). Nothing run through the engine, nothing registered, the trial
+log untouched.** Before (24 Nov 11:49 UTC): 14 GB free on `/` (61% used), polymarket 6.9 GB, deribit 379 MB, surface
+65 MB; all four units active. The first rsync of the recording dropped its connection part-way (the verification caught
+the partial copy: 18 November failed and nothing was deleted); the retry finished clean on 25 November 03:00 UTC, both
+recordings mirrored (laptop 152 GB free before the copy). Kept on the box: 2026-11-20 → 2026-11-25. Deleted on the box:
+the seven day folders 2026-11-13 → 2026-11-19 (3.40 GB), each first checked against the laptop copy by file count, exact
+byte total and `gzip -t` of every hourly file; seven of seven passed. `catalogue.json`/`catalogue.jsonl`, deribit, the
+surface and every other `/root` service untouched; all four units active after. After: 17.8 GB free (14.4 GB before the
+deletion, decimal GB; `df -h` units 16.6 and 13.4), polymarket 4.2 GB. **Growth has doubled:** 753–863 MB a day over
+20–24 November (mean 814), against 362–374 over 16–19 November; cause not investigated. To the end of 30 November that is
+about 5 GB, so ~12–13 GB free against the 5 GB alert: the read is safe on disk. If the recorder keeps running at this
+rate with no further trim, the alert is reached around 9–10 December.
+
 **18 November 2026, 07:40 Dubai — box disk maintenance (the scheduled task `qr-box-disk-24nov`, approved 17 November
 and widened 18 November; it fired on the 18th). Nothing run through the engine, nothing registered, the trial log
 untouched.** Before: 9.9 GB free on `/` (73% used), `/root/pm/data/polymarket` 12 GB, deribit 340 MB, surface 55 MB;

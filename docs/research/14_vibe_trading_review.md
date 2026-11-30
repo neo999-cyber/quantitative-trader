@@ -72,6 +72,8 @@ Two small items for the engine, both $0 and neither touching a verdict:
    and nothing for the code. Adding the git commit and a dirty flag would have made the 12 November episode — a
    registered run on a branch without the QA fix — readable from the record itself.
 
+*Both built on 30 November 2026, after the v3 read: `docs/20`, dated entry.*
+
 Patterns to keep in mind, no action now:
 
 - Their scheduled briefs end in a strictly parsed `## Verdict` block, one line per symbol, and a malformed line is

@@ -573,6 +573,29 @@ metrics start 2021-12, so the sample cannot grow backwards) or on a
 second venue's OI (Bybit's is mirrored for funding only) — a new
 pre-registration, not a re-run.
 
+**30 November 2026 — the trial log locks its appends and records the code version (the two items from `docs/research/14`
+§4, approved 26 November, built after the v3 read as agreed, in the session the owner chose to continue).** Nothing run
+through the engine, nothing registered, no verdict touched; the real log was not written to (1,183 records, same bytes
+before and after, `qr trial verify` passes).
+
+- **The lock.** `TrialLog.append` holds an exclusive `flock` on the log from reading the head to the fsync of the new
+  record, so two processes can no longer chain onto the same head. Six processes writing 40 records each now leave one
+  chain of 240; on the old code the same test forks.
+- **The refusal.** Before it extends the chain an append verifies it, and raises `TrialLogCorrupt` — leaving the file
+  byte-for-byte as found — on an edited record, a deleted record, a line that is not JSON, or a last line with no
+  newline (a torn write). An instance that last wrote the file and finds it exactly as it left it (size, mtime, inode)
+  skips the walk, so a sweep's appends stay cheap; anything else is verified from the first record (1.4 MB today, a few
+  milliseconds). `verify()` now reports an unreadable line as corruption instead of a JSON error.
+- **The code version.** A `run` record carries `code: {commit, dirty}` beside `manifest_hash`. `dirty` is true when a
+  file under `qr/*.py`, `scripts/*.py` or `pyproject.toml` is modified or untracked — not the docs, the tests or
+  `.DS_Store`, or it would be true on every run. Both are null where there is no checkout; a record is never refused
+  for it. Records before seq 1183 have no `code` field and are not rewritten.
+- **The rule it retires.** "Never register or run while another session's `qr gates` is writing" was there because of
+  the race. The chain is now safe with two writers. What the lock does not do is order them: a memo must still be
+  registered before its run starts, and two runs at once still share the laptop.
+- `SealedTrialLog` is unchanged: it reads the head and writes nothing. Tests: `tests/qr_platform/test_trial_log.py`
+  (seven of the new ones fail on the old module). The box is unaffected — it does not have `qr` installed.
+
 **25 November 2026, 07:15 Dubai — box disk maintenance, the top-up (`qr-box-disk-24nov`; fired 24 November, its first
 command was declined, then run on the owner's "full task"). Nothing run through the engine, nothing registered, the trial
 log untouched.** Before (24 Nov 11:49 UTC): 14 GB free on `/` (61% used), polymarket 6.9 GB, deribit 379 MB, surface

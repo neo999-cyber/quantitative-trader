@@ -14,17 +14,34 @@ any line breaks every hash after it and `verify()` says where.
 
 The file is JSON Lines so it stays greppable and diffable, and appends stay
 cheap when the log has hundreds of thousands of variants in it.
+
+Two things the chain alone does not give, added 30 November 2026:
+
+- An append holds an exclusive lock on the file from reading the head to
+  writing the record, so two processes cannot both chain onto the same head,
+  and it refuses to extend a chain that does not verify. Before this, "never
+  run while another session is writing" was a rule people had to remember.
+- A `run` record carries the code it ran on (`code`: the git commit and
+  whether the engine or a script differed from it) beside `manifest_hash`,
+  which is the data it ran on.
 """
 from __future__ import annotations
 
+import functools
 import hashlib
 import json
 import os
 import socket
+import subprocess
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Iterator, Literal
+
+try:  # POSIX only; without it an append is unlocked, as it was before
+    import fcntl
+except ImportError:  # pragma: no cover - Windows
+    fcntl = None  # type: ignore[assignment]
 
 GENESIS = "0" * 64
 
@@ -61,6 +78,44 @@ def record_hash(body: dict[str, Any]) -> str:
 def content_hash(text: str) -> str:
     """Hash of a pre-registration document (or any other blob) we want stamped."""
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
+#: What counts as "the code" for a run record's dirty flag: the engine, the
+#: run scripts and the dependency pins. Not the docs, not the tests, and not
+#: the files Finder scatters about, or the flag would be true on every run.
+CODE_PATHS = ("qr/*.py", "scripts/*.py", "pyproject.toml")
+
+
+@functools.lru_cache(maxsize=None)
+def code_version(root: str | None = None) -> dict[str, Any]:
+    """The git commit the code is at, and whether it differs from that commit.
+
+    `dirty` is true when a tracked file under `CODE_PATHS` is modified or an
+    untracked one exists there: either way the commit alone does not say what
+    ran. Both values are None where there is no git checkout to ask (an
+    installed wheel, a box without git); a record must never fail to be
+    written because the code could not be identified.
+
+    Read once per process: the modules are imported by then, so a later edit
+    would not change what this process runs.
+    """
+    repo = Path(root) if root is not None else Path(__file__).resolve().parents[2]
+
+    def git(*args: str) -> str | None:
+        try:
+            out = subprocess.run(
+                ["git", "-C", str(repo), *args],
+                capture_output=True, text=True, timeout=15, check=False,
+            )
+        except (OSError, subprocess.SubprocessError):
+            return None
+        return out.stdout if out.returncode == 0 else None
+
+    commit = git("rev-parse", "HEAD")
+    if commit is None:
+        return {"commit": None, "dirty": None}
+    status = git("status", "--porcelain", "--untracked-files=all", "--", *CODE_PATHS)
+    return {"commit": commit.strip(), "dirty": None if status is None else bool(status.strip())}
 
 
 @dataclass(frozen=True)
@@ -110,6 +165,11 @@ class TrialLog:
 
     path: Path
     _agent: str = field(default="", repr=False)
+    #: (size, mtime_ns, inode, head hash, next seq) of the file as this
+    #: instance last left it after a verified append. If the file still looks
+    #: exactly like that, nobody has touched it and the next append need not
+    #: walk the chain again; anything else and it is verified from the start.
+    _trusted: tuple[int, int, int, str, int] | None = field(default=None, repr=False, compare=False)
 
     def __post_init__(self) -> None:
         self.path = Path(self.path)
@@ -199,21 +259,64 @@ class TrialLog:
     # ---------------------------------------------------------------- writing
 
     def append(self, kind: Kind, hypothesis_id: str, payload: dict[str, Any]) -> TrialRecord:
-        prev = self.head()
-        body = {
-            "seq": 0 if prev is None else prev.seq + 1,
-            "ts": datetime.now(timezone.utc).isoformat(timespec="microseconds"),
-            "kind": kind,
-            "hypothesis_id": hypothesis_id,
-            "payload": {**payload, "agent": self._agent},
-            "prev_hash": GENESIS if prev is None else prev.hash,
-        }
-        rec = TrialRecord(**body, hash=record_hash(body))
-        with self.path.open("a", encoding="utf-8") as fh:
-            fh.write(rec.to_json() + "\n")
-            fh.flush()
-            os.fsync(fh.fileno())
+        """Chain one record onto the head, under an exclusive lock.
+
+        Reading the head and writing the record that names it are one step
+        only if nothing else can write in between. Without the lock two
+        processes read the same head and both write `seq` n + 1 onto it; the
+        file then has a fork in it and every later `verify()` fails.
+
+        The chain is verified before it is extended. A log that does not
+        verify is evidence of an edit, a deletion or a torn write, and a new
+        record chained onto its last line would make the break look older
+        than the latest entry and bury it. The append raises instead and the
+        file is left exactly as it was found.
+        """
+        with self.path.open("ab") as fh:
+            if fcntl is not None:
+                fcntl.flock(fh.fileno(), fcntl.LOCK_EX)
+            try:
+                prev_hash, seq = self._verified_head(fh.fileno())
+                body = {
+                    "seq": seq,
+                    "ts": datetime.now(timezone.utc).isoformat(timespec="microseconds"),
+                    "kind": kind,
+                    "hypothesis_id": hypothesis_id,
+                    "payload": {**payload, "agent": self._agent},
+                    "prev_hash": prev_hash,
+                }
+                rec = TrialRecord(**body, hash=record_hash(body))
+                fh.write((rec.to_json() + "\n").encode("utf-8"))
+                fh.flush()
+                os.fsync(fh.fileno())
+                st = os.fstat(fh.fileno())
+                self._trusted = (st.st_size, st.st_mtime_ns, st.st_ino, rec.hash, rec.seq + 1)
+            finally:
+                if fcntl is not None:
+                    fcntl.flock(fh.fileno(), fcntl.LOCK_UN)
         return rec
+
+    def _verified_head(self, fd: int) -> tuple[str, int]:
+        """The hash to chain onto and the next `seq`, from a chain known to verify.
+
+        Called with the lock held. If the file is byte-for-byte where this
+        instance left it, its own last record is the head. Otherwise someone
+        else has written (or edited) and the whole chain is walked.
+        """
+        st = os.fstat(fd)
+        if self._trusted is not None and self._trusted[:3] == (st.st_size, st.st_mtime_ns, st.st_ino):
+            return self._trusted[3], self._trusted[4]
+        self._trusted = None
+        if st.st_size:
+            with self.path.open("rb") as rd:
+                rd.seek(-1, os.SEEK_END)
+                if rd.read(1) != b"\n":
+                    raise TrialLogCorrupt(
+                        "the last record is not terminated by a newline (a torn write?); "
+                        "refusing to append onto it"
+                    )
+        _, prev_hash, next_seq = self._walk()
+        return prev_hash, next_seq
 
     def prereg(self, hypothesis_id: str, doc: str, **extra: Any) -> TrialRecord:
         """Gate 0: stamp the pre-registration document before any run touches data."""
@@ -299,6 +402,7 @@ class TrialLog:
                 "metrics": metrics or {},
                 "variants": int(variants),
                 "manifest_hash": manifest_hash,
+                "code": code_version(),
                 **extra,
             },
         )
@@ -363,20 +467,34 @@ class TrialLog:
 
     def verify(self) -> int:
         """Walk the chain. Returns the number of records; raises on any break."""
+        return self._walk()[0]
+
+    def _walk(self) -> tuple[int, str, int]:
+        """(records, hash of the last one, the next seq); raises on any break."""
         prev_hash, expected_seq = GENESIS, 0
         count = 0
-        for rec in self:
-            if rec.seq != expected_seq:
-                raise TrialLogCorrupt(f"record {count}: seq {rec.seq}, expected {expected_seq}")
-            if rec.prev_hash != prev_hash:
-                raise TrialLogCorrupt(
-                    f"record {rec.seq}: prev_hash {rec.prev_hash[:12]}…, expected {prev_hash[:12]}…"
-                )
-            if record_hash(rec.body()) != rec.hash:
-                raise TrialLogCorrupt(f"record {rec.seq}: contents do not match its hash (edited)")
-            prev_hash, expected_seq = rec.hash, rec.seq + 1
-            count += 1
-        return count
+        if not self.path.exists():
+            return count, prev_hash, expected_seq
+        with self.path.open("r", encoding="utf-8") as fh:
+            for line in fh:
+                line = line.strip()
+                if not line:
+                    continue
+                try:
+                    rec = TrialRecord.from_json(line)
+                except ValueError as exc:  # not JSON at all: a torn or hand-edited line
+                    raise TrialLogCorrupt(f"record {count}: not a readable record ({exc})") from exc
+                if rec.seq != expected_seq:
+                    raise TrialLogCorrupt(f"record {count}: seq {rec.seq}, expected {expected_seq}")
+                if rec.prev_hash != prev_hash:
+                    raise TrialLogCorrupt(
+                        f"record {rec.seq}: prev_hash {rec.prev_hash[:12]}…, expected {prev_hash[:12]}…"
+                    )
+                if record_hash(rec.body()) != rec.hash:
+                    raise TrialLogCorrupt(f"record {rec.seq}: contents do not match its hash (edited)")
+                prev_hash, expected_seq = rec.hash, rec.seq + 1
+                count += 1
+        return count, prev_hash, expected_seq
 
 
 @dataclass

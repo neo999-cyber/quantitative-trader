@@ -6,6 +6,9 @@ and `reports/p3/`, and the dated log in `docs/31` §7–§22. This is the report
 "P3-A verdict, P3-B measurement, the ladder with its number, Launchpool's first measured events, and the
 maker-fill result". It arrives a day late because the registered read waited for the owner's word.*
 
+**Addendum, 30 November 2026 — §9: the deferred v3 read ran on 50 clusters and FAILED in-sample. The wedge
+family is closed; every programme is now closed.**
+
 ## 1. The answer
 
 Programme 3 asked for four things by 31 October (`docs/31` §4): a registered verdict on the one
@@ -22,7 +25,7 @@ one measured structural, small-size-advantaged income or its refutation. What it
    13–30 October as registered): **23 asset × settlement-date clusters with a fill at k = 5 against the memo's
    minimum of 30**, so by its own rule it is **deferred to 30 November with the window extended to 29 November**
    (notes 1046, 1048, 1049). What the run showed is in §2; it is disclosed because it was seen, and it is not a
-   verdict.
+   verdict. **30 November: the deferred read ran on 50 clusters and FAILED (§9).**
 2. **The maker cost is measured, and it is the programme's one unambiguous positive deliverable.** Stage 0 on
    the mirrored tape (Binance 15-minute fill 96.3%, median mark 0.92 bps; 1 October) and stage 1 live on the
    owner's account (`docs/33`: 1,169 post-only orders over ten sessions, 94.2% filled within 15 minutes,
@@ -47,7 +50,7 @@ one measured structural, small-size-advantaged income or its refutation. What it
    happen.
 
 **Programme 3's counter is four of four:** one fail (v1), one fail (P3-C, below), one deferred by construction
-(v2), one deferred by sample (v3, decided 30 November). Nothing passed, nothing is sized, no money moved, no
+(v2), one deferred by sample (v3, decided 30 November — **failed**, §9). Nothing passed, nothing is sized, no money moved, no
 live order was placed outside stage 1's $25 mandate. Programme 2 stands at twelve for twelve; Programme 4 at
 two fails and one parked.
 
@@ -106,7 +109,7 @@ tenor-matched surface.
 |---|---|---|---|---|
 | P3-A v1 `p3_threshold_wedge_v1` | 21 Sep | seq 933 | **FAIL** | 2.6 pt vs 3; t 2.0 vs 3; DSR 0.28; book Sharpe negative; the placebo below (DVOL is the content) |
 | P3-A v2 `p3_threshold_wedge_v2_intraday` | 21 Sep (934) | none | **deferred by construction** (note 982) | 17 settlement ladders vs 30; the daily ladders fail the recorder's 7-day rule; cannot reach the minimum before 2027 |
-| P3-A v3 `p3_threshold_wedge_v3_daily` | 13 Oct (951) | seq 1047, 1 Nov | **deferred by sample** → 30 Nov | 23 clusters with a fill vs 30; what was seen is §2 |
+| P3-A v3 `p3_threshold_wedge_v3_daily` | 13 Oct (951) | seq 1047, 1 Nov; seq 1181, 30 Nov | **FAIL** (30 Nov, §9) | 1 Nov: 23 clusters vs 30, deferred (§2). 30 Nov: 50 clusters; −3.8 pt vs +3, t −0.91 vs 3; placebo matches; naive short not beaten; DVOL arm above the family |
 | P3-C `p3_forecastability_v1` | 1 Oct (935) | seq 938 | **FAIL** | base rate on direction and return; variance beats GARCH, not DVOL |
 | Maker-fill study, stages 0–1 | `docs/24`, `docs/27` | 1–11 Oct | **PASSED** (a measurement) | 94.2% filled, +1.06 bps mark, 3.2 bps a side |
 | P3-B liquidity rewards | not a candidate | sized 21 Sep | **refuted at $200** | 3¢ a day vs a $1 floor |
@@ -151,7 +154,7 @@ Running on the box at $0: `qr-pm-polymarket` and `qr-pm-deribit` (the daily ladd
 daily), the ETF-flow collectors, the recorder health check with its push, and the desk sheet at 06:40 UTC.
 Stopped: the tape and liquidation recorders, the stage-1 timers (mandate ended 11 October). Dated: **30
 November** — mirror the recording and the surface, run `scripts/p3a_wedge_v3.py --start 2026-10-13 --end
-2026-11-29` once, write the addendum to this report. Nothing else is dated. No new candidate is registered
+2026-11-29` once, write the addendum to this report. **Done 30 November (§9).** Nothing else is dated. No new candidate is registered
 without a new input and the owner's yes.
 
 ## 8. Reproducibility
@@ -164,3 +167,92 @@ the disclosure), 1049 (the second-shortfall rule). v1: `docs/31` §9 and seq 933
 and the journal mirrored at `~/qr/lake/study/box/stage1.sqlite`. The ladder: `reports/p3/ladder_stress.md`. The
 carry: `reports/carry/funding_history_2026-10-27.md` and `docs/34`. The recorders' code and units: `deploy/`,
 `scripts/record_yields.py`, `scripts/desk_sheet.py`.
+
+## 9. Addendum, 30 November 2026 — the deferred v3 read: FAIL
+
+*Run seq 1181, 30 November 09:32–12:36 UTC, on the owner's "run the v3 read". Bracketed by note 1180 (before:
+the window, the code at `f6dab10`, the mirror, note 1049's rule) and note 1182 (after: the verdict). Chain
+verified after the run: 1,183 records, 2,668 trials.*
+
+**What ran.** Both recordings were mirrored from the box at 09:31 UTC (`rsync -a`). Every day folder from 13
+October to 29 November holds 24 of 24 hourly files, and the surface holds 49 daily files from 13 October to 30
+November. The light 26–27 November folders are US Thanksgiving, not gaps. `scripts/p3a_wedge_v3.py --start
+2026-10-13 --end 2026-11-29` ran once on the engine of run 1047, with no variant added and no parameter moved.
+The window had 1,815 daily-ladder markets, 1,584 resolved at read time (the rest settle after 30 November) and
+**no surface fallback**. Console log: `reports/p3/p3a_v3_run_2026-11-30.log`. Summary and trade table:
+`$QR_ROOT/reports/p3/p3_threshold_wedge_v3_daily_2026-10-13_2026-11-29_*`.
+
+**The sample.** The family has **50 asset × settlement-date clusters with a fill at k = 5, T = 1**, against
+the memo's minimum of 30. The read is made, not deferred, so note 1049's second-shortfall rule is not needed.
+
+| session | attempts | filled | fill rate | edge / share | t (clustered) | win | hold (d) | settled / exited early | book Sharpe |
+|---|---|---|---|---|---|---|---|---|---|
+| **family k5** (T = 1 and to resolution coincide) | 126 | 50 | 0.40 | **−3.8 pt** | **−0.91** | 0.40 | 0.30 | +8.0 / −6.4 | −1.41 |
+| family k8 T1 | 70 | 50 | 0.71 | −0.1 | −0.02 | 0.62 | 0.23 | +4.0 / −3.6 | +1.64 |
+| family k8 resolution | 70 | 50 | 0.71 | −0.3 | −0.05 | 0.62 | 0.23 | +4.0 / −4.0 | +1.39 |
+| mirror k5 | 77 | 41 | 0.53 | −15.9 | −3.28 | 0.37 | 0.14 | −13.0 / −16.2 | −7.07 |
+| mirror k8 | 25 | 15 | 0.60 | −13.9 | −1.69 | 0.40 | 0.16 | −83 / −8.9 | −3.45 |
+| placebo k5 T1 (realised vol) | 148 | 46 | 0.31 | −4.7 | −1.70 | 0.33 | 0.55 | −58 / −3.5 | −4.44 |
+| placebo k5 resolution | 148 | 46 | 0.31 | −1.5 | −0.49 | 0.41 | 0.81 | −58 / −0.2 | −1.33 |
+| placebo k8 T1 | 115 | 62 | 0.54 | +2.7 | 0.75 | 0.55 | 0.59 | +7.3 / +1.9 | +2.98 |
+| placebo k8 resolution | 115 | 62 | 0.54 | +2.4 | 0.64 | 0.52 | 0.82 | +3.3 / +2.2 | +2.63 |
+| DVOL arm k5 T1 | 145 | 34 | 0.23 | +6.4 | 1.55 | 0.56 | 0.59 | +32.7 / +3.9 | +4.30 |
+| DVOL arm k5 resolution | 145 | 34 | 0.23 | +10.7 | 2.52 | 0.65 | 0.78 | +32.7 / +8.5 | +6.18 |
+| DVOL arm k8 T1 | 106 | 55 | 0.52 | +4.3 | 0.89 | 0.56 | 0.44 | +6.3 / +3.5 | +4.07 |
+| DVOL arm k8 resolution | 106 | 55 | 0.52 | +5.2 | 1.04 | 0.58 | 0.51 | +6.3 / +4.8 | +3.67 |
+| naive short ≤ 20¢ | 165 | 7 | 0.04 | +1.5 | 3.14 | 1.00 | 2.85 | — | — |
+
+Family k5 by asset: BTC +2.5 points on 26 fills, ETH −8.0 on 21, SOL −29 on 3. Exits: 26 by the wedge rule, 15
+crossed at the TTL, 9 at settlement. Settlement dates in October gave −6.7 on 22 fills; November gave −1.5 on
+28. Both halves are negative.
+
+**Against the memo's falsification list** (`docs/prereg/p3_threshold_wedge_v3_daily.md`, "What would falsify
+this"):
+
+| criterion | bar | read | |
+|---|---|---|---|
+| edge at k = 5 | ≥ +3 points | −3.8 | **fails** |
+| clustered t | ≥ 3 | −0.91 | **fails** |
+| placebo clearly below the family | below | −4.7 (T1), −1.5 (resolution): level with it | **fails** |
+| naive short beaten per share | beaten | +1.5 on 7 fills vs −3.8 | **fails** |
+| DVOL arm not above the family | not above | +6.4 to +10.7 at k = 5, +4.3 to +5.2 at k = 8 | **fails** |
+| book net Sharpe | > 1.0 | −1.41 | **fails** |
+| mirror under half the family | < half | −15.9: both sides lose | moot |
+| fill rate | ≥ 30% | 40% | holds |
+| surface fallbacks | ≤ 10% | 0 | holds |
+| leak flags | edge < 15 pt, fill < 90% | −3.8, 40% | none |
+| DSR over 4 | ≥ 0.90 | not computed by the engine; with a negative mean it cannot pass | moot |
+
+**FAIL in-sample.** What the first eighteen days suggested on 1 November held on the full window, with the
+edge shrinking towards zero rather than turning positive. A maker selling the model's "overpriced" YES at the
+ask loses about four points a share at k = 5 and breaks even at k = 8. The mirror, which buys the side the
+same model calls cheap, loses sixteen. When both sides of one model lose, the spread and the adverse
+selection are larger than any mispricing the model sees.
+
+The memo named one result in advance as the failure mode: a 30-day vol pricing these one-to-seven-day
+contracts at least as well as the tenor-matched surface. The DVOL arm does exactly that, at every setting.
+The wedge v1 saw on 21 September, and the family's best case here, is a volatility-term-structure artefact,
+not retail overpricing.
+
+The DVOL arm is a control and is **not** promoted to a candidate. Its best cell, +10.7 at t 2.52, is the
+best of seventeen sessions on one pass and is below t 3 even before that selection is counted. Registering
+it now would be a post-hoc pick from a run whose answer is already known.
+
+**Consequences.** The holdout that note 1048 moved to 1–29 December stays shut and is never read. The
+`p3_threshold_wedge` family is closed: v1 failed, v2 is deferred by construction until 2027, and v3 has now
+failed. Programme 3's final count is three fails (v1, P3-C, v3) and one deferred by construction (v2). With
+Programmes 2, 4, 5 and 6 already closed, **every programme is closed and the project moves to maintenance**,
+as set in advance:
+
+- the sleeve stays in the bill;
+- the desk sheet runs daily;
+- the surface recorder stays on.
+
+Nothing forward, nothing sized, no money moved.
+
+**For the owner.** The Polymarket recorder (`qr-pm-polymarket`) now serves no registered read except v2,
+which cannot reach its sample before 2027. It grows about 0.7 GB a day on the box, which had 13 GB free at
+12:37 UTC today. Untrimmed, the 5 GB alert fires around 11 December and the disk fills around 18 December.
+Stopping it, or trimming it on a schedule, is the owner's decision. The carry holding stays open and is also
+the owner's decision. The two trial-log changes approved on 26 November (the append lock, and the git commit
+in each run record) were held until this read had run; they can now be built in a fresh session.

@@ -1,0 +1,20 @@
+1815 daily-ladder markets in the recording, 1584 resolved
+k5_T1                      attempts= 126 filled=  50 clusters= 50 fill_rate=0.40 edge= -3.77pt t=-0.91 book_sharpe=-1.41 fallbacks=0
+k5_Tresolution             attempts= 126 filled=  50 clusters= 50 fill_rate=0.40 edge= -3.77pt t=-0.91 book_sharpe=-1.41 fallbacks=0
+k8_T1                      attempts=  70 filled=  50 clusters= 50 fill_rate=0.71 edge= -0.11pt t=-0.02 book_sharpe=1.64 fallbacks=0
+k8_Tresolution             attempts=  70 filled=  50 clusters= 50 fill_rate=0.71 edge= -0.32pt t=-0.05 book_sharpe=1.39 fallbacks=0
+mirror_k5_T1               attempts=  77 filled=  41 clusters= 41 fill_rate=0.53 edge=-15.92pt t=-3.28 book_sharpe=-7.07 fallbacks=0
+mirror_k5_Tresolution      attempts=  77 filled=  41 clusters= 41 fill_rate=0.53 edge=-15.92pt t=-3.28 book_sharpe=-7.07 fallbacks=0
+mirror_k8_T1               attempts=  25 filled=  15 clusters= 15 fill_rate=0.60 edge=-13.86pt t=-1.69 book_sharpe=-3.45 fallbacks=0
+mirror_k8_Tresolution      attempts=  25 filled=  15 clusters= 15 fill_rate=0.60 edge=-13.86pt t=-1.69 book_sharpe=-3.45 fallbacks=0
+placebo_k5_T1              attempts= 148 filled=  46 clusters= 46 fill_rate=0.31 edge= -4.66pt t=-1.70 book_sharpe=-4.44 fallbacks=0
+placebo_k5_Tresolution     attempts= 148 filled=  46 clusters= 46 fill_rate=0.31 edge= -1.50pt t=-0.49 book_sharpe=-1.33 fallbacks=0
+placebo_k8_T1              attempts= 115 filled=  62 clusters= 62 fill_rate=0.54 edge=  2.73pt t= 0.75 book_sharpe=2.98 fallbacks=0
+placebo_k8_Tresolution     attempts= 115 filled=  62 clusters= 62 fill_rate=0.54 edge=  2.44pt t= 0.64 book_sharpe=2.63 fallbacks=0
+dvol_k5_T1                 attempts= 145 filled=  34 clusters= 34 fill_rate=0.23 edge=  6.42pt t= 1.55 book_sharpe=4.30 fallbacks=0
+dvol_k5_Tresolution        attempts= 145 filled=  34 clusters= 34 fill_rate=0.23 edge= 10.66pt t= 2.52 book_sharpe=6.18 fallbacks=0
+dvol_k8_T1                 attempts= 106 filled=  55 clusters= 55 fill_rate=0.52 edge=  4.32pt t= 0.89 book_sharpe=4.07 fallbacks=0
+dvol_k8_Tresolution        attempts= 106 filled=  55 clusters= 55 fill_rate=0.52 edge=  5.23pt t= 1.04 book_sharpe=3.67 fallbacks=0
+naive_le20c                attempts= 165 filled=   7 clusters=  7 fill_rate=0.04 edge=  1.46pt t= 3.14 book_sharpe=5.90 fallbacks=0
+family clusters at k=5, T=1: 50 (minimum 30) → READ
+trial log seq 1181

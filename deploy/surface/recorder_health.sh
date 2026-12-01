@@ -15,6 +15,10 @@
 # then the names of the conditions wrong at the last run. The log line is unchanged and written on every run — the
 # desk sheet reads its last line.
 #
+# The Polymarket recorder was stopped and disabled on 1 December 2026, on the owner's word, after the wedge family
+# closed (docs/36 §9). A unit that is disabled is not expected to run: its unit check, its journal counts and its
+# catalogue's freshness are skipped, so stopping it is not an outage. Enabling the unit again brings all three back.
+#
 # For the test and the dry run only: QR_HEALTH_BAD replaces the computed list of conditions, QR_HEALTH_STATE,
 # QR_HEALTH_LOG and QR_HEALTH_ENV move the three files, QR_HEALTH_NOW sets the clock (epoch seconds), and
 # QR_HEALTH_DRYRUN prints the push instead of sending it.
@@ -27,7 +31,9 @@ now=${QR_HEALTH_NOW:-$(date -u +%s)}
 today=$(date -u +%Y-%m-%d)
 hour=$(date -u +%H)
 age() { f="$1"; [ -e "$f" ] && echo $(( now - $(stat -c %Y "$f") )) || echo 999999; }
+pm_on=1; [ "$(systemctl is-enabled qr-pm-polymarket 2>/dev/null)" = "enabled" ] || pm_on=0
 for u in qr-pm-polymarket qr-pm-deribit qr-surface.timer qr-yield.timer; do
+  [ "$u" = "qr-pm-polymarket" ] && [ "$pm_on" = 0 ] && continue
   st=$(systemctl is-active "$u" 2>/dev/null)
   [ "$st" = "active" ] || bad="$bad $u:$st"
 done
@@ -41,7 +47,7 @@ mb_today=$(du -sm /root/pm/data/polymarket/$today 2>/dev/null | cut -f1)
 [ "$sf" -gt 0 ] && bad="$bad surface-failed:$sf"
 [ "$avail_gb" -lt 5 ] && bad="$bad disk:${avail_gb}GB"
 # feeds gone quiet
-[ "$(age /root/pm/data/polymarket/catalogue.json)" -gt 7200 ] && bad="$bad catalogue-stale"
+[ "$pm_on" = 1 ] && [ "$(age /root/pm/data/polymarket/catalogue.json)" -gt 7200 ] && bad="$bad catalogue-stale"
 latest_surface=$(ls -t /root/surface/data/deribit/*/*.json.gz 2>/dev/null | head -1)
 [ "$(age "$latest_surface")" -gt 7200 ] && bad="$bad surface-stale"
 if [ "$hour" -ge 7 ]; then

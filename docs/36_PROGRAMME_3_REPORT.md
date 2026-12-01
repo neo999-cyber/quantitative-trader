@@ -256,3 +256,23 @@ which cannot reach its sample before 2027. It grows about 0.7 GB a day on the bo
 Stopping it, or trimming it on a schedule, is the owner's decision. The carry holding stays open and is also
 the owner's decision. The two trial-log changes approved on 26 November (the append lock, and the git commit
 in each run record) were held until this read had run; they can now be built in a fresh session.
+
+## 10. 1 December 2026 — the Polymarket recorder stopped; v2 closed unread
+
+On the owner's "ok stop it". Nothing run through the engine, nothing registered.
+
+- `qr-pm-polymarket` was stopped and disabled on the box at 15:32 UTC. No recorder process remains for that venue;
+  `qr-pm-deribit`, `qr-surface.timer` and `qr-yield.timer` are active and untouched.
+- The final copy was taken after the stop. The laptop holds the whole recording at
+  `~/qr/lake/mirror/polymarket_live/`: 72 day folders, 21 September → 1 December (16 hours of the last day), 21 GB.
+- The twelve day folders still on the box (20 November → 1 December, 8.5 GB) were each checked against the laptop
+  copy by file count, exact bytes and `gzip -t` — twelve of twelve — and then deleted on the box. `catalogue.json`
+  and `catalogue.jsonl` stay there (282 MB) and match the laptop's. Disk: 12 → 21 GB free.
+- The health check (`deploy/surface/recorder_health.sh`, deployed the same minute, old script kept as
+  `/root/pm/recorder_health.sh.bak-2026-12-01`) no longer treats a *disabled* Polymarket unit as an outage: its unit
+  check and its catalogue-freshness check are skipped while the unit is disabled and return if it is enabled again.
+  Dry-run on the box before and after the stop: no alert either time.
+- **`p3_threshold_wedge_v2_intraday` is closed unread** (note seq 1183): never run, holdout never read, no result
+  implied. Restarting the recorder would not reopen it; a new read needs a new registration.
+
+Programme 3's final count: three fails (v1, P3-C, v3) and one closed unread (v2).

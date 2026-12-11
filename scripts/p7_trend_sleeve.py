@@ -82,7 +82,7 @@ def load(lake_root: Path, hyp: str) -> tuple[pd.Series, pd.Series, pd.Series]:
     if r.shape[1] != 1:
         raise SystemExit(f"{hyp}: expected one variant, found {r.shape[1]}")
     sleeve = r.iloc[:, 0]
-    px = Lake(p).read_klines("SPY", "1d", market="trend-etf")
+    px = Lake(p).read_klines("SPY", "1d", source="tiingo", market="trend-etf")
     if "open_time" in px.columns:
         px = px.set_index("open_time")
     spy = px.sort_index()["close"].pct_change().reindex(sleeve.index)

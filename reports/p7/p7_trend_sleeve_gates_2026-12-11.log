@@ -1,0 +1,36 @@
+  gate 0 preregistration…
+  gate 0 pre-registration: PASS (0s)
+  gate 1 data integrity…
+  gate 1 data integrity: PASS (0s)
+  gate 2 cost survival…
+  gate 2 cost survival: PASS (0s)
+  gate 3 significance…
+  gate 3 single-strategy significance: PASS (1s)
+  gate 4 deflation…
+  gate 4 multiple-testing deflation: PASS (0s)
+  gate 5 selection…
+  gate 5 selection overfitting: SKIP (0s)
+  gate 6 permutation…
+  gate 6 permutation: FAIL (34s)
+  gate 7 cross validation…
+  gate 7 cross-validated OOS: PASS (0s)
+  gate 8 robustness…
+  gate 8 robustness and regime: FAIL (0s)
+| gate | name | verdict | detail |
+|---|---|---|---|
+| 0 | pre-registration | PASS | registered 2026-12-11T12:03:10 |
+| 1 | data integrity | PASS | no lag spike (-0.6 standard errors over its neighbours) |
+| 2 | cost survival | PASS | 99% of gross survives; Sharpe 1.46 at 2x costs; capacity about $300,000,000 before impact takes a further 10% of gross |
+| 3 | single-strategy significance | PASS | t = 3.22, PSR = 0.997, CI excludes zero |
+| 4 | multiple-testing deflation | PASS | DSR = 0.997 over 1 trials (effective rank 1), haircut Sharpe 1.48 |
+| 5 | selection overfitting | SKIP | only one variant was run, so nothing was selected; PBO does not apply |
+| 6 | permutation | FAIL | bar permutation p = 0.736 (26th percentile, single variant, no re-optimisation); random entry p = 0.144; volatility-preserving null p = 0.841 (16th percentile, reported, not binding) |
+| 7 | cross-validated OOS | PASS | median path Sharpe 1.48 = 100% of in-sample; 100% of 9 paths positive; WFE 2.99 |
+| 8 | robustness and regime | FAIL | alpha t = 1.18 against beta 0.84 to equal_weight: this is the market, not the strategy |
+
+
+verdict: FAIL — stopped at gate 6 (permutation): bar permutation p = 0.736 (26th percentile, single variant, no re-optimisation); random entry p = 0.144; volatility-preserving null p = 0.841 (16th percentile, reported, not binding)
+
+wrote /Users/anoop/qr/lake/reports/p7_trend_sleeve_v1.md
+      /Users/anoop/qr/lake/reports/p7_trend_sleeve_v1.json
+      /Users/anoop/qr/lake/reports/p7_trend_sleeve_v1_variant_returns.parquet

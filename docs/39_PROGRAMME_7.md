@@ -46,3 +46,50 @@ four registered checks pass. The memo predicted a fail on the year count or the 
 months was below the hurdle on most days, so the rule will have sat mostly in the bill and the holdout will mostly be a
 tie: it can show the rule does no harm, not that it earns. Opening a position stays a separate decision (amount, the
 ladder's tier-3 exclusion, the key's futures permission; `docs/34`). Claude places nothing.
+
+## 2. The carry rule's holdout — read once, consistent (11 December 2026)
+
+On the owner's "ok do both". Amendment 1 (`docs/prereg/p7_carry_bill_switch_v1_amendment1.md`, seq 1186) fixed how the
+holdout is read before it was opened: state carried over the boundary; consistent if the rule is no more than 0.25 of
+a point behind the bill. Run seq 1187, 2025-09-15 → 2026-08-31 (`reports/p7/p7_carry_switch_holdout_2026-12-11.md`):
+**0 of 351 days in the carry, no switch; rule 3.53%, bill 3.53%, always-in 1.56%.** Consistent. The rule kept the
+sleeve in the bill through a year in which the always-held carry paid two points less than the bill — it did no harm
+and avoided the shortfall; it earned nothing over the bill, because it was never on. The rule stands as a holding rule
+that is **out** today; whether it is ever acted on when it turns on is the owner's decision (`docs/34`; the ladder's
+tier-3 exclusion would have to change first).
+
+## 3. `p7_trend_sleeve_v1` — ran once, FAILED its bar; the direction is positive (11 December 2026)
+
+Memo `docs/prereg/p7_trend_sleeve_v1.md` (seq 1188): the `trend` control of Programme 6's ETF arm (twelve ETFs, above
+a rising 200-day average, five slots), chosen because it looked good on 2007–2022, read once on the years it had never
+seen, **2023-01-01 → 2026-08-31**, and judged as a diversifier beside SPY. `qr gates` run (log
+`reports/p7/p7_trend_sleeve_gates_2026-12-11.log`), then `scripts/p7_trend_sleeve.py`
+(`reports/p7/p7_trend_sleeve_2026-12-11.md`).
+
+| | 2023 → Aug 2026 (the test) | 2007–2022 (chosen on; no bar) |
+|---|---|---|
+| a year: sleeve / SPY / bill | 15.0% / 21.5% / 4.5% | 6.8% / 10.3% / 0.9% |
+| alpha against SPY, points a year (t) | **+3.0 (0.89)** | +4.6 (2.36) |
+| beta to SPY | 0.44 | 0.15 |
+| Sharpe: 70/30 with the sleeve / SPY alone / 70/30 with the bill | 1.18 / 1.13 / 1.13 | 0.54 / 0.46 / 0.46 |
+| maximum drawdown: 70/30 with the sleeve / SPY / the sleeve alone | −14.7% / −18.8% / −8.7% | −41.3% / −55.2% / −11.6% |
+
+Registered checks: alpha positive with t ≥ 2 — **FAIL** (t 0.89); the 70/30 book's Sharpe above SPY and above 70/30
+with the bill — pass; its drawdown no deeper than SPY's — pass. **Verdict: FAIL**, as predicted, on the alpha's
+significance. The gates beside it: gate 3 t 3.22 (the sleeve made money), gate 6 fails (bar permutation p 0.74, random
+entry p 0.14) and gate 8 reads alpha t 1.18 against the equal-weight basket — in these years the sleeve was mostly the
+basket's own rise.
+
+**What it says.** Every number points the way the premium's literature says — a positive alpha, a higher Sharpe for
+the mixed book, a shallower drawdown, in both periods — and 3.7 years of a bull market cannot tell a 3-point alpha
+from zero (it would take about twenty years at this noise to reach a t of 2). So the sleeve is **not shown**, and not
+contradicted. It is not a discovery of this project and it is not registered for anything further. Nothing forward.
+
+A loading fix was made after the gates run and before the statistics were computed (`read_klines` needed
+`source="tiingo"`; the first call stopped with a file-not-found before any number was read). No statistic changed.
+
+## 4. Where Programme 7 stands
+
+Two registered, two run: the switched carry passed in-sample and its holdout is consistent (a holding rule, out
+today, small since 2022); the trend sleeve failed its significance bar with every sign positive. Neither is an income
+at this account size today. Nothing is dated.

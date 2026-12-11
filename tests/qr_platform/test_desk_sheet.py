@@ -205,4 +205,37 @@ def test_ordinals_and_the_no_net_page(tmp_path):
     assert ds.main(["--no-net", "--out", str(out), "--health-log", str(tmp_path / "h.log"), "--pm", str(tmp_path / "pm"),
                     "--surface", str(tmp_path / "s"), "--flows", str(tmp_path / "f"), "--yield-dir", str(tmp_path / "y")]) == 0
     page = (out / "latest.md").read_text()
-    assert "## Recorders" in page and "## Volatility" not in page and "**30 Nov**" in page
+    assert "## Recorders" in page and "## Volatility" not in page and "Nothing dated" not in page and "**Dated:** nothing" in page
+
+
+# ------------------------------------------------------------------ the carry rule line (11 December 2026)
+def _t(gross, days=30.0):
+    return {"BTCUSDT": {30: {"days": days, "n": 90, "gross_pct": gross, "on_capital_1x_pct": 0.0}}}
+
+
+def test_carry_rule_follows_the_registered_switch_and_keeps_its_state(tmp_path):
+    st, bill = tmp_path / "carry_rule.state", {"dtb3": 4.25}                    # enter at 12.5, leave below 8.5
+    a = ds.carry_rule(_t(3.87), bill, st, "2026-12-11")
+    assert a["state"] == "OUT" and a["enter"] == 12.5 and a["leave"] == 8.5 and not a["alert"]
+    assert "**Carry rule: OUT** — BTC 30-day funding 3.87% against 12.50% to turn IN (2 × the bill + 4), 8.6 points short" in ds._carry_line(a)
+    assert ds.carry_rule(_t(12.49), bill, st, "d1")["state"] == "OUT"          # just short of the hurdle
+    b = ds.carry_rule(_t(12.5), bill, st, "d2")
+    assert b["state"] == "IN" and b["alert"] == "IN" and b["since"] == "d2" and "turned IN" in ds.carry_alert_text(b)
+    c = ds.carry_rule(_t(9.0), bill, st, "d3")                                 # between the two levels: stays IN, the alert still owed
+    assert c["state"] == "IN" and c["alert"] == "IN" and c["since"] == "d2" and "**Carry rule: IN** since d2" in ds._carry_line(c)
+    ds.carry_alert_sent(st)
+    assert ds.carry_rule(_t(9.0), bill, st, "d4")["alert"] == ""               # sent once, then quiet
+    d = ds.carry_rule(_t(8.49), bill, st, "d5")
+    assert d["state"] == "OUT" and d["alert"] == "OUT" and d["since"] == "d5" and "turned OUT" in ds.carry_alert_text(d)
+    assert ds.carry_rule(_t(9.0), bill, st, "d6")["state"] == "OUT"            # and back between the levels it stays OUT
+
+
+def test_carry_rule_without_a_reading_leaves_the_state_alone(tmp_path):
+    st = tmp_path / "carry_rule.state"
+    ds.carry_rule(_t(20.0), {"dtb3": 4.0}, st, "d1")
+    for t, l in (({"BTCUSDT": {"error": "URLError"}}, {"dtb3": 4.0}), (_t(1.0), {}), (_t(1.0, days=10.0), {"dtb3": 4.0}), ({}, {"dtb3": 4.0})):
+        r = ds.carry_rule(t, l, st, "d2")
+        assert r["state"] == "IN" and r["reading"] is False and "no reading" in ds._carry_line(r)
+    assert json.loads(st.read_text())["state"] == "IN"
+    st.write_text("not json")                                                  # a torn state file starts OUT
+    assert ds.carry_rule(_t(9.0), {"dtb3": 4.0}, st, "d3")["state"] == "OUT"

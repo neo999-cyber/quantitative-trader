@@ -46,9 +46,10 @@ VIX_JUMP_POINTS = 2.0                                             # a jump day: 
 LINK_WINDOWS = (20, 250)                                          # sessions for bitcoin's return against the change in VIX
 PUSH_LIMIT = 4000                                                 # bytes; ntfy renders a message as text up to 4,096
 DESK_NOTES = """\
-**Dated (Claude's):** **30 Nov** — mirror both recordings, the v3 read once on 13 Oct–29 Nov, the addendum to `docs/36`. Since 1 Nov: Programme 5 (TimesFM) **FAILED** (2 Nov, `docs/37`) · health alerts push once per failure (10 Nov) · this volatility block (11 Nov).
-**Open decisions (owner's):** the carry holding, untimed (`docs/34`): no, not now, or an amount and a leverage; the yield sleeve stays in the bill until then.
-**Standing:** no live orders; the live key's futures and spot trading are off; Programmes 2, 4 and 5 closed without a pass; Programme 3's last read is 30 November."""
+**Dated:** nothing. Every programme is closed (`docs/36`–`docs/41`); the project is in maintenance.
+**Open decisions (owner's):** a position in the carry if the rule above turns IN (`docs/39`, `docs/34`); the sleeve stays in the bill until then.
+**Standing:** no live orders; the live key's futures and spot trading are off; Claude places nothing."""
+CARRY_RULE = {"symbol": "BTCUSDT", "window": 30, "bill_multiple": 2.0, "margin_pts": 4.0}   # p7_carry_bill_switch_v1 (seq 1184), unchanged
 
 
 def _run(cmd: list[str]) -> str:
@@ -230,6 +231,65 @@ def funding_trailing(symbols=("BTCUSDT", "ETHUSDT"), windows=FUNDING_WINDOWS, no
     return out
 
 
+def carry_rule(t: dict, l: dict, state_path: Path | None = None, today: str = "") -> dict:
+    """The registered switch (`docs/prereg/p7_carry_bill_switch_v1.md`), read each morning: IN once bitcoin's 30-day realised
+    funding, annualised, is at or above 2 × the bill + 4 points; OUT again once it is below 2 × the bill; between the two the
+    state stays as it was, so the state is kept in a file. No reading (a failed fetch, no bill) leaves the state alone. A flip
+    is marked `alert` until `carry_alert_sent` clears it, so a push that fails is sent the next morning. Nothing is placed."""
+    r = CARRY_RULE
+    prev = {"state": "OUT", "since": "", "alert": ""}
+    if state_path is not None and state_path.exists():
+        try:
+            prev.update(json.loads(state_path.read_text()))
+        except (OSError, json.JSONDecodeError):
+            pass
+    out = dict(prev)
+    x = (t or {}).get(r["symbol"]) or {}
+    w = x.get(r["window"]) if "error" not in x else None
+    bill = (l or {}).get("dtb3")
+    if not w or bill is None or w["days"] < r["window"] - 1:
+        out["reading"] = False
+        return out
+    sig, bill = float(w["gross_pct"]), float(bill)
+    enter, leave = r["bill_multiple"] * bill + r["margin_pts"], r["bill_multiple"] * bill
+    state = prev["state"]
+    if state == "OUT" and sig >= enter:
+        state = "IN"
+    elif state == "IN" and sig < leave:
+        state = "OUT"
+    out.update({"reading": True, "signal": sig, "bill": bill, "enter": round(enter, 2), "leave": round(leave, 2), "state": state})
+    if state != prev["state"]:
+        out.update({"since": today, "alert": state})
+    if state_path is not None:
+        state_path.write_text(json.dumps({k: out[k] for k in ("state", "since", "alert")}))
+    return out
+
+
+def carry_alert_sent(state_path: Path) -> None:
+    d = json.loads(state_path.read_text())
+    d["alert"] = ""
+    state_path.write_text(json.dumps(d))
+
+
+def _carry_line(cr: dict) -> str:
+    since = f" since {cr['since']}" if cr.get("since") else ""
+    if not cr.get("reading"):
+        return f"- **Carry rule: {cr['state']}**{since} — no reading this morning (funding or the bill missing); the state is unchanged"
+    if cr["state"] == "IN":
+        return (f"- **Carry rule: IN**{since} — BTC 30-day funding {cr['signal']:.2f}%; it turns OUT below {cr['leave']:.2f}% (2 × the bill). "
+                "A position is the owner's decision; nothing is placed")
+    return (f"- **Carry rule: OUT**{since} — BTC 30-day funding {cr['signal']:.2f}% against {cr['enter']:.2f}% to turn IN "
+            f"(2 × the bill + 4), {cr['enter'] - cr['signal']:.1f} points short")
+
+
+def carry_alert_text(cr: dict) -> str:
+    if cr["alert"] == "IN":
+        return (f"The carry rule turned IN: BTC 30-day funding {cr['signal']:.2f}% is at or above {cr['enter']:.2f}% (2 x the bill + 4). "
+                f"It turns OUT below {cr['leave']:.2f}%. A position is your decision (docs/39, docs/34); nothing has been placed.")
+    return (f"The carry rule turned OUT: BTC 30-day funding {cr['signal']:.2f}% is below {cr['leave']:.2f}% (2 x the bill). "
+            "The rule's home is the bill again. Nothing has been placed or closed.")
+
+
 # ------------------------------------------------------------------ volatility: priced against actual
 def _get(url: str, timeout: int = 20) -> bytes:
     with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=timeout) as r:
@@ -389,14 +449,14 @@ def _signed2(x: float) -> str:
 
 
 # ------------------------------------------------------------------ the page
-def render(h: dict, p: dict, c: dict, l: dict, f: dict, now: datetime, t: dict | None = None, vol: dict | None = None, short: int = 0) -> str:
+def render(h: dict, p: dict, c: dict, l: dict, f: dict, now: datetime, t: dict | None = None, vol: dict | None = None, short: int = 0, cr: dict | None = None) -> str:
     """The page. `short` is for the push when the full page is over `PUSH_LIMIT`: 1 leaves out the volatility block's reading
     line, 2 also cuts the notes to the dated item and a pointer to the file."""
     def yn(b): return "yes" if b else "**no**"
     lines = [f"# Desk sheet — {now.strftime('%Y-%m-%d %H:%M')} UTC", ""]
     lines += ["## Recorders", f"- Health: {'**WRONG** — ' if h['wrong'] else 'clean — '}`{h['last_line'] or 'no health line yet'}`",
               f"- Polymarket yesterday: {h['pm_mb_yesterday']} MB; reconnects last 24 h: {h['reconnects_24h']}; surface snapshots yesterday: {h['surface_files_yesterday']}/24; disk free {h['disk_free']}", ""]
-    lines += ["## Programme 3 recording (v3 daily ladders — the 1 Nov read had 23 clusters with a fill vs 30; next read 30 November)",
+    lines += ["## Programme 3 recording (closed: the v3 read failed on 30 Nov; both recorders stopped, 1 and 11 Dec)",
               f"- Days recorded since the switch: {p.get('days_recorded', 0)}; catalogue refreshes: {p.get('catalogue_lines_since_switch', 0)}; markets in the latest list: {p.get('latest_markets', 0)}, of which daily ladders {p.get('latest_daily_markets', 0)}",
               f"- Daily-ladder markets seen so far: {p.get('daily_markets_seen', 0)} in **{p.get('clusters_total', 0)} asset × settlement-date clusters**, {p.get('clusters_settled', 0)} settled — the memo's minimum is {p['minimum']} clusters *with a fill*, so this is the ceiling, not the count", ""]
     lines += ["## Collectors", f"- ETF workbooks today: IBIT {yn(c['ibit_today'])}, ETHA {yn(c['etha_today'])}; flow-table rows {c['table_rows']}; equities share counts last touched {c['equities_flows_age_h']} h ago",
@@ -426,11 +486,13 @@ def render(h: dict, p: dict, c: dict, l: dict, f: dict, now: datetime, t: dict |
                 gaps.append(f"{s[:3]} {'+' if d >= 0 else '−'}{abs(d):.1f}")
         if gaps:
             lines += [f"- The carry at 1× against the bill ({l['dtb3']}%), last {max(FUNDING_WINDOWS)} days, in points: " + ", ".join(gaps) + " — the rate above is one morning's; this is what the days held paid"]
+    if cr:
+        lines += [_carry_line(cr)]
     lines += [f"- Measured costs: perp maker {MEASURED['perp_maker_bps_side']} bps a side (stage 1, {MEASURED['stage1_fill_pct']}% fill); a carry round trip ≈ {MEASURED['carry_round_trip_bps']} bps", ""]
     if vol:                                                                 # not `v`: the funding loops above reuse that name
         lines += _vol_lines(vol, short)
     if short >= 2:
-        lines += ["## Notes", "Next dated: **30 Nov**, the v3 read. The full notes are in `latest.md` on the box.", ""]
+        lines += ["## Notes", "Nothing dated. The full notes are in `latest.md` on the box.", ""]
     else:
         lines += ["## Notes", DESK_NOTES, ""]
     return "\n".join(lines)
@@ -465,15 +527,22 @@ def main(argv=None) -> int:
     f = {} if a.no_net else funding_now()
     t = {} if a.no_net else funding_trailing()
     vol = {} if a.no_net else volatility(now)
-    page = render(h, p, c, l, f, now, t, vol)
     a.out.mkdir(parents=True, exist_ok=True)
+    state_path = a.out / "carry_rule.state"
+    cr = None if a.no_net else carry_rule(t, l, state_path, now.date().isoformat())
+    page = render(h, p, c, l, f, now, t, vol, cr=cr)
     (a.out / f"desk_{now.date().isoformat()}.md").write_text(page)
     (a.out / "latest.md").write_text(page)
     print(page)
     topic = os.environ.get("QR_NTFY_TOPIC")
     if a.push and topic:
         try:
-            body = push_body(lambda short: render(h, p, c, l, f, now, t, vol, short))
+            if cr and cr.get("alert") and cr.get("reading"):                 # the flip, once, ahead of the sheet; unsent, it goes tomorrow
+                req = urllib.request.Request(f"https://ntfy.sh/{topic}", data=carry_alert_text(cr).encode(), method="POST",
+                                             headers={"Title": f"carry rule {cr['alert']}", "Priority": "high" if cr["alert"] == "IN" else "default"})
+                urllib.request.urlopen(req, timeout=20).read()
+                carry_alert_sent(state_path)
+            body = push_body(lambda short: render(h, p, c, l, f, now, t, vol, short, cr))
             req = urllib.request.Request(f"https://ntfy.sh/{topic}", data=body.encode(), method="POST",
                                          headers={"Title": f"desk sheet {now.date().isoformat()}", "Markdown": "yes", "Priority": "low"})
             urllib.request.urlopen(req, timeout=20).read()

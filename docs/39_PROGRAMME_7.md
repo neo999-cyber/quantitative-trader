@@ -93,3 +93,26 @@ A loading fix was made after the gates run and before the statistics were comput
 Two registered, two run: the switched carry passed in-sample and its holdout is consistent (a holding rule, out
 today, small since 2022); the trend sleeve failed its significance bar with every sign positive. Neither is an income
 at this account size today. Nothing is dated.
+
+## 5. The rule on the desk sheet (11 December, on the owner's "ok add it")
+
+The daily sheet (`scripts/desk_sheet.py`, deployed to `/root/desk/desk_sheet.py`; the old script kept as
+`/root/desk/desk_sheet.py.bak-2026-12-11`) carries one line for the registered rule, unchanged: bitcoin's 30-day
+realised funding, annualised, against 2 × the bill + 4 points to turn IN and 2 × the bill to turn OUT. Between the
+two levels the state stays as it was, so it is kept in `/root/desk/carry_rule.state`; a morning with no funding
+read or no bill leaves it alone. On the morning the state changes, one push goes out ahead of the sheet (high
+priority for IN, normal for OUT); a push that fails is sent the next morning. The sheet reads at 06:40 UTC rather
+than at the daily close the memo uses, which moves a flip by hours, not days. The line reports; nothing is placed,
+and a position is the owner's decision.
+
+First reading: **OUT**, 3.73% against 12.50%, 8.8 points short. Tests in `tests/qr_platform/test_desk_sheet.py`
+(the levels, the state held between them, one alert per flip, no reading). Dry-run on the box into a scratch
+folder, then one labelled drill through the live push path (HTTP 200).
+
+**Found while deploying:** the sheet's cron line sourced `/root/stage1/env` without exporting it, so
+`QR_NTFY_TOPIC` never reached Python and the 06:40 sheet has been written to the box each day but not pushed since
+the cron entry was made (the pushes seen on 11 November were manual runs). The line now reads
+`set -a; . /root/stage1/env; set +a; …` (old crontab kept as `/root/desk/crontab.bak-2026-12-11`), so the sheet is
+pushed daily at low priority from 12 December, and the flip alert can arrive. The health check was never affected
+(it sources the file in its own shell). The sheet's stale notes and its Programme 3 header were brought up to date
+in the same change.

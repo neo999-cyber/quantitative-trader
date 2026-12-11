@@ -283,7 +283,9 @@ On the owner's word ("ok stop the deribit recorder too") `qr-pm-deribit` was sto
 08:27 UTC. It was the wedge's Deribit companion and fed nothing after the family closed (§9, §10). The whole
 recording is on the laptop (`~/qr/lake/mirror/polymarket_live/deribit/`, 82 day folders, 21 September → 11 December,
 1,948 files, 494,660,178 bytes — the same count and bytes as the box, every gzip file tested). The box copy
-(`/root/pm/data/deribit`, 484 MB) was left in place; nothing was deleted. The health check skips a disabled
+(`/root/pm/data/deribit`, 484 MB) was left in place at first and deleted later the same day on the owner's word
+("ok delete the box copy too"), after the count and bytes were checked against the laptop copy once more; the
+empty folder stays. The health check skips a disabled
 `qr-pm-deribit` as it does a disabled Polymarket unit (`deploy/surface/recorder_health.sh`, old script kept as
 `/root/pm/recorder_health.sh.bak-2026-12-11`; a dry run after the stop showed no alert). Still running: the hourly
 surface recorder (`qr-surface.timer`), `qr-yield.timer`, the ETF/flow collectors, the desk sheet, the disk and health

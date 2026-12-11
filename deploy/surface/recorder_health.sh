@@ -18,6 +18,8 @@
 # The Polymarket recorder was stopped and disabled on 1 December 2026, on the owner's word, after the wedge family
 # closed (docs/36 §9). A unit that is disabled is not expected to run: its unit check, its journal counts and its
 # catalogue's freshness are skipped, so stopping it is not an outage. Enabling the unit again brings all three back.
+# Its Deribit companion (qr-pm-deribit) was stopped and disabled on 11 December 2026, on the owner's word, and its
+# unit check is skipped the same way while it is disabled. The hourly surface recorder is a different unit and stays on.
 #
 # For the test and the dry run only: QR_HEALTH_BAD replaces the computed list of conditions, QR_HEALTH_STATE,
 # QR_HEALTH_LOG and QR_HEALTH_ENV move the three files, QR_HEALTH_NOW sets the clock (epoch seconds), and
@@ -32,8 +34,10 @@ today=$(date -u +%Y-%m-%d)
 hour=$(date -u +%H)
 age() { f="$1"; [ -e "$f" ] && echo $(( now - $(stat -c %Y "$f") )) || echo 999999; }
 pm_on=1; [ "$(systemctl is-enabled qr-pm-polymarket 2>/dev/null)" = "enabled" ] || pm_on=0
+dr_on=1; [ "$(systemctl is-enabled qr-pm-deribit 2>/dev/null)" = "enabled" ] || dr_on=0
 for u in qr-pm-polymarket qr-pm-deribit qr-surface.timer qr-yield.timer; do
   [ "$u" = "qr-pm-polymarket" ] && [ "$pm_on" = 0 ] && continue
+  [ "$u" = "qr-pm-deribit" ] && [ "$dr_on" = 0 ] && continue
   st=$(systemctl is-active "$u" 2>/dev/null)
   [ "$st" = "active" ] || bad="$bad $u:$st"
 done

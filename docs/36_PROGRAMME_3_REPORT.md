@@ -276,3 +276,15 @@ On the owner's "ok stop it". Nothing run through the engine, nothing registered.
   implied. Restarting the recorder would not reopen it; a new read needs a new registration.
 
 Programme 3's final count: three fails (v1, P3-C, v3) and one closed unread (v2).
+
+## 11. 11 December 2026 — the Deribit companion recorder stopped
+
+On the owner's word ("ok stop the deribit recorder too") `qr-pm-deribit` was stopped and disabled on the box at
+08:27 UTC. It was the wedge's Deribit companion and fed nothing after the family closed (§9, §10). The whole
+recording is on the laptop (`~/qr/lake/mirror/polymarket_live/deribit/`, 82 day folders, 21 September → 11 December,
+1,948 files, 494,660,178 bytes — the same count and bytes as the box, every gzip file tested). The box copy
+(`/root/pm/data/deribit`, 484 MB) was left in place; nothing was deleted. The health check skips a disabled
+`qr-pm-deribit` as it does a disabled Polymarket unit (`deploy/surface/recorder_health.sh`, old script kept as
+`/root/pm/recorder_health.sh.bak-2026-12-11`; a dry run after the stop showed no alert). Still running: the hourly
+surface recorder (`qr-surface.timer`), `qr-yield.timer`, the ETF/flow collectors, the desk sheet, the disk and health
+checks. Nothing run through the engine, nothing registered.

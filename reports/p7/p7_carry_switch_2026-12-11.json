@@ -1,0 +1,91 @@
+{
+ "seq": 1185,
+ "stats": {
+  "days": 2054,
+  "days_in_carry": 934,
+  "switches": 12,
+  "rule_total_pct": 40.05,
+  "bill_total_pct": 15.3,
+  "always_in_total_pct": 37.01,
+  "excess_over_bill_pts_a_year": 4.4,
+  "excess_t_nw30": 4.16,
+  "shifted_calendar_p": 0.003,
+  "shifts": 1995,
+  "years_ahead": 5
+ },
+ "years": [
+  {
+   "year": 2020,
+   "days": 336,
+   "days_in_carry": 296,
+   "switches": 3,
+   "rule_pct": 7.62,
+   "bill_pct": 0.24,
+   "always_in_pct": 7.76,
+   "verdict": "ahead"
+  },
+  {
+   "year": 2021,
+   "days": 365,
+   "days_in_carry": 324,
+   "switches": 2,
+   "rule_pct": 15.11,
+   "bill_pct": 0.05,
+   "always_in_pct": 15.36,
+   "verdict": "ahead"
+  },
+  {
+   "year": 2022,
+   "days": 365,
+   "days_in_carry": 132,
+   "switches": 1,
+   "rule_pct": 2.62,
+   "bill_pct": 2.02,
+   "always_in_pct": 2.09,
+   "verdict": "ahead"
+  },
+  {
+   "year": 2023,
+   "days": 365,
+   "days_in_carry": 5,
+   "switches": 1,
+   "rule_pct": 5.22,
+   "bill_pct": 5.06,
+   "always_in_pct": 3.88,
+   "verdict": "ahead"
+  },
+  {
+   "year": 2024,
+   "days": 366,
+   "days_in_carry": 145,
+   "switches": 4,
+   "rule_pct": 6.57,
+   "bill_pct": 4.98,
+   "always_in_pct": 6.03,
+   "verdict": "ahead"
+  },
+  {
+   "year": 2025,
+   "days": 257,
+   "days_in_carry": 32,
+   "switches": 1,
+   "rule_pct": 2.91,
+   "bill_pct": 2.95,
+   "always_in_pct": 1.88,
+   "verdict": "behind"
+  }
+ ],
+ "checks": {
+  "t>=3 and >=2 pts a year over the bill": true,
+  "not behind always-in": true,
+  "shifted-calendar p<=0.05": true,
+  "ahead of the bill in >=4 of 6 years": true
+ },
+ "verdict": "PASS",
+ "latest": {
+  "date": "2026-08-31",
+  "funding_30d_annualised_pct": 7.39,
+  "bill_pct": 3.74,
+  "hurdle_in_pct": 11.48
+ }
+}

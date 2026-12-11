@@ -1,0 +1,14 @@
+{
+ "seq": 1187,
+ "stats": {
+  "days": 351,
+  "days_in_carry": 0,
+  "in_carry_on_first_day": false,
+  "switches": 0,
+  "rule_total_pct": 3.53,
+  "bill_total_pct": 3.53,
+  "always_in_total_pct": 1.56,
+  "rule_minus_bill_pts": 0.0
+ },
+ "verdict": "CONSISTENT"
+}

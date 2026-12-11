@@ -99,6 +99,26 @@ def evaluate(funding: pd.Series, close: pd.Series, bill_daily: pd.Series, start:
                        "bill_pct": round(100 * float(known_bill.iloc[-1]), 2), "hurdle_in_pct": round(100 * (2 * float(known_bill.iloc[-1]) + MARGIN), 2)}}
 
 
+def evaluate_holdout(funding: pd.Series, close: pd.Series, bill_daily: pd.Series, start: str, end: str, first: str = "2020-01-31") -> dict:
+    """The holdout as amendment 1 reads it: the in/out sequence runs from `first` and the window is cut from it."""
+    signal = funding.rolling(LOOKBACK).mean() * 365
+    known_bill = bill_daily.shift(1)
+    unit_ret = close.pct_change() + funding
+    live = funding.index >= pd.Timestamp(first, tz="UTC")
+    pos_all = positions(signal[live], known_bill[live])
+    rule_all = book(pos_all, unit_ret[live], bill_daily[live])
+    win = (pos_all.index >= pd.Timestamp(start, tz="UTC")) & (pos_all.index <= pd.Timestamp(end, tz="UTC"))
+    pos, rule = pos_all[win], rule_all[win]
+    bills = bill_daily.reindex(pos.index) / 365
+    always = unit_ret.reindex(pos.index) / 2
+    stats = {"days": int(len(pos)), "days_in_carry": int(pos.sum()), "in_carry_on_first_day": bool(pos.iloc[0]),
+             "switches": int(pos_all.diff().abs().fillna(0)[win].sum()),
+             "rule_total_pct": round(100 * float(rule.sum()), 2), "bill_total_pct": round(100 * float(bills.sum()), 2),
+             "always_in_total_pct": round(100 * float(always.sum()), 2)}
+    stats["rule_minus_bill_pts"] = round(stats["rule_total_pct"] - stats["bill_total_pct"], 2)
+    return {"stats": stats, "verdict": "CONSISTENT" if stats["rule_minus_bill_pts"] >= -0.25 else "CONTRADICTS"}
+
+
 def render(out: dict, start: str, end: str, seq: int | None) -> str:
     s = out["stats"]
     lines = [f"# `{HYP}` — in-sample {start} → {end}: **{out['verdict']}**" + (f" (trial-log run seq {seq})" if seq is not None else ""), "",
@@ -121,6 +141,7 @@ def main(argv=None) -> int:
     ap.add_argument("--end", default="2025-09-14")
     ap.add_argument("--date", default=str(pd.Timestamp.now("UTC").date()))
     ap.add_argument("--out", type=Path, default=Path("reports") / "p7")
+    ap.add_argument("--holdout", action="store_true", help="read the window as the holdout (amendment 1): state carried over, one reading")
     ap.add_argument("--dry-run", action="store_true", dest="dry_run", help="count the days only; no return read, nothing logged")
     a = ap.parse_args(argv)
     from qr.config import paths
@@ -140,8 +161,20 @@ def main(argv=None) -> int:
     print(f"{len(inside)} daily bars inside {a.start} → {a.end}; unit bars {df.index.min().date()} → {df.index.max().date()}")
     if a.dry_run:
         return 0
-    rec = TrialLog(p.ensure().trial_log).run(HYP, "carry_bill_switch", {"lookback": LOOKBACK, "margin": MARGIN, "window": [a.start, a.end], "engine": "scripts/p7_carry_switch.py"},
+    rec = TrialLog(p.ensure().trial_log).run(HYP, "carry_bill_switch", {"lookback": LOOKBACK, "margin": MARGIN, "window": [a.start, a.end], "holdout": bool(a.holdout), "engine": "scripts/p7_carry_switch.py"},
                                              f"{MARKET} {SYMBOL}", variants=1, manifest_hash=lake.manifest_hash())
+    if a.holdout:
+        out = evaluate_holdout(df["perp_funding_rate"], df["close"], bill_daily, a.start, a.end)
+        s = out["stats"]
+        md = (f"# `{HYP}` — holdout {a.start} → {a.end}: **{out['verdict']}** (trial-log run seq {rec.seq})\n\n"
+              f"Return on capital at 1×, percent, over the window: rule {s['rule_total_pct']}, bill {s['bill_total_pct']}, always in {s['always_in_total_pct']}; "
+              f"rule minus bill {s['rule_minus_bill_pts']} points (consistent if at least −0.25).\n"
+              f"{s['days_in_carry']} of {s['days']} days in the carry, {s['switches']} switches; in the carry on the first day: {s['in_carry_on_first_day']}.\n")
+        a.out.mkdir(parents=True, exist_ok=True)
+        (a.out / f"p7_carry_switch_holdout_{a.date}.md").write_text(md)
+        (a.out / f"p7_carry_switch_holdout_{a.date}.json").write_text(json.dumps({"seq": rec.seq, **out}, indent=1, default=str))
+        print(md)
+        return 0
     out = evaluate(df["perp_funding_rate"], df["close"], bill_daily, a.start, a.end)
     a.out.mkdir(parents=True, exist_ok=True)
     md = render(out, a.start, a.end, rec.seq)

@@ -64,3 +64,15 @@ def test_the_signal_uses_nothing_after_the_decision_day():
     full = p7.positions(f.rolling(p7.LOOKBACK).mean() * 365, bill.shift(1))
     cut = p7.positions(f.iloc[:300].rolling(p7.LOOKBACK).mean() * 365, bill.shift(1).iloc[:300])
     assert full.iloc[:300].tolist() == cut.tolist()
+
+
+def test_the_holdout_carries_the_open_position_over_the_boundary_and_reads_against_the_bill():
+    n = 600
+    i = idx(n)
+    f = np.full(n, 0.30 / 365)                       # in the carry from day 31 on, never out
+    out = p7.evaluate_holdout(pd.Series(f, index=i), pd.Series(1.0, index=i), pd.Series(0.02, index=i), str(i[400].date()), str(i[499].date()), first=str(i[30].date()))
+    s = out["stats"]
+    assert s["days"] == 100 and s["days_in_carry"] == 100 and s["in_carry_on_first_day"] and s["switches"] == 0
+    assert abs(s["rule_total_pct"] - 100 * 100 * 0.15 / 365) < 0.01 and out["verdict"] == "CONSISTENT"
+    low = p7.evaluate_holdout(pd.Series(np.full(n, -0.30 / 365), index=i), pd.Series(1.0, index=i), pd.Series(0.02, index=i), str(i[400].date()), str(i[499].date()), first=str(i[30].date()))
+    assert low["stats"]["days_in_carry"] == 0 and low["stats"]["rule_minus_bill_pts"] == 0 and low["verdict"] == "CONSISTENT"

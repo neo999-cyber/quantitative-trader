@@ -1,0 +1,5258 @@
+{
+ "by_year": [
+  {
+   "year": 2015,
+   "filings": 44,
+   "offers": 44,
+   "listed_offers": 30
+  },
+  {
+   "year": 2016,
+   "filings": 38,
+   "offers": 38,
+   "listed_offers": 14
+  },
+  {
+   "year": 2017,
+   "filings": 43,
+   "offers": 43,
+   "listed_offers": 10
+  },
+  {
+   "year": 2018,
+   "filings": 46,
+   "offers": 44,
+   "listed_offers": 17
+  },
+  {
+   "year": 2019,
+   "filings": 43,
+   "offers": 43,
+   "listed_offers": 13
+  },
+  {
+   "year": 2020,
+   "filings": 49,
+   "offers": 49,
+   "listed_offers": 19
+  },
+  {
+   "year": 2021,
+   "filings": 53,
+   "offers": 52,
+   "listed_offers": 23
+  },
+  {
+   "year": 2022,
+   "filings": 44,
+   "offers": 44,
+   "listed_offers": 20
+  },
+  {
+   "year": 2023,
+   "filings": 40,
+   "offers": 36,
+   "listed_offers": 12
+  },
+  {
+   "year": 2024,
+   "filings": 48,
+   "offers": 45,
+   "listed_offers": 11
+  },
+  {
+   "year": 2025,
+   "filings": 33,
+   "offers": 32,
+   "listed_offers": 8
+  },
+  {
+   "year": 2026,
+   "filings": 48,
+   "offers": 48,
+   "listed_offers": 17
+  }
+ ],
+ "offers": [
+  {
+   "adsh": "0001193125-15-003449",
+   "date": "2015-01-07",
+   "cik": "0001589526",
+   "name": "Hennessy Capital Acquisition Corp.  (BLBD)  (CIK 0001589526)",
+   "sic": "3713",
+   "ticker": "BLBD",
+   "listed": true,
+   "last": "2015-01-07"
+  },
+  {
+   "adsh": "0001193125-15-004875",
+   "date": "2015-01-08",
+   "cik": "0001116284",
+   "name": "EXFO INC.  (CIK 0001116284)",
+   "sic": "3825",
+   "ticker": "",
+   "listed": false,
+   "last": "2015-01-08"
+  },
+  {
+   "adsh": "0001193125-15-033216",
+   "date": "2015-02-04",
+   "cik": "0001616000",
+   "name": "Xenia Hotels & Resorts, Inc.  (XHR)  (CIK 0001616000)",
+   "sic": "7011",
+   "ticker": "XHR",
+   "listed": true,
+   "last": "2015-02-04"
+  },
+  {
+   "adsh": "0001193125-15-038366",
+   "date": "2015-02-09",
+   "cik": "0000849869",
+   "name": "SILGAN HOLDINGS INC  (SLGN)  (CIK 0000849869)",
+   "sic": "3411",
+   "ticker": "SLGN",
+   "listed": true,
+   "last": "2015-02-09"
+  },
+  {
+   "adsh": "0001193125-15-040803",
+   "date": "2015-02-10",
+   "cik": "0001000045",
+   "name": "NICHOLAS FINANCIAL INC  (NICK)  (CIK 0001000045)",
+   "sic": "6153",
+   "ticker": "NICK",
+   "listed": true,
+   "last": "2015-02-10"
+  },
+  {
+   "adsh": "0001174947-15-000234",
+   "date": "2015-02-17",
+   "cik": "0000036840",
+   "name": "FIRST REAL ESTATE INVESTMENT TRUST OF NEW JERSEY  (FREVS)  (CIK 0000036840)",
+   "sic": "6798",
+   "ticker": "FREVS",
+   "listed": true,
+   "last": "2015-02-17"
+  },
+  {
+   "adsh": "0001193125-15-057309",
+   "date": "2015-02-23",
+   "cik": "0001331875",
+   "name": "Fidelity National Financial, Inc.  (FNF)  (CIK 0001331875)",
+   "sic": "6361",
+   "ticker": "FNF",
+   "listed": true,
+   "last": "2015-02-23"
+  },
+  {
+   "adsh": "0001193125-15-090175",
+   "date": "2015-03-13",
+   "cik": "0001635165",
+   "name": "Malibu Boats Holdings, LLC  (CIK 0001635165)",
+   "sic": "3730",
+   "ticker": "",
+   "listed": false,
+   "last": "2015-03-13"
+  },
+  {
+   "adsh": "0001144204-15-016357",
+   "date": "2015-03-16",
+   "cik": "0000860518",
+   "name": "ITEX CORP  (CIK 0000860518)",
+   "sic": "7389",
+   "ticker": "",
+   "listed": false,
+   "last": "2015-03-16"
+  },
+  {
+   "adsh": "0000921895-15-000742",
+   "date": "2015-03-27",
+   "cik": "0000089270",
+   "name": "SL INDUSTRIES INC  (CIK 0000089270)",
+   "sic": "3679",
+   "ticker": "",
+   "listed": false,
+   "last": "2015-03-27"
+  },
+  {
+   "adsh": "0001144204-15-020767",
+   "date": "2015-04-02",
+   "cik": "0001509223",
+   "name": "Renren Inc.  (MTBLY)  (CIK 0001509223)",
+   "sic": "7374",
+   "ticker": "MTBLY",
+   "listed": true,
+   "last": "2015-04-02"
+  },
+  {
+   "adsh": "0001193125-15-120088",
+   "date": "2015-04-06",
+   "cik": "0001598085",
+   "name": "Diversified Real Asset Income Fund  (CIK 0001598085)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2015-04-06"
+  },
+  {
+   "adsh": "0001437749-15-007827",
+   "date": "2015-04-22",
+   "cik": "0000320340",
+   "name": "INTELLIGENT SYSTEMS CORP  (CCRD)  (CIK 0000320340)",
+   "sic": "3452",
+   "ticker": "CCRD",
+   "listed": true,
+   "last": "2015-04-22"
+  },
+  {
+   "adsh": "0001047469-15-003956",
+   "date": "2015-04-27",
+   "cik": "0000001750",
+   "name": "AAR CORP  (AIR)  (CIK 0000001750)",
+   "sic": "3720",
+   "ticker": "AIR",
+   "listed": true,
+   "last": "2015-04-27"
+  },
+  {
+   "adsh": "0001047469-15-003939",
+   "date": "2015-04-27",
+   "cik": "0001030894",
+   "name": "CELESTICA INC  (CLS)  (CIK 0001030894)",
+   "sic": "3672",
+   "ticker": "CLS",
+   "listed": true,
+   "last": "2015-04-27"
+  },
+  {
+   "adsh": "0001193125-15-152349",
+   "date": "2015-04-28",
+   "cik": "0000829365",
+   "name": "NAM TAI PROPERTY INC.  (NTPIF)  (CIK 0000829365)",
+   "sic": "3679",
+   "ticker": "NTPIF",
+   "listed": true,
+   "last": "2015-04-28"
+  },
+  {
+   "adsh": "0001193125-15-167730",
+   "date": "2015-05-04",
+   "cik": "0001569391",
+   "name": "KCG Holdings, Inc.  (CIK 0001569391)",
+   "sic": "6211",
+   "ticker": "",
+   "listed": false,
+   "last": "2015-05-04"
+  },
+  {
+   "adsh": "0001047469-15-004802",
+   "date": "2015-05-15",
+   "cik": "0000808326",
+   "name": "EMCORE CORP  (EMKR)  (CIK 0000808326)",
+   "sic": "3674",
+   "ticker": "EMKR",
+   "listed": true,
+   "last": "2015-05-15"
+  },
+  {
+   "adsh": "0001185185-15-001346",
+   "date": "2015-05-18",
+   "cik": "0001418121",
+   "name": "Apple Hospitality REIT, Inc.  (APLE)  (CIK 0001418121)",
+   "sic": "6798",
+   "ticker": "APLE",
+   "listed": true,
+   "last": "2015-05-18"
+  },
+  {
+   "adsh": "0001206774-15-001864",
+   "date": "2015-06-01",
+   "cik": "0000896923",
+   "name": "DELAWARE INVESTMENTS DIVIDEND & INCOME FUND, INC  (CIK 0000896923)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2015-06-01"
+  },
+  {
+   "adsh": "0001144204-15-035126",
+   "date": "2015-06-02",
+   "cik": "0001526113",
+   "name": "Global Net Lease, Inc.  (GNL, GNL-PA, GNL-PB, GNL-PD, GNL-PE)  (CIK 0001526113)",
+   "sic": "6798",
+   "ticker": "GNL",
+   "listed": true,
+   "last": "2015-06-02"
+  },
+  {
+   "adsh": "0000930413-15-002720",
+   "date": "2015-06-03",
+   "cik": "0000030697",
+   "name": "Wendy's Co  (WEN)  (CIK 0000030697)",
+   "sic": "5810",
+   "ticker": "WEN",
+   "listed": true,
+   "last": "2015-06-03"
+  },
+  {
+   "adsh": "0001193125-15-212656",
+   "date": "2015-06-04",
+   "cik": "0000900075",
+   "name": "COPART INC  (CPRT)  (CIK 0000900075)",
+   "sic": "5500",
+   "ticker": "CPRT",
+   "listed": true,
+   "last": "2015-06-04"
+  },
+  {
+   "adsh": "0001174947-15-001014",
+   "date": "2015-06-08",
+   "cik": "0001387467",
+   "name": "ALPHA & OMEGA SEMICONDUCTOR Ltd  (AOSL)  (CIK 0001387467)",
+   "sic": "3674",
+   "ticker": "AOSL",
+   "listed": true,
+   "last": "2015-06-08"
+  },
+  {
+   "adsh": "0000950162-15-000045",
+   "date": "2015-06-26",
+   "cik": "0001110650",
+   "name": "GLOBAL SOURCES LTD /BERMUDA  (CIK 0001110650)",
+   "sic": "7310",
+   "ticker": "",
+   "listed": false,
+   "last": "2015-06-26"
+  },
+  {
+   "adsh": "0001193125-15-241079",
+   "date": "2015-06-30",
+   "cik": "0000862692",
+   "name": "CRYO CELL INTERNATIONAL INC  (CCEL)  (CIK 0000862692)",
+   "sic": "8090",
+   "ticker": "CCEL",
+   "listed": true,
+   "last": "2015-06-30"
+  },
+  {
+   "adsh": "0001047469-15-005969",
+   "date": "2015-07-06",
+   "cik": "0001475841",
+   "name": "National Bank Holdings Corp  (NBHC)  (CIK 0001475841)",
+   "sic": "6021",
+   "ticker": "NBHC",
+   "listed": true,
+   "last": "2015-07-06"
+  },
+  {
+   "adsh": "0001047469-15-006251",
+   "date": "2015-07-23",
+   "cik": "0001176373",
+   "name": "TIER REIT INC  (CIK 0001176373)",
+   "sic": "6798",
+   "ticker": "",
+   "listed": false,
+   "last": "2015-07-23"
+  },
+  {
+   "adsh": "0001193125-15-273932",
+   "date": "2015-08-03",
+   "cik": "0000829365",
+   "name": "NAM TAI PROPERTY INC.  (NTPIF)  (CIK 0000829365)",
+   "sic": "3679",
+   "ticker": "NTPIF",
+   "listed": true,
+   "last": "2015-08-03"
+  },
+  {
+   "adsh": "0001193125-15-281965",
+   "date": "2015-08-07",
+   "cik": "0000068505",
+   "name": "Motorola Solutions, Inc.  (MSI)  (CIK 0000068505)",
+   "sic": "3663",
+   "ticker": "MSI",
+   "listed": true,
+   "last": "2015-08-07"
+  },
+  {
+   "adsh": "0001174947-15-001377",
+   "date": "2015-08-20",
+   "cik": "0001145255",
+   "name": "HENNESSY ADVISORS INC  (HNNA, HNNAZ)  (CIK 0001145255)",
+   "sic": "6282",
+   "ticker": "HNNA",
+   "listed": true,
+   "last": "2015-08-20"
+  },
+  {
+   "adsh": "0001193125-15-299386",
+   "date": "2015-08-24",
+   "cik": "0000745308",
+   "name": "ST JOE CO  (JOE)  (CIK 0000745308)",
+   "sic": "6552",
+   "ticker": "JOE",
+   "listed": true,
+   "last": "2015-08-24"
+  },
+  {
+   "adsh": "0001144204-15-051408",
+   "date": "2015-08-24",
+   "cik": "0001342068",
+   "name": "Actions Semiconductor Co., Ltd.  (CIK 0001342068)",
+   "sic": "3674",
+   "ticker": "",
+   "listed": false,
+   "last": "2015-08-24"
+  },
+  {
+   "adsh": "0001193125-15-310062",
+   "date": "2015-09-02",
+   "cik": "0000012659",
+   "name": "H&R BLOCK INC  (HRB)  (CIK 0000012659)",
+   "sic": "7200",
+   "ticker": "HRB",
+   "listed": true,
+   "last": "2015-09-02"
+  },
+  {
+   "adsh": "0001047469-15-008165",
+   "date": "2015-10-30",
+   "cik": "0001080014",
+   "name": "THERAVANCE INC  (INVA)  (CIK 0001080014)",
+   "sic": "2834",
+   "ticker": "INVA",
+   "listed": true,
+   "last": "2015-10-30"
+  },
+  {
+   "adsh": "0001144204-15-062063",
+   "date": "2015-11-02",
+   "cik": "0000832488",
+   "name": "MAM SOFTWARE GROUP, INC.  (CIK 0000832488)",
+   "sic": "7372",
+   "ticker": "",
+   "listed": false,
+   "last": "2015-11-02"
+  },
+  {
+   "adsh": "0001193125-15-375651",
+   "date": "2015-11-12",
+   "cik": "0001327978",
+   "name": "Dividend Capital Diversified Property Fund Inc.  (CIK 0001327978)",
+   "sic": "6798",
+   "ticker": "",
+   "listed": false,
+   "last": "2015-11-12"
+  },
+  {
+   "adsh": "0001193125-15-376338",
+   "date": "2015-11-13",
+   "cik": "0000070866",
+   "name": "NCR CORP  (VYX, NCRRP)  (CIK 0000070866)",
+   "sic": "3578",
+   "ticker": "VYX",
+   "listed": true,
+   "last": "2015-11-13"
+  },
+  {
+   "adsh": "0001567619-15-001495",
+   "date": "2015-11-17",
+   "cik": "0001407298",
+   "name": "Fly Leasing Ltd  (CIK 0001407298)",
+   "sic": "7350",
+   "ticker": "",
+   "listed": false,
+   "last": "2015-11-17"
+  },
+  {
+   "adsh": "0001047469-15-008718",
+   "date": "2015-11-17",
+   "cik": "0001018164",
+   "name": "WILLIS LEASE FINANCE CORP  (WLFC)  (CIK 0001018164)",
+   "sic": "5080",
+   "ticker": "WLFC",
+   "listed": true,
+   "last": "2015-11-17"
+  },
+  {
+   "adsh": "0001193125-15-385933",
+   "date": "2015-11-24",
+   "cik": "0000900075",
+   "name": "COPART INC  (CPRT)  (CIK 0000900075)",
+   "sic": "5500",
+   "ticker": "CPRT",
+   "listed": true,
+   "last": "2015-11-24"
+  },
+  {
+   "adsh": "0001193125-15-397182",
+   "date": "2015-12-08",
+   "cik": "0001000753",
+   "name": "INSPERITY, INC.  (NSP)  (CIK 0001000753)",
+   "sic": "7363",
+   "ticker": "NSP",
+   "listed": true,
+   "last": "2015-12-08"
+  },
+  {
+   "adsh": "0001047469-15-009182",
+   "date": "2015-12-14",
+   "cik": "0000886206",
+   "name": "FRANKLIN COVEY CO  (FC)  (CIK 0000886206)",
+   "sic": "8741",
+   "ticker": "FC",
+   "listed": true,
+   "last": "2015-12-14"
+  },
+  {
+   "adsh": "0001567619-15-001580",
+   "date": "2015-12-17",
+   "cik": "0001610114",
+   "name": "New Senior Investment Group Inc.  (CIK 0001610114)",
+   "sic": "6798",
+   "ticker": "",
+   "listed": false,
+   "last": "2015-12-17"
+  },
+  {
+   "adsh": "0001567619-16-001653",
+   "date": "2016-01-12",
+   "cik": "0001587755",
+   "name": "Intrawest Resorts Holdings, Inc.  (CIK 0001587755)",
+   "sic": "7990",
+   "ticker": "",
+   "listed": false,
+   "last": "2016-01-12"
+  },
+  {
+   "adsh": "0001193125-16-451364",
+   "date": "2016-02-05",
+   "cik": "0001380393",
+   "name": "Fortress Investment Group LLC  (CIK 0001380393)",
+   "sic": "6282",
+   "ticker": "",
+   "listed": false,
+   "last": "2016-02-05"
+  },
+  {
+   "adsh": "0001193125-16-452311",
+   "date": "2016-02-05",
+   "cik": "0001327978",
+   "name": "Dividend Capital Diversified Property Fund Inc.  (CIK 0001327978)",
+   "sic": "6798",
+   "ticker": "",
+   "listed": false,
+   "last": "2016-02-05"
+  },
+  {
+   "adsh": "0001193125-16-458567",
+   "date": "2016-02-11",
+   "cik": "0001520566",
+   "name": "Nationstar Mortgage Holdings Inc.  (CIK 0001520566)",
+   "sic": "6162",
+   "ticker": "",
+   "listed": false,
+   "last": "2016-02-11"
+  },
+  {
+   "adsh": "0001047469-16-010267",
+   "date": "2016-02-22",
+   "cik": "0001053706",
+   "name": "CRA INTERNATIONAL, INC.  (CRAI)  (CIK 0001053706)",
+   "sic": "8111",
+   "ticker": "CRAI",
+   "listed": true,
+   "last": "2016-02-22"
+  },
+  {
+   "adsh": "0001047469-16-010960",
+   "date": "2016-03-10",
+   "cik": "0001371489",
+   "name": "Information Services Group Inc.  (III)  (CIK 0001371489)",
+   "sic": "8742",
+   "ticker": "III",
+   "listed": true,
+   "last": "2016-03-10"
+  },
+  {
+   "adsh": "0001047469-16-011081",
+   "date": "2016-03-14",
+   "cik": "0001362925",
+   "name": "Planet Payment Inc  (CIK 0001362925)",
+   "sic": "7389",
+   "ticker": "",
+   "listed": false,
+   "last": "2016-03-14"
+  },
+  {
+   "adsh": "0001047469-16-011653",
+   "date": "2016-03-28",
+   "cik": "0001519061",
+   "name": "Trinseo S.A.  (TSE)  (CIK 0001519061)",
+   "sic": "2821",
+   "ticker": "TSE",
+   "listed": true,
+   "last": "2016-03-28"
+  },
+  {
+   "adsh": "0001193125-16-536846",
+   "date": "2016-04-11",
+   "cik": "0001001258",
+   "name": "ASTA FUNDING INC  (CIK 0001001258)",
+   "sic": "6153",
+   "ticker": "",
+   "listed": false,
+   "last": "2016-04-11"
+  },
+  {
+   "adsh": "0001144204-16-096127",
+   "date": "2016-04-25",
+   "cik": "0001476204",
+   "name": "PHILLIPS EDISON GROCERY CENTER REIT I, INC.  (PECO)  (CIK 0001476204)",
+   "sic": "6798",
+   "ticker": "PECO",
+   "listed": true,
+   "last": "2016-04-25"
+  },
+  {
+   "adsh": "0001571049-16-014463",
+   "date": "2016-04-29",
+   "cik": "0000812090",
+   "name": "ZWEIG FUND INC /MD/  (CIK 0000812090)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2016-04-29"
+  },
+  {
+   "adsh": "0001571049-16-014465",
+   "date": "2016-04-29",
+   "cik": "0000836412",
+   "name": "ZWEIG TOTAL RETURN FUND INC  (ZTR)  (CIK 0000836412)",
+   "sic": "",
+   "ticker": "ZTR",
+   "listed": false,
+   "last": "2016-04-29"
+  },
+  {
+   "adsh": "0001387131-16-005299",
+   "date": "2016-05-06",
+   "cik": "0001327978",
+   "name": "Dividend Capital Diversified Property Fund Inc.  (CIK 0001327978)",
+   "sic": "6798",
+   "ticker": "",
+   "listed": false,
+   "last": "2016-05-06"
+  },
+  {
+   "adsh": "0001047469-16-013041",
+   "date": "2016-05-10",
+   "cik": "0001293282",
+   "name": "TechTarget Inc  (TTGT)  (CIK 0001293282)",
+   "sic": "7389",
+   "ticker": "TTGT",
+   "listed": true,
+   "last": "2016-05-10"
+  },
+  {
+   "adsh": "0001047469-16-013044",
+   "date": "2016-05-10",
+   "cik": "0000865752",
+   "name": "Monster Beverage Corp  (MNST)  (CIK 0000865752)",
+   "sic": "2086",
+   "ticker": "MNST",
+   "listed": true,
+   "last": "2016-05-10"
+  },
+  {
+   "adsh": "0001193125-16-584866",
+   "date": "2016-05-10",
+   "cik": "0000883237",
+   "name": "VIRTUS INVESTMENT PARTNERS, INC.  (VRTS)  (CIK 0000883237)",
+   "sic": "6282",
+   "ticker": "VRTS",
+   "listed": true,
+   "last": "2016-05-10"
+  },
+  {
+   "adsh": "0001193125-16-597801",
+   "date": "2016-05-23",
+   "cik": "0001089872",
+   "name": "GAIAM, INC  (GAIA)  (CIK 0001089872)",
+   "sic": "7812",
+   "ticker": "GAIA",
+   "listed": true,
+   "last": "2016-05-23"
+  },
+  {
+   "adsh": "0001206774-16-006118",
+   "date": "2016-06-01",
+   "cik": "0000896923",
+   "name": "DELAWARE INVESTMENTS DIVIDEND & INCOME FUND, INC  (CIK 0000896923)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2016-06-01"
+  },
+  {
+   "adsh": "0001144204-16-111880",
+   "date": "2016-07-07",
+   "cik": "0001003078",
+   "name": "MSC INDUSTRIAL DIRECT CO INC  (MSM)  (CIK 0001003078)",
+   "sic": "5084",
+   "ticker": "MSM",
+   "listed": true,
+   "last": "2016-07-07"
+  },
+  {
+   "adsh": "0001193125-16-644979",
+   "date": "2016-07-11",
+   "cik": "0001585583",
+   "name": "Del Taco Restaurants, Inc.  (CIK 0001585583)",
+   "sic": "5812",
+   "ticker": "",
+   "listed": false,
+   "last": "2016-07-11"
+  },
+  {
+   "adsh": "0000939057-16-000914",
+   "date": "2016-07-13",
+   "cik": "0001401564",
+   "name": "First Financial Northwest, Inc.  (FFNW)  (CIK 0001401564)",
+   "sic": "6036",
+   "ticker": "FFNW",
+   "listed": true,
+   "last": "2016-07-13"
+  },
+  {
+   "adsh": "0001387131-16-006354",
+   "date": "2016-08-05",
+   "cik": "0001327978",
+   "name": "Dividend Capital Diversified Property Fund Inc.  (CIK 0001327978)",
+   "sic": "6798",
+   "ticker": "",
+   "listed": false,
+   "last": "2016-08-05"
+  },
+  {
+   "adsh": "0000940394-16-002954",
+   "date": "2016-08-25",
+   "cik": "0001070732",
+   "name": "EATON VANCE SENIOR INCOME TRUST  (EVF)  (CIK 0001070732)",
+   "sic": "",
+   "ticker": "EVF",
+   "listed": false,
+   "last": "2016-08-25"
+  },
+  {
+   "adsh": "0000940394-16-002955",
+   "date": "2016-08-25",
+   "cik": "0001258623",
+   "name": "EATON VANCE SENIOR FLOATING RATE TRUST  (EFR)  (CIK 0001258623)",
+   "sic": "",
+   "ticker": "EFR",
+   "listed": false,
+   "last": "2016-08-25"
+  },
+  {
+   "adsh": "0001571049-16-017780",
+   "date": "2016-08-26",
+   "cik": "0001129155",
+   "name": "MARINE PRODUCTS CORP  (MPX)  (CIK 0001129155)",
+   "sic": "3730",
+   "ticker": "MPX",
+   "listed": true,
+   "last": "2016-08-26"
+  },
+  {
+   "adsh": "0001104659-16-141984",
+   "date": "2016-08-30",
+   "cik": "0001634453",
+   "name": "Triloma EIG Global Energy Term Fund I  (CIK 0001634453)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2016-08-30"
+  },
+  {
+   "adsh": "0001104659-16-141985",
+   "date": "2016-08-30",
+   "cik": "0001636365",
+   "name": "Triloma EIG Global Energy Fund  (CIK 0001636365)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2016-08-30"
+  },
+  {
+   "adsh": "0001193125-16-739187",
+   "date": "2016-10-17",
+   "cik": "0000849869",
+   "name": "SILGAN HOLDINGS INC  (SLGN)  (CIK 0000849869)",
+   "sic": "3411",
+   "ticker": "SLGN",
+   "listed": true,
+   "last": "2016-10-17"
+  },
+  {
+   "adsh": "0001193125-16-740261",
+   "date": "2016-10-18",
+   "cik": "0001084765",
+   "name": "RESOURCES CONNECTION INC  (RGP)  (CIK 0001084765)",
+   "sic": "7389",
+   "ticker": "RGP",
+   "listed": true,
+   "last": "2016-10-18"
+  },
+  {
+   "adsh": "0001193125-16-748797",
+   "date": "2016-10-27",
+   "cik": "0001307748",
+   "name": "InvenTrust Properties Corp.  (IVT)  (CIK 0001307748)",
+   "sic": "6798",
+   "ticker": "IVT",
+   "listed": true,
+   "last": "2016-10-27"
+  },
+  {
+   "adsh": "0001193125-16-761333",
+   "date": "2016-11-07",
+   "cik": "0001085621",
+   "name": "Actua Corp  (CIK 0001085621)",
+   "sic": "7371",
+   "ticker": "",
+   "listed": false,
+   "last": "2016-11-07"
+  },
+  {
+   "adsh": "0001327978-16-000046",
+   "date": "2016-11-09",
+   "cik": "0001327978",
+   "name": "Dividend Capital Diversified Property Fund Inc.  (CIK 0001327978)",
+   "sic": "6798",
+   "ticker": "",
+   "listed": false,
+   "last": "2016-11-09"
+  },
+  {
+   "adsh": "0001193125-16-769691",
+   "date": "2016-11-16",
+   "cik": "0001326583",
+   "name": "WebMD Health Corp.  (CIK 0001326583)",
+   "sic": "7389",
+   "ticker": "",
+   "listed": false,
+   "last": "2016-11-16"
+  },
+  {
+   "adsh": "0001571049-16-020155",
+   "date": "2016-11-25",
+   "cik": "0000812090",
+   "name": "ZWEIG FUND INC /MD/  (CIK 0000812090)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2016-11-25"
+  },
+  {
+   "adsh": "0001571049-16-020157",
+   "date": "2016-11-25",
+   "cik": "0000836412",
+   "name": "VIRTUS GLOBAL DIVIDEND & INCOME FUND INC.  (ZTR)  (CIK 0000836412)",
+   "sic": "",
+   "ticker": "ZTR",
+   "listed": false,
+   "last": "2016-11-25"
+  },
+  {
+   "adsh": "0001104659-16-159351",
+   "date": "2016-11-28",
+   "cik": "0001634453",
+   "name": "Triloma EIG Energy Income Fund - Term I  (CIK 0001634453)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2016-11-28"
+  },
+  {
+   "adsh": "0001104659-16-159353",
+   "date": "2016-11-28",
+   "cik": "0001636365",
+   "name": "Triloma EIG Energy Income Fund  (CIK 0001636365)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2016-11-28"
+  },
+  {
+   "adsh": "0000898432-16-003261",
+   "date": "2016-12-09",
+   "cik": "0001261166",
+   "name": "NEUBERGER BERMAN REAL ESTATE SECURITIES INCOME FUND INC  (NRO)  (CIK 0001261166)",
+   "sic": "",
+   "ticker": "NRO",
+   "listed": false,
+   "last": "2016-12-09"
+  },
+  {
+   "adsh": "0001193125-17-006424",
+   "date": "2017-01-10",
+   "cik": "0000096793",
+   "name": "SUNLINK HEALTH SYSTEMS INC  (SSY)  (CIK 0000096793)",
+   "sic": "8062",
+   "ticker": "SSY",
+   "listed": true,
+   "last": "2017-01-10"
+  },
+  {
+   "adsh": "0001213900-17-000934",
+   "date": "2017-02-03",
+   "cik": "0000747540",
+   "name": "SURGE COMPONENTS INC  (SPRS)  (CIK 0000747540)",
+   "sic": "5065",
+   "ticker": "SPRS",
+   "listed": true,
+   "last": "2017-02-03"
+  },
+  {
+   "adsh": "0001003297-17-000022",
+   "date": "2017-02-08",
+   "cik": "0000088572",
+   "name": "SECURITY LAND & DEVELOPMENT CORP  (CIK 0000088572)",
+   "sic": "6532",
+   "ticker": "",
+   "listed": false,
+   "last": "2017-02-08"
+  },
+  {
+   "adsh": "0001327978-17-000016",
+   "date": "2017-02-10",
+   "cik": "0001327978",
+   "name": "Dividend Capital Diversified Property Fund Inc.  (CIK 0001327978)",
+   "sic": "6798",
+   "ticker": "",
+   "listed": false,
+   "last": "2017-02-10"
+  },
+  {
+   "adsh": "0001571049-17-001378",
+   "date": "2017-02-15",
+   "cik": "0001310445",
+   "name": "Virtus Total Return Fund  (CIK 0001310445)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2017-02-15"
+  },
+  {
+   "adsh": "0001104659-17-011985",
+   "date": "2017-02-27",
+   "cik": "0001636365",
+   "name": "Triloma EIG Energy Income Fund  (CIK 0001636365)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2017-02-27"
+  },
+  {
+   "adsh": "0001104659-17-011984",
+   "date": "2017-02-27",
+   "cik": "0001634453",
+   "name": "Triloma EIG Energy Income Fund - Term I  (CIK 0001634453)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2017-02-27"
+  },
+  {
+   "adsh": "0001398344-17-004033",
+   "date": "2017-03-28",
+   "cik": "0000813623",
+   "name": "SWISS HELVETIA FUND, INC.  (SWZ)  (CIK 0000813623)",
+   "sic": "",
+   "ticker": "SWZ",
+   "listed": false,
+   "last": "2017-03-28"
+  },
+  {
+   "adsh": "0001398344-17-004527",
+   "date": "2017-04-05",
+   "cik": "0000858707",
+   "name": "NEW IRELAND FUND INC  (CIK 0000858707)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2017-04-05"
+  },
+  {
+   "adsh": "0001193125-17-112091",
+   "date": "2017-04-06",
+   "cik": "0001675033",
+   "name": "Great Elm Capital Corp.  (GECC, GECCI, GECCM, GECCO, GECCZ)  (CIK 0001675033)",
+   "sic": "",
+   "ticker": "GECC",
+   "listed": false,
+   "last": "2017-04-06"
+  },
+  {
+   "adsh": "0000930413-17-001729",
+   "date": "2017-04-27",
+   "cik": "0001171825",
+   "name": "CIT GROUP INC  (CIK 0001171825)",
+   "sic": "6172",
+   "ticker": "",
+   "listed": false,
+   "last": "2017-04-27"
+  },
+  {
+   "adsh": "0001515156-17-000045",
+   "date": "2017-05-08",
+   "cik": "0001515156",
+   "name": "Advanced Emissions Solutions, Inc.  (ARQ)  (CIK 0001515156)",
+   "sic": "2890",
+   "ticker": "ARQ",
+   "listed": true,
+   "last": "2017-05-08"
+  },
+  {
+   "adsh": "0001193125-17-171310",
+   "date": "2017-05-16",
+   "cik": "0001011006",
+   "name": "YAHOO INC  (CIK 0001011006)",
+   "sic": "7373",
+   "ticker": "",
+   "listed": false,
+   "last": "2017-05-16"
+  },
+  {
+   "adsh": "0001327978-17-000086",
+   "date": "2017-05-17",
+   "cik": "0001327978",
+   "name": "Dividend Capital Diversified Property Fund Inc.  (CIK 0001327978)",
+   "sic": "6798",
+   "ticker": "",
+   "listed": false,
+   "last": "2017-05-17"
+  },
+  {
+   "adsh": "0001104659-17-034256",
+   "date": "2017-05-22",
+   "cik": "0001636365",
+   "name": "Triloma EIG Energy Income Fund  (CIK 0001636365)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2017-05-22"
+  },
+  {
+   "adsh": "0001104659-17-034258",
+   "date": "2017-05-22",
+   "cik": "0001634453",
+   "name": "Triloma EIG Energy Income Fund - Term I  (CIK 0001634453)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2017-05-22"
+  },
+  {
+   "adsh": "0001144204-17-029705",
+   "date": "2017-05-26",
+   "cik": "0000701869",
+   "name": "INDEPENDENCE HOLDING CO  (CIK 0000701869)",
+   "sic": "6311",
+   "ticker": "",
+   "listed": false,
+   "last": "2017-05-26"
+  },
+  {
+   "adsh": "0001571049-17-005407",
+   "date": "2017-05-26",
+   "cik": "0000812090",
+   "name": "Virtus Total Return Fund Inc.  (CIK 0000812090)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2017-05-26"
+  },
+  {
+   "adsh": "0001571049-17-005409",
+   "date": "2017-05-26",
+   "cik": "0000836412",
+   "name": "VIRTUS GLOBAL DIVIDEND & INCOME FUND INC.  (ZTR)  (CIK 0000836412)",
+   "sic": "",
+   "ticker": "ZTR",
+   "listed": false,
+   "last": "2017-05-26"
+  },
+  {
+   "adsh": "0001193125-17-193823",
+   "date": "2017-06-05",
+   "cik": "0001555085",
+   "name": "Western Asset Middle Market Debt Fund Inc.  (CIK 0001555085)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2017-06-05"
+  },
+  {
+   "adsh": "0001193125-17-193821",
+   "date": "2017-06-05",
+   "cik": "0001525355",
+   "name": "Western Asset Middle Market Income Fund Inc.  (CIK 0001525355)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2017-06-05"
+  },
+  {
+   "adsh": "0001047469-17-004195",
+   "date": "2017-06-23",
+   "cik": "0001476246",
+   "name": "Tropicana Entertainment Inc.  (CIK 0001476246)",
+   "sic": "7011",
+   "ticker": "",
+   "listed": false,
+   "last": "2017-06-23"
+  },
+  {
+   "adsh": "0001683168-17-001655",
+   "date": "2017-06-26",
+   "cik": "0000814586",
+   "name": "LIFEWAY FOODS INC  (LWAY)  (CIK 0000814586)",
+   "sic": "2020",
+   "ticker": "LWAY",
+   "listed": true,
+   "last": "2017-06-26"
+  },
+  {
+   "adsh": "0001047469-17-005211",
+   "date": "2017-08-11",
+   "cik": "0000077776",
+   "name": "PHH CORP  (CIK 0000077776)",
+   "sic": "6159",
+   "ticker": "",
+   "listed": false,
+   "last": "2017-08-11"
+  },
+  {
+   "adsh": "0001047469-17-005289",
+   "date": "2017-08-17",
+   "cik": "0000776867",
+   "name": "WHITE MOUNTAINS INSURANCE GROUP LTD  (WTM)  (CIK 0000776867)",
+   "sic": "6331",
+   "ticker": "WTM",
+   "listed": true,
+   "last": "2017-08-17"
+  },
+  {
+   "adsh": "0001193125-17-262794",
+   "date": "2017-08-21",
+   "cik": "0001180262",
+   "name": "HERBALIFE LTD.  (HLF)  (CIK 0001180262)",
+   "sic": "5122",
+   "ticker": "HLF",
+   "listed": true,
+   "last": "2017-08-21"
+  },
+  {
+   "adsh": "0001523526-17-000044",
+   "date": "2017-08-24",
+   "cik": "0001523526",
+   "name": "Sierra Income Corp  (CIK 0001523526)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2017-08-24"
+  },
+  {
+   "adsh": "0001493152-17-009902",
+   "date": "2017-08-25",
+   "cik": "0000868278",
+   "name": "ProPhase Labs, Inc.  (PRPH)  (CIK 0000868278)",
+   "sic": "2834",
+   "ticker": "PRPH",
+   "listed": true,
+   "last": "2017-08-25"
+  },
+  {
+   "adsh": "0001104659-17-053977",
+   "date": "2017-08-28",
+   "cik": "0001636365",
+   "name": "Triloma EIG Energy Income Fund  (CIK 0001636365)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2017-08-28"
+  },
+  {
+   "adsh": "0001104659-17-053978",
+   "date": "2017-08-28",
+   "cik": "0001634453",
+   "name": "Triloma EIG Energy Income Fund - Term I  (CIK 0001634453)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2017-08-28"
+  },
+  {
+   "adsh": "0001193125-17-276254",
+   "date": "2017-09-05",
+   "cik": "0001525355",
+   "name": "Western Asset Middle Market Income Fund Inc.  (CIK 0001525355)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2017-09-05"
+  },
+  {
+   "adsh": "0001452936-17-000065",
+   "date": "2017-09-14",
+   "cik": "0001452936",
+   "name": "KBS Strategic Opportunity REIT, Inc.  (PCOK)  (CIK 0001452936)",
+   "sic": "6798",
+   "ticker": "PCOK",
+   "listed": true,
+   "last": "2017-09-14"
+  },
+  {
+   "adsh": "0001193125-17-295500",
+   "date": "2017-09-27",
+   "cik": "0001282977",
+   "name": "GREENHILL & CO INC  (CIK 0001282977)",
+   "sic": "6211",
+   "ticker": "",
+   "listed": false,
+   "last": "2017-09-27"
+  },
+  {
+   "adsh": "0001398344-17-013112",
+   "date": "2017-10-13",
+   "cik": "0001350869",
+   "name": "Clough Global Opportunities Fund  (GLO)  (CIK 0001350869)",
+   "sic": "",
+   "ticker": "GLO",
+   "listed": false,
+   "last": "2017-10-13"
+  },
+  {
+   "adsh": "0001398344-17-013110",
+   "date": "2017-10-13",
+   "cik": "0001288795",
+   "name": "Clough Global Dividend & Income Fund  (GLV)  (CIK 0001288795)",
+   "sic": "",
+   "ticker": "GLV",
+   "listed": false,
+   "last": "2017-10-13"
+  },
+  {
+   "adsh": "0001398344-17-013111",
+   "date": "2017-10-13",
+   "cik": "0001316463",
+   "name": "Clough Global Equity Fund  (GLQ)  (CIK 0001316463)",
+   "sic": "",
+   "ticker": "GLQ",
+   "listed": false,
+   "last": "2017-10-13"
+  },
+  {
+   "adsh": "0001493152-17-013521",
+   "date": "2017-11-20",
+   "cik": "0000868278",
+   "name": "ProPhase Labs, Inc.  (PRPH)  (CIK 0000868278)",
+   "sic": "2834",
+   "ticker": "PRPH",
+   "listed": true,
+   "last": "2017-11-20"
+  },
+  {
+   "adsh": "0000950103-17-011352",
+   "date": "2017-11-20",
+   "cik": "0001402902",
+   "name": "Cosan Ltd.  (CIK 0001402902)",
+   "sic": "2060",
+   "ticker": "",
+   "listed": false,
+   "last": "2017-11-20"
+  },
+  {
+   "adsh": "0001193125-17-349451",
+   "date": "2017-11-21",
+   "cik": "0000096793",
+   "name": "SUNLINK HEALTH SYSTEMS INC  (SSY)  (CIK 0000096793)",
+   "sic": "8062",
+   "ticker": "SSY",
+   "listed": true,
+   "last": "2017-11-21"
+  },
+  {
+   "adsh": "0001523526-17-000050",
+   "date": "2017-11-22",
+   "cik": "0001523526",
+   "name": "Sierra Income Corp  (CIK 0001523526)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2017-11-22"
+  },
+  {
+   "adsh": "0001104659-17-070509",
+   "date": "2017-11-27",
+   "cik": "0001636365",
+   "name": "Triloma EIG Energy Income Fund  (CIK 0001636365)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2017-11-27"
+  },
+  {
+   "adsh": "0001104659-17-070510",
+   "date": "2017-11-27",
+   "cik": "0001634453",
+   "name": "Triloma EIG Energy Income Fund - Term I  (CIK 0001634453)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2017-11-27"
+  },
+  {
+   "adsh": "0001193125-17-358230",
+   "date": "2017-12-01",
+   "cik": "0001525355",
+   "name": "Western Asset Middle Market Income Fund Inc.  (CIK 0001525355)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2017-12-01"
+  },
+  {
+   "adsh": "0001193125-18-007791",
+   "date": "2018-01-10",
+   "cik": "0000020212",
+   "name": "CHURCHILL DOWNS Inc  (CHDN)  (CIK 0000020212)",
+   "sic": "7948",
+   "ticker": "CHDN",
+   "listed": true,
+   "last": "2018-01-10"
+  },
+  {
+   "adsh": "0000944075-18-000003",
+   "date": "2018-02-02",
+   "cik": "0000944075",
+   "name": "SOCKET MOBILE, INC.  (SCKT)  (CIK 0000944075)",
+   "sic": "3571",
+   "ticker": "SCKT",
+   "listed": true,
+   "last": "2018-02-02"
+  },
+  {
+   "adsh": "0001144204-18-006063",
+   "date": "2018-02-06",
+   "cik": "0001595527",
+   "name": "American Realty Capital New York City REIT, Inc.  (NYC)  (CIK 0001595527)",
+   "sic": "6798",
+   "ticker": "NYC",
+   "listed": true,
+   "last": "2018-02-06"
+  },
+  {
+   "adsh": "0001193125-18-041259",
+   "date": "2018-02-13",
+   "cik": "0001282977",
+   "name": "GREENHILL & CO INC  (CIK 0001282977)",
+   "sic": "6211",
+   "ticker": "",
+   "listed": false,
+   "last": "2018-02-13"
+  },
+  {
+   "adsh": "0001144204-18-009357",
+   "date": "2018-02-15",
+   "cik": "0001568162",
+   "name": "American Finance Trust, Inc  (CIK 0001568162)",
+   "sic": "6798",
+   "ticker": "",
+   "listed": false,
+   "last": "2018-02-15"
+  },
+  {
+   "adsh": "0001193125-18-069790",
+   "date": "2018-03-05",
+   "cik": "0001525355",
+   "name": "Western Asset Middle Market Income Fund Inc.  (CIK 0001525355)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2018-03-05"
+  },
+  {
+   "adsh": "0001144204-18-014331",
+   "date": "2018-03-13",
+   "cik": "0001561032",
+   "name": "Healthcare Trust, Inc.  (HLTC, HTIA, HTIBP)  (CIK 0001561032)",
+   "sic": "6798",
+   "ticker": "HLTC",
+   "listed": true,
+   "last": "2018-03-13"
+  },
+  {
+   "adsh": "0001193125-18-084771",
+   "date": "2018-03-16",
+   "cik": "0000023111",
+   "name": "COMPUTER TASK GROUP INC  (CIK 0000023111)",
+   "sic": "7371",
+   "ticker": "",
+   "listed": false,
+   "last": "2018-03-16"
+  },
+  {
+   "adsh": "0001193125-18-084821",
+   "date": "2018-03-16",
+   "cik": "0001051003",
+   "name": "BLACKROCK DEBT STRATEGIES FUND, INC.  (DSU)  (CIK 0001051003)",
+   "sic": "",
+   "ticker": "DSU",
+   "listed": false,
+   "last": "2018-03-16"
+  },
+  {
+   "adsh": "0001174947-18-000422",
+   "date": "2018-03-20",
+   "cik": "0000315858",
+   "name": "BBX Capital Corp  (CIK 0000315858)",
+   "sic": "6500",
+   "ticker": "",
+   "listed": false,
+   "last": "2018-03-20"
+  },
+  {
+   "adsh": "0001523526-18-000009",
+   "date": "2018-03-27",
+   "cik": "0001523526",
+   "name": "Sierra Income Corp  (CIK 0001523526)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2018-05-21"
+  },
+  {
+   "adsh": "0001047469-18-002667",
+   "date": "2018-04-10",
+   "cik": "0000776867",
+   "name": "WHITE MOUNTAINS INSURANCE GROUP LTD  (WTM)  (CIK 0000776867)",
+   "sic": "6331",
+   "ticker": "WTM",
+   "listed": true,
+   "last": "2018-04-10"
+  },
+  {
+   "adsh": "0001193125-18-120295",
+   "date": "2018-04-18",
+   "cik": "0001180262",
+   "name": "HERBALIFE LTD.  (HLF)  (CIK 0001180262)",
+   "sic": "5122",
+   "ticker": "HLF",
+   "listed": true,
+   "last": "2018-04-18"
+  },
+  {
+   "adsh": "0001452936-18-000037",
+   "date": "2018-04-23",
+   "cik": "0001452936",
+   "name": "KBS Strategic Opportunity REIT, Inc.  (PCOK)  (CIK 0001452936)",
+   "sic": "6798",
+   "ticker": "PCOK",
+   "listed": true,
+   "last": "2018-04-23"
+  },
+  {
+   "adsh": "0001193125-18-132599",
+   "date": "2018-04-26",
+   "cik": "0001171825",
+   "name": "CIT GROUP INC  (CIK 0001171825)",
+   "sic": "6021",
+   "ticker": "",
+   "listed": false,
+   "last": "2018-04-26"
+  },
+  {
+   "adsh": "0001193125-18-134842",
+   "date": "2018-04-26",
+   "cik": "0000106640",
+   "name": "WHIRLPOOL CORP /DE/  (WHR)  (CIK 0000106640)",
+   "sic": "3630",
+   "ticker": "WHR",
+   "listed": true,
+   "last": "2018-04-26"
+  },
+  {
+   "adsh": "0001144204-18-024010",
+   "date": "2018-05-01",
+   "cik": "0001568162",
+   "name": "American Finance Trust, Inc  (CIK 0001568162)",
+   "sic": "6798",
+   "ticker": "",
+   "listed": false,
+   "last": "2018-05-01"
+  },
+  {
+   "adsh": "0001047469-18-003373",
+   "date": "2018-05-01",
+   "cik": "0001551152",
+   "name": "AbbVie Inc.  (ABBV)  (CIK 0001551152)",
+   "sic": "2834",
+   "ticker": "ABBV",
+   "listed": true,
+   "last": "2018-05-01"
+  },
+  {
+   "adsh": "0001144204-18-025866",
+   "date": "2018-05-08",
+   "cik": "0000913277",
+   "name": "Clarus Corp  (CLAR)  (CIK 0000913277)",
+   "sic": "3949",
+   "ticker": "CLAR",
+   "listed": true,
+   "last": "2018-05-08"
+  },
+  {
+   "adsh": "0001056358-18-000064",
+   "date": "2018-05-18",
+   "cik": "0001056358",
+   "name": "MANNATECH INC  (MTEX)  (CIK 0001056358)",
+   "sic": "2833",
+   "ticker": "MTEX",
+   "listed": true,
+   "last": "2018-05-18"
+  },
+  {
+   "adsh": "0001104659-18-034909",
+   "date": "2018-05-22",
+   "cik": "0000846676",
+   "name": "ABERDEEN EMERGING MARKETS EQUITY INCOME FUND, INC.  (AEF)  (CIK 0000846676)",
+   "sic": "",
+   "ticker": "AEF",
+   "listed": false,
+   "last": "2018-05-22"
+  },
+  {
+   "adsh": "0001193125-18-182689",
+   "date": "2018-06-04",
+   "cik": "0001525355",
+   "name": "Western Asset Middle Market Income Fund Inc.  (CIK 0001525355)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2018-06-04"
+  },
+  {
+   "adsh": "0001193125-18-182682",
+   "date": "2018-06-04",
+   "cik": "0001555085",
+   "name": "Western Asset Middle Market Debt Fund Inc.  (CIK 0001555085)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2018-06-04"
+  },
+  {
+   "adsh": "0001193125-18-186130",
+   "date": "2018-06-07",
+   "cik": "0001011006",
+   "name": "ALTABA INC.  (CIK 0001011006)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2018-06-07"
+  },
+  {
+   "adsh": "0001144204-18-034184",
+   "date": "2018-06-14",
+   "cik": "0001296884",
+   "name": "Lightstone Value Plus Real Estate Investment Trust, Inc.  (CIK 0001296884)",
+   "sic": "6798",
+   "ticker": "",
+   "listed": false,
+   "last": "2018-06-14"
+  },
+  {
+   "adsh": "0001144204-18-034458",
+   "date": "2018-06-15",
+   "cik": "0001595527",
+   "name": "American Realty Capital New York City REIT, Inc.  (NYC)  (CIK 0001595527)",
+   "sic": "6798",
+   "ticker": "NYC",
+   "listed": true,
+   "last": "2018-06-15"
+  },
+  {
+   "adsh": "0001047469-18-005308",
+   "date": "2018-07-31",
+   "cik": "0000804328",
+   "name": "QUALCOMM INC/DE  (QCOM)  (CIK 0000804328)",
+   "sic": "3663",
+   "ticker": "QCOM",
+   "listed": true,
+   "last": "2018-07-31"
+  },
+  {
+   "adsh": "0001193125-18-240456",
+   "date": "2018-08-07",
+   "cik": "0001379785",
+   "name": "Barings BDC, Inc.  (BBDC)  (CIK 0001379785)",
+   "sic": "",
+   "ticker": "BBDC",
+   "listed": false,
+   "last": "2018-08-07"
+  },
+  {
+   "adsh": "0001193125-18-249268",
+   "date": "2018-08-15",
+   "cik": "0001307748",
+   "name": "InvenTrust Properties Corp.  (IVT)  (CIK 0001307748)",
+   "sic": "6798",
+   "ticker": "IVT",
+   "listed": true,
+   "last": "2018-08-15"
+  },
+  {
+   "adsh": "0000940394-18-001478",
+   "date": "2018-08-16",
+   "cik": "0001258623",
+   "name": "EATON VANCE SENIOR FLOATING RATE TRUST  (EFR)  (CIK 0001258623)",
+   "sic": "",
+   "ticker": "EFR",
+   "listed": false,
+   "last": "2018-08-16"
+  },
+  {
+   "adsh": "0000940394-18-001477",
+   "date": "2018-08-16",
+   "cik": "0001222922",
+   "name": "EATON VANCE LTD DURATION INCOME FUND  (EVV)  (CIK 0001222922)",
+   "sic": "",
+   "ticker": "EVV",
+   "listed": false,
+   "last": "2018-08-16"
+  },
+  {
+   "adsh": "0000940394-18-001479",
+   "date": "2018-08-16",
+   "cik": "0001070732",
+   "name": "EATON VANCE SENIOR INCOME TRUST  (EVF)  (CIK 0001070732)",
+   "sic": "",
+   "ticker": "EVF",
+   "listed": false,
+   "last": "2018-08-16"
+  },
+  {
+   "adsh": "0000921895-18-002457",
+   "date": "2018-08-22",
+   "cik": "0001112920",
+   "name": "GLOBALSCAPE INC  (CIK 0001112920)",
+   "sic": "7372",
+   "ticker": "",
+   "listed": false,
+   "last": "2018-08-22"
+  },
+  {
+   "adsh": "0001193125-18-265779",
+   "date": "2018-09-04",
+   "cik": "0001525355",
+   "name": "Western Asset Middle Market Income Fund Inc.  (CIK 0001525355)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2018-09-04"
+  },
+  {
+   "adsh": "0001387131-18-004519",
+   "date": "2018-09-05",
+   "cik": "0000003545",
+   "name": "ALICO INC  (ALCO)  (CIK 0000003545)",
+   "sic": "0100",
+   "ticker": "ALCO",
+   "listed": true,
+   "last": "2018-09-05"
+  },
+  {
+   "adsh": "0001047469-18-006215",
+   "date": "2018-09-14",
+   "cik": "0001589526",
+   "name": "Blue Bird Corp  (BLBD)  (CIK 0001589526)",
+   "sic": "3713",
+   "ticker": "BLBD",
+   "listed": true,
+   "last": "2018-09-14"
+  },
+  {
+   "adsh": "0001554625-18-000088",
+   "date": "2018-09-14",
+   "cik": "0001554625",
+   "name": "Priority Income Fund, Inc.  (PRIF-PD, PRIF-PF, PRIF-PG, PRIF-PH, PRIF-PI, PRIF-PJ, PRIF-PK, PRIF-PL)  (CIK 0001554625)",
+   "sic": "",
+   "ticker": "PRIF-PD",
+   "listed": false,
+   "last": "2018-09-14"
+  },
+  {
+   "adsh": "0001140361-18-040238",
+   "date": "2018-10-09",
+   "cik": "0001444363",
+   "name": "GAIN Capital Holdings, Inc.  (CIK 0001444363)",
+   "sic": "6221",
+   "ticker": "",
+   "listed": false,
+   "last": "2018-10-09"
+  },
+  {
+   "adsh": "0001193125-18-304312",
+   "date": "2018-10-22",
+   "cik": "0000813623",
+   "name": "SWISS HELVETIA FUND, INC.  (SWZ)  (CIK 0000813623)",
+   "sic": "",
+   "ticker": "SWZ",
+   "listed": false,
+   "last": "2018-10-22"
+  },
+  {
+   "adsh": "0001193125-18-324979",
+   "date": "2018-11-13",
+   "cik": "0000733269",
+   "name": "LiveRamp Holdings, Inc.  (RAMP)  (CIK 0000733269)",
+   "sic": "7374",
+   "ticker": "RAMP",
+   "listed": true,
+   "last": "2018-11-13"
+  },
+  {
+   "adsh": "0001397403-18-000029",
+   "date": "2018-11-16",
+   "cik": "0001397403",
+   "name": "IMH Financial Corp  (CIK 0001397403)",
+   "sic": "6500",
+   "ticker": "",
+   "listed": false,
+   "last": "2018-12-10"
+  },
+  {
+   "adsh": "0001193125-18-338950",
+   "date": "2018-11-30",
+   "cik": "0001525355",
+   "name": "Western Asset Middle Market Income Fund Inc.  (CIK 0001525355)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2018-11-30"
+  },
+  {
+   "adsh": "0000950103-18-013928",
+   "date": "2018-11-30",
+   "cik": "0001402902",
+   "name": "Cosan Ltd.  (CIK 0001402902)",
+   "sic": "2060",
+   "ticker": "",
+   "listed": false,
+   "last": "2018-11-30"
+  },
+  {
+   "adsh": "0001554625-18-000148",
+   "date": "2018-12-14",
+   "cik": "0001554625",
+   "name": "Priority Income Fund, Inc.  (PRIF-PD, PRIF-PF, PRIF-PG, PRIF-PH, PRIF-PI, PRIF-PJ, PRIF-PK, PRIF-PL)  (CIK 0001554625)",
+   "sic": "",
+   "ticker": "PRIF-PD",
+   "listed": false,
+   "last": "2018-12-14"
+  },
+  {
+   "adsh": "0001144204-19-001580",
+   "date": "2019-01-14",
+   "cik": "0001564709",
+   "name": "Truett-Hurst, Inc.  (CIK 0001564709)",
+   "sic": "2080",
+   "ticker": "",
+   "listed": false,
+   "last": "2019-01-14"
+  },
+  {
+   "adsh": "0001047469-19-000435",
+   "date": "2019-02-11",
+   "cik": "0001496048",
+   "name": "Brookfield Property REIT Inc.  (CIK 0001496048)",
+   "sic": "6798",
+   "ticker": "",
+   "listed": false,
+   "last": "2019-02-11"
+  },
+  {
+   "adsh": "0001104659-19-007111",
+   "date": "2019-02-11",
+   "cik": "0001545772",
+   "name": "Brookfield Property Partners L.P.  (BPYPM, BPYPN, BPYPO, BPYPP)  (CIK 0001545772)",
+   "sic": "6500",
+   "ticker": "BPYPM",
+   "listed": true,
+   "last": "2019-02-11"
+  },
+  {
+   "adsh": "0001144204-19-008563",
+   "date": "2019-02-15",
+   "cik": "0001534254",
+   "name": "CION Investment Corp  (CION)  (CIK 0001534254)",
+   "sic": "",
+   "ticker": "CION",
+   "listed": false,
+   "last": "2019-02-15"
+  },
+  {
+   "adsh": "0000921895-19-000565",
+   "date": "2019-02-22",
+   "cik": "0001210708",
+   "name": "Hudson Global, Inc.  (HSON)  (CIK 0001210708)",
+   "sic": "7363",
+   "ticker": "HSON",
+   "listed": true,
+   "last": "2019-02-22"
+  },
+  {
+   "adsh": "0001193125-19-064979",
+   "date": "2019-03-06",
+   "cik": "0001525355",
+   "name": "Western Asset Middle Market Income Fund Inc.  (CIK 0001525355)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2019-03-06"
+  },
+  {
+   "adsh": "0001554625-19-000046",
+   "date": "2019-03-15",
+   "cik": "0001554625",
+   "name": "Priority Income Fund, Inc.  (PRIF-PD, PRIF-PF, PRIF-PG, PRIF-PH, PRIF-PI, PRIF-PJ, PRIF-PK, PRIF-PL)  (CIK 0001554625)",
+   "sic": "",
+   "ticker": "PRIF-PD",
+   "listed": false,
+   "last": "2019-03-15"
+  },
+  {
+   "adsh": "0001535778-19-000019",
+   "date": "2019-04-12",
+   "cik": "0001535778",
+   "name": "HMS INCOME FUND, INC.  (MSCF)  (CIK 0001535778)",
+   "sic": "",
+   "ticker": "MSCF",
+   "listed": false,
+   "last": "2019-04-12"
+  },
+  {
+   "adsh": "0001140361-19-007366",
+   "date": "2019-04-19",
+   "cik": "0001296884",
+   "name": "Lightstone Value Plus Real Estate Investment Trust, Inc.  (CIK 0001296884)",
+   "sic": "6798",
+   "ticker": "",
+   "listed": false,
+   "last": "2019-04-19"
+  },
+  {
+   "adsh": "0001193125-19-136950",
+   "date": "2019-05-03",
+   "cik": "0000833444",
+   "name": "Johnson Controls International plc  (JCI)  (CIK 0000833444)",
+   "sic": "7380",
+   "ticker": "JCI",
+   "listed": true,
+   "last": "2019-05-03"
+  },
+  {
+   "adsh": "0001600626-19-000108",
+   "date": "2019-05-06",
+   "cik": "0001600626",
+   "name": "Griffin Capital Essential Asset REIT II, Inc.  (PKST)  (CIK 0001600626)",
+   "sic": "6798",
+   "ticker": "PKST",
+   "listed": true,
+   "last": "2019-05-06"
+  },
+  {
+   "adsh": "0001437749-19-010144",
+   "date": "2019-05-16",
+   "cik": "0001302350",
+   "name": "JMP GROUP LLC  (CIK 0001302350)",
+   "sic": "6211",
+   "ticker": "",
+   "listed": false,
+   "last": "2019-05-16"
+  },
+  {
+   "adsh": "0001144204-19-026939",
+   "date": "2019-05-17",
+   "cik": "0001534254",
+   "name": "CION Investment Corp  (CION)  (CIK 0001534254)",
+   "sic": "",
+   "ticker": "CION",
+   "listed": false,
+   "last": "2019-05-17"
+  },
+  {
+   "adsh": "0001193125-19-149955",
+   "date": "2019-05-17",
+   "cik": "0001655075",
+   "name": "Armstrong Flooring, Inc.  (AFIIQ)  (CIK 0001655075)",
+   "sic": "3089",
+   "ticker": "AFIIQ",
+   "listed": true,
+   "last": "2019-05-17"
+  },
+  {
+   "adsh": "0001104659-19-030150",
+   "date": "2019-05-17",
+   "cik": "0000846676",
+   "name": "ABERDEEN EMERGING MARKETS EQUITY INCOME FUND, INC.  (AEF)  (CIK 0000846676)",
+   "sic": "",
+   "ticker": "AEF",
+   "listed": false,
+   "last": "2019-05-17"
+  },
+  {
+   "adsh": "0001140361-19-009976",
+   "date": "2019-05-29",
+   "cik": "0001275477",
+   "name": "BIMINI CAPITAL MANAGEMENT, INC.  (BMNM)  (CIK 0001275477)",
+   "sic": "6798",
+   "ticker": "BMNM",
+   "listed": true,
+   "last": "2019-05-29"
+  },
+  {
+   "adsh": "0001193125-19-163555",
+   "date": "2019-06-03",
+   "cik": "0001525355",
+   "name": "Western Asset Middle Market Income Fund Inc.  (CIK 0001525355)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2019-06-03"
+  },
+  {
+   "adsh": "0001193125-19-163560",
+   "date": "2019-06-03",
+   "cik": "0001555085",
+   "name": "Western Asset Middle Market Debt Fund Inc.  (CIK 0001555085)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2019-06-03"
+  },
+  {
+   "adsh": "0001410578-19-000308",
+   "date": "2019-06-10",
+   "cik": "0001489393",
+   "name": "LyondellBasell Industries N.V.  (LYB)  (CIK 0001489393)",
+   "sic": "2860",
+   "ticker": "LYB",
+   "listed": true,
+   "last": "2019-06-10"
+  },
+  {
+   "adsh": "0001193125-19-170214",
+   "date": "2019-06-11",
+   "cik": "0001326380",
+   "name": "GameStop Corp.  (GME)  (CIK 0001326380)",
+   "sic": "5734",
+   "ticker": "GME",
+   "listed": true,
+   "last": "2019-06-11"
+  },
+  {
+   "adsh": "0001554625-19-000121",
+   "date": "2019-06-13",
+   "cik": "0001554625",
+   "name": "Priority Income Fund, Inc.  (PRIF-PD, PRIF-PF, PRIF-PG, PRIF-PH, PRIF-PI, PRIF-PJ, PRIF-PK, PRIF-PL)  (CIK 0001554625)",
+   "sic": "",
+   "ticker": "PRIF-PD",
+   "listed": false,
+   "last": "2019-06-13"
+  },
+  {
+   "adsh": "0001144204-19-032320",
+   "date": "2019-06-25",
+   "cik": "0001747079",
+   "name": "Twin River Worldwide Holdings, Inc.  (BALY)  (CIK 0001747079)",
+   "sic": "7011",
+   "ticker": "BALY",
+   "listed": true,
+   "last": "2019-06-25"
+  },
+  {
+   "adsh": "0000921895-19-001904",
+   "date": "2019-06-26",
+   "cik": "0001140102",
+   "name": "Command Center, Inc.  (HQI)  (CIK 0001140102)",
+   "sic": "7363",
+   "ticker": "HQI",
+   "listed": true,
+   "last": "2019-06-26"
+  },
+  {
+   "adsh": "0001535778-19-000038",
+   "date": "2019-07-08",
+   "cik": "0001535778",
+   "name": "HMS INCOME FUND, INC.  (MSCF)  (CIK 0001535778)",
+   "sic": "",
+   "ticker": "MSCF",
+   "listed": false,
+   "last": "2019-07-08"
+  },
+  {
+   "adsh": "0001193125-19-190119",
+   "date": "2019-07-08",
+   "cik": "0001157806",
+   "name": "ENCANA CORP  (CIK 0001157806)",
+   "sic": "1311",
+   "ticker": "",
+   "listed": false,
+   "last": "2019-07-08"
+  },
+  {
+   "adsh": "0001193125-19-197208",
+   "date": "2019-07-19",
+   "cik": "0001101215",
+   "name": "ALLIANCE DATA SYSTEMS CORP  (BFH)  (CIK 0001101215)",
+   "sic": "7389",
+   "ticker": "BFH",
+   "listed": true,
+   "last": "2019-07-19"
+  },
+  {
+   "adsh": "0001193125-19-198449",
+   "date": "2019-07-22",
+   "cik": "0000927066",
+   "name": "DAVITA INC.  (DVA)  (CIK 0000927066)",
+   "sic": "8090",
+   "ticker": "DVA",
+   "listed": true,
+   "last": "2019-07-22"
+  },
+  {
+   "adsh": "0000930413-19-002119",
+   "date": "2019-07-25",
+   "cik": "0001323206",
+   "name": "Lazard World Dividend & Income Fund, Inc.  (CIK 0001323206)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2019-07-25"
+  },
+  {
+   "adsh": "0001171843-19-005070",
+   "date": "2019-08-01",
+   "cik": "0001528930",
+   "name": "Liberty Tax, Inc.  (CIK 0001528930)",
+   "sic": "6794",
+   "ticker": "",
+   "listed": false,
+   "last": "2019-08-01"
+  },
+  {
+   "adsh": "0001193125-19-218521",
+   "date": "2019-08-12",
+   "cik": "0001570585",
+   "name": "Liberty Global plc  (LBTYA, LBTYB, LBTYK)  (CIK 0001570585)",
+   "sic": "4841",
+   "ticker": "LBTYA",
+   "listed": true,
+   "last": "2019-08-12"
+  },
+  {
+   "adsh": "0001144204-19-040325",
+   "date": "2019-08-16",
+   "cik": "0001534254",
+   "name": "CION Investment Corp  (CION)  (CIK 0001534254)",
+   "sic": "",
+   "ticker": "CION",
+   "listed": false,
+   "last": "2019-08-16"
+  },
+  {
+   "adsh": "0000950103-19-011272",
+   "date": "2019-08-28",
+   "cik": "0001402902",
+   "name": "Cosan Ltd.  (CIK 0001402902)",
+   "sic": "2060",
+   "ticker": "",
+   "listed": false,
+   "last": "2019-08-28"
+  },
+  {
+   "adsh": "0001193125-19-234442",
+   "date": "2019-08-30",
+   "cik": "0001469372",
+   "name": "MSG NETWORKS INC.  (CIK 0001469372)",
+   "sic": "4841",
+   "ticker": "",
+   "listed": false,
+   "last": "2019-08-30"
+  },
+  {
+   "adsh": "0001193125-19-237307",
+   "date": "2019-09-04",
+   "cik": "0001525355",
+   "name": "Western Asset Middle Market Income Fund Inc.  (CIK 0001525355)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2019-09-04"
+  },
+  {
+   "adsh": "0001554625-19-000159",
+   "date": "2019-09-12",
+   "cik": "0001554625",
+   "name": "Priority Income Fund, Inc.  (PRIF-PD, PRIF-PF, PRIF-PG, PRIF-PH, PRIF-PI, PRIF-PJ, PRIF-PK, PRIF-PL)  (CIK 0001554625)",
+   "sic": "",
+   "ticker": "PRIF-PD",
+   "listed": false,
+   "last": "2019-09-12"
+  },
+  {
+   "adsh": "0001535778-19-000050",
+   "date": "2019-09-30",
+   "cik": "0001535778",
+   "name": "HMS INCOME FUND, INC.  (MSCF)  (CIK 0001535778)",
+   "sic": "",
+   "ticker": "MSCF",
+   "listed": false,
+   "last": "2019-09-30"
+  },
+  {
+   "adsh": "0001104659-19-064548",
+   "date": "2019-11-15",
+   "cik": "0001534254",
+   "name": "CION Investment Corp  (CION)  (CIK 0001534254)",
+   "sic": "",
+   "ticker": "CION",
+   "listed": false,
+   "last": "2019-11-15"
+  },
+  {
+   "adsh": "0001193125-19-293464",
+   "date": "2019-11-15",
+   "cik": "0000906338",
+   "name": "TARO PHARMACEUTICAL INDUSTRIES LTD  (CIK 0000906338)",
+   "sic": "2834",
+   "ticker": "",
+   "listed": false,
+   "last": "2019-11-15"
+  },
+  {
+   "adsh": "0001193125-19-307014",
+   "date": "2019-12-05",
+   "cik": "0001525355",
+   "name": "Western Asset Middle Market Income Fund Inc.  (CIK 0001525355)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2019-12-05"
+  },
+  {
+   "adsh": "0001554625-19-000211",
+   "date": "2019-12-13",
+   "cik": "0001554625",
+   "name": "Priority Income Fund, Inc.  (PRIF-PD, PRIF-PF, PRIF-PG, PRIF-PH, PRIF-PI, PRIF-PJ, PRIF-PK, PRIF-PL)  (CIK 0001554625)",
+   "sic": "",
+   "ticker": "PRIF-PD",
+   "listed": false,
+   "last": "2019-12-13"
+  },
+  {
+   "adsh": "0001140361-19-022732",
+   "date": "2019-12-17",
+   "cik": "0001387061",
+   "name": "Lightstone Value Plus Real Estate Investment Trust V, Inc.  (CIK 0001387061)",
+   "sic": "6798",
+   "ticker": "",
+   "listed": false,
+   "last": "2019-12-17"
+  },
+  {
+   "adsh": "0001193125-19-318511",
+   "date": "2019-12-19",
+   "cik": "0001762562",
+   "name": "Clarion Partners Real Estate Income Fund Inc.  (CPRDX)  (CIK 0001762562)",
+   "sic": "",
+   "ticker": "CPRDX",
+   "listed": false,
+   "last": "2019-12-19"
+  },
+  {
+   "adsh": "0001535778-19-000062",
+   "date": "2019-12-30",
+   "cik": "0001535778",
+   "name": "HMS INCOME FUND, INC.  (MSCF)  (CIK 0001535778)",
+   "sic": "",
+   "ticker": "MSCF",
+   "listed": false,
+   "last": "2019-12-30"
+  },
+  {
+   "adsh": "0001104659-20-002682",
+   "date": "2020-01-09",
+   "cik": "0001561032",
+   "name": "Healthcare Trust, Inc.  (HLTC, HTIA, HTIBP)  (CIK 0001561032)",
+   "sic": "6798",
+   "ticker": "HLTC",
+   "listed": true,
+   "last": "2020-01-09"
+  },
+  {
+   "adsh": "0001387131-20-000238",
+   "date": "2020-01-14",
+   "cik": "0001626878",
+   "name": "XBiotech Inc.  (XBIT)  (CIK 0001626878)",
+   "sic": "2834",
+   "ticker": "XBIT",
+   "listed": true,
+   "last": "2020-01-14"
+  },
+  {
+   "adsh": "0001193125-20-018964",
+   "date": "2020-01-30",
+   "cik": "0001580608",
+   "name": "Santander Consumer USA Holdings Inc.  (CIK 0001580608)",
+   "sic": "6141",
+   "ticker": "",
+   "listed": false,
+   "last": "2020-01-30"
+  },
+  {
+   "adsh": "0001193125-20-034386",
+   "date": "2020-02-13",
+   "cik": "0000789570",
+   "name": "MGM Resorts International  (MGM)  (CIK 0000789570)",
+   "sic": "7011",
+   "ticker": "MGM",
+   "listed": true,
+   "last": "2020-02-13"
+  },
+  {
+   "adsh": "0000950123-20-001941",
+   "date": "2020-02-13",
+   "cik": "0001368757",
+   "name": "GTJ REIT, INC.  (CIK 0001368757)",
+   "sic": "6798",
+   "ticker": "",
+   "listed": false,
+   "last": "2020-02-13"
+  },
+  {
+   "adsh": "0001104659-20-020737",
+   "date": "2020-02-14",
+   "cik": "0001534254",
+   "name": "CION Investment Corp  (CION)  (CIK 0001534254)",
+   "sic": "",
+   "ticker": "CION",
+   "listed": false,
+   "last": "2020-02-14"
+  },
+  {
+   "adsh": "0001437749-20-003301",
+   "date": "2020-02-24",
+   "cik": "0001302350",
+   "name": "JMP GROUP LLC  (CIK 0001302350)",
+   "sic": "6211",
+   "ticker": "",
+   "listed": false,
+   "last": "2020-02-24"
+  },
+  {
+   "adsh": "0001193125-20-064204",
+   "date": "2020-03-06",
+   "cik": "0001525355",
+   "name": "Western Asset Middle Market Income Fund Inc.  (CIK 0001525355)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2020-03-06"
+  },
+  {
+   "adsh": "0001554625-20-000053",
+   "date": "2020-03-13",
+   "cik": "0001554625",
+   "name": "Priority Income Fund, Inc.  (PRIF-PD, PRIF-PF, PRIF-PG, PRIF-PH, PRIF-PI, PRIF-PJ, PRIF-PK, PRIF-PL)  (CIK 0001554625)",
+   "sic": "",
+   "ticker": "PRIF-PD",
+   "listed": false,
+   "last": "2020-03-13"
+  },
+  {
+   "adsh": "0001193125-20-076903",
+   "date": "2020-03-18",
+   "cik": "0001762562",
+   "name": "Clarion Partners Real Estate Income Fund Inc.  (CPRDX)  (CIK 0001762562)",
+   "sic": "",
+   "ticker": "CPRDX",
+   "listed": false,
+   "last": "2020-03-18"
+  },
+  {
+   "adsh": "0001047469-20-001754",
+   "date": "2020-03-25",
+   "cik": "0001419242",
+   "name": "ATLANTIC POWER CORP  (CIK 0001419242)",
+   "sic": "4900",
+   "ticker": "",
+   "listed": false,
+   "last": "2020-03-25"
+  },
+  {
+   "adsh": "0001104659-20-051014",
+   "date": "2020-04-24",
+   "cik": "0000701869",
+   "name": "INDEPENDENCE HOLDING CO  (CIK 0000701869)",
+   "sic": "6311",
+   "ticker": "",
+   "listed": false,
+   "last": "2020-04-24"
+  },
+  {
+   "adsh": "0001193125-20-129677",
+   "date": "2020-05-01",
+   "cik": "0000031462",
+   "name": "ECOLAB INC.  (ECL)  (CIK 0000031462)",
+   "sic": "2840",
+   "ticker": "ECL",
+   "listed": true,
+   "last": "2020-05-01"
+  },
+  {
+   "adsh": "0001056358-20-000049",
+   "date": "2020-05-29",
+   "cik": "0001056358",
+   "name": "MANNATECH INC  (MTEX)  (CIK 0001056358)",
+   "sic": "2833",
+   "ticker": "MTEX",
+   "listed": true,
+   "last": "2020-05-29"
+  },
+  {
+   "adsh": "0001193125-20-159237",
+   "date": "2020-06-03",
+   "cik": "0001525355",
+   "name": "Western Asset Middle Market Income Fund Inc.  (CIK 0001525355)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2020-06-03"
+  },
+  {
+   "adsh": "0001193125-20-159240",
+   "date": "2020-06-03",
+   "cik": "0001555085",
+   "name": "Western Asset Middle Market Debt Fund Inc.  (CIK 0001555085)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2020-06-03"
+  },
+  {
+   "adsh": "0001554625-20-000078",
+   "date": "2020-06-12",
+   "cik": "0001554625",
+   "name": "Priority Income Fund, Inc.  (PRIF-PD, PRIF-PF, PRIF-PG, PRIF-PH, PRIF-PI, PRIF-PJ, PRIF-PK, PRIF-PL)  (CIK 0001554625)",
+   "sic": "",
+   "ticker": "PRIF-PD",
+   "listed": false,
+   "last": "2020-06-12"
+  },
+  {
+   "adsh": "0001140361-20-013810",
+   "date": "2020-06-15",
+   "cik": "0001296884",
+   "name": "Lightstone Value Plus Real Estate Investment Trust, Inc.  (CIK 0001296884)",
+   "sic": "6798",
+   "ticker": "",
+   "listed": false,
+   "last": "2020-06-15"
+  },
+  {
+   "adsh": "0001193125-20-170072",
+   "date": "2020-06-16",
+   "cik": "0001762562",
+   "name": "Clarion Partners Real Estate Income Fund Inc.  (CPRDX)  (CIK 0001762562)",
+   "sic": "",
+   "ticker": "CPRDX",
+   "listed": false,
+   "last": "2020-06-16"
+  },
+  {
+   "adsh": "0001140361-20-013892",
+   "date": "2020-06-16",
+   "cik": "0001387061",
+   "name": "Lightstone Value Plus Real Estate Investment Trust V, Inc.  (CIK 0001387061)",
+   "sic": "6798",
+   "ticker": "",
+   "listed": false,
+   "last": "2020-06-16"
+  },
+  {
+   "adsh": "0001104659-20-081230",
+   "date": "2020-07-06",
+   "cik": "0001496048",
+   "name": "Brookfield Property REIT Inc.  (CIK 0001496048)",
+   "sic": "6798",
+   "ticker": "",
+   "listed": false,
+   "last": "2020-07-06"
+  },
+  {
+   "adsh": "0001193125-20-191599",
+   "date": "2020-07-13",
+   "cik": "0001180262",
+   "name": "HERBALIFE NUTRITION LTD.  (HLF)  (CIK 0001180262)",
+   "sic": "5122",
+   "ticker": "HLF",
+   "listed": true,
+   "last": "2020-07-13"
+  },
+  {
+   "adsh": "0001193125-20-216338",
+   "date": "2020-08-11",
+   "cik": "0001050446",
+   "name": "MICROSTRATEGY Inc  (MSTR)  (CIK 0001050446)",
+   "sic": "7372",
+   "ticker": "MSTR",
+   "listed": true,
+   "last": "2020-08-11"
+  },
+  {
+   "adsh": "0001193125-20-215627",
+   "date": "2020-08-11",
+   "cik": "0001651717",
+   "name": "Nomad Foods Ltd  (NOMD)  (CIK 0001651717)",
+   "sic": "2000",
+   "ticker": "NOMD",
+   "listed": true,
+   "last": "2020-08-11"
+  },
+  {
+   "adsh": "0001193125-20-221812",
+   "date": "2020-08-17",
+   "cik": "0000927066",
+   "name": "DAVITA INC.  (DVA)  (CIK 0000927066)",
+   "sic": "8090",
+   "ticker": "DVA",
+   "listed": true,
+   "last": "2020-08-17"
+  },
+  {
+   "adsh": "0001193125-20-236251",
+   "date": "2020-08-31",
+   "cik": "0001224133",
+   "name": "MARCHEX INC  (MCHX)  (CIK 0001224133)",
+   "sic": "7389",
+   "ticker": "MCHX",
+   "listed": true,
+   "last": "2020-08-31"
+  },
+  {
+   "adsh": "0001193125-20-238784",
+   "date": "2020-09-03",
+   "cik": "0001525355",
+   "name": "Western Asset Middle Market Income Fund Inc.  (CIK 0001525355)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2020-09-03"
+  },
+  {
+   "adsh": "0001554625-20-000093",
+   "date": "2020-09-10",
+   "cik": "0001554625",
+   "name": "Priority Income Fund, Inc.  (PRIF-PD, PRIF-PF, PRIF-PG, PRIF-PH, PRIF-PI, PRIF-PJ, PRIF-PK, PRIF-PL)  (CIK 0001554625)",
+   "sic": "",
+   "ticker": "PRIF-PD",
+   "listed": false,
+   "last": "2020-09-10"
+  },
+  {
+   "adsh": "0001193125-20-246837",
+   "date": "2020-09-16",
+   "cik": "0001762562",
+   "name": "Clarion Partners Real Estate Income Fund Inc.  (CPRDX)  (CIK 0001762562)",
+   "sic": "",
+   "ticker": "CPRDX",
+   "listed": false,
+   "last": "2020-09-16"
+  },
+  {
+   "adsh": "0001193125-20-246637",
+   "date": "2020-09-16",
+   "cik": "0001514991",
+   "name": "AMC Networks Inc.  (AMCX)  (CIK 0001514991)",
+   "sic": "4841",
+   "ticker": "AMCX",
+   "listed": true,
+   "last": "2020-09-16"
+  },
+  {
+   "adsh": "0001104659-20-107535",
+   "date": "2020-09-23",
+   "cik": "0001265131",
+   "name": "Hilltop Holdings Inc.  (HTH)  (CIK 0001265131)",
+   "sic": "6022",
+   "ticker": "HTH",
+   "listed": true,
+   "last": "2020-09-23"
+  },
+  {
+   "adsh": "0001193125-20-282692",
+   "date": "2020-10-30",
+   "cik": "0001356115",
+   "name": "NexPoint Strategic Opportunities Fund  (NXDT, NXDT-PA)  (CIK 0001356115)",
+   "sic": "",
+   "ticker": "NXDT",
+   "listed": false,
+   "last": "2020-10-30"
+  },
+  {
+   "adsh": "0001618696-20-000057",
+   "date": "2020-11-02",
+   "cik": "0001618696",
+   "name": "GUGGENHEIM CREDIT INCOME FUND 2019  (CIK 0001618696)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2020-11-02"
+  },
+  {
+   "adsh": "0001618694-20-000042",
+   "date": "2020-11-02",
+   "cik": "0001618694",
+   "name": "GUGGENHEIM CREDIT INCOME FUND 2016 T  (CIK 0001618694)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2020-11-02"
+  },
+  {
+   "adsh": "0001618697-20-000036",
+   "date": "2020-11-02",
+   "cik": "0001618697",
+   "name": "GUGGENHEIM CREDIT INCOME FUND  (CIK 0001618697)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2020-11-02"
+  },
+  {
+   "adsh": "0001193125-20-289631",
+   "date": "2020-11-10",
+   "cik": "0001549922",
+   "name": "Summit Midstream Partners, LP  (CIK 0001549922)",
+   "sic": "4922",
+   "ticker": "",
+   "listed": false,
+   "last": "2020-11-10"
+  },
+  {
+   "adsh": "0001476204-20-000092",
+   "date": "2020-11-10",
+   "cik": "0001476204",
+   "name": "Phillips Edison & Company, Inc.  (PECO)  (CIK 0001476204)",
+   "sic": "6798",
+   "ticker": "PECO",
+   "listed": true,
+   "last": "2020-11-10"
+  },
+  {
+   "adsh": "0001104659-20-125025",
+   "date": "2020-11-13",
+   "cik": "0001534254",
+   "name": "CION Investment Corp  (CION)  (CIK 0001534254)",
+   "sic": "",
+   "ticker": "CION",
+   "listed": false,
+   "last": "2020-11-13"
+  },
+  {
+   "adsh": "0001104659-20-126136",
+   "date": "2020-11-17",
+   "cik": "0001277902",
+   "name": "MVB FINANCIAL CORP  (MVBF)  (CIK 0001277902)",
+   "sic": "6022",
+   "ticker": "MVBF",
+   "listed": true,
+   "last": "2020-11-17"
+  },
+  {
+   "adsh": "0001193125-20-298747",
+   "date": "2020-11-20",
+   "cik": "0001734342",
+   "name": "Amerant Bancorp Inc.  (AMTB)  (CIK 0001734342)",
+   "sic": "6021",
+   "ticker": "AMTB",
+   "listed": true,
+   "last": "2020-11-20"
+  },
+  {
+   "adsh": "0001104659-20-128206",
+   "date": "2020-11-23",
+   "cik": "0001702780",
+   "name": "Altice USA, Inc.  (ATUS)  (CIK 0001702780)",
+   "sic": "4841",
+   "ticker": "ATUS",
+   "listed": true,
+   "last": "2020-11-23"
+  },
+  {
+   "adsh": "0001193125-20-300814",
+   "date": "2020-11-23",
+   "cik": "0001305767",
+   "name": "Pioneer Floating Rate Trust  (PHD)  (CIK 0001305767)",
+   "sic": "",
+   "ticker": "PHD",
+   "listed": false,
+   "last": "2020-11-23"
+  },
+  {
+   "adsh": "0001193125-20-303513",
+   "date": "2020-11-25",
+   "cik": "0001254370",
+   "name": "WESTERN ASSET INFLATION-LINKED INCOME FUND  (WIA)  (CIK 0001254370)",
+   "sic": "",
+   "ticker": "WIA",
+   "listed": false,
+   "last": "2020-11-25"
+  },
+  {
+   "adsh": "0001193125-20-310162",
+   "date": "2020-12-04",
+   "cik": "0001525355",
+   "name": "Western Asset Middle Market Income Fund Inc.  (CIK 0001525355)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2020-12-04"
+  },
+  {
+   "adsh": "0001554625-20-000123",
+   "date": "2020-12-10",
+   "cik": "0001554625",
+   "name": "Priority Income Fund, Inc.  (PRIF-PD, PRIF-PF, PRIF-PG, PRIF-PH, PRIF-PI, PRIF-PJ, PRIF-PK, PRIF-PL)  (CIK 0001554625)",
+   "sic": "",
+   "ticker": "PRIF-PD",
+   "listed": false,
+   "last": "2020-12-10"
+  },
+  {
+   "adsh": "0001193125-20-316602",
+   "date": "2020-12-14",
+   "cik": "0001762562",
+   "name": "Clarion Partners Real Estate Income Fund Inc.  (CPRDX)  (CIK 0001762562)",
+   "sic": "",
+   "ticker": "CPRDX",
+   "listed": false,
+   "last": "2020-12-14"
+  },
+  {
+   "adsh": "0001213900-20-044397",
+   "date": "2020-12-23",
+   "cik": "0001527541",
+   "name": "Wheeler Real Estate Investment Trust, Inc.  (WHLR, WHLRD, WHLRL, WHLRP)  (CIK 0001527541)",
+   "sic": "6798",
+   "ticker": "WHLR",
+   "listed": true,
+   "last": "2020-12-23"
+  },
+  {
+   "adsh": "0001104659-20-139425",
+   "date": "2020-12-28",
+   "cik": "0001595527",
+   "name": "New York City REIT, Inc.  (NYC)  (CIK 0001595527)",
+   "sic": "6798",
+   "ticker": "NYC",
+   "listed": true,
+   "last": "2020-12-28"
+  },
+  {
+   "adsh": "0001193125-20-330602",
+   "date": "2020-12-31",
+   "cik": "0001666700",
+   "name": "DuPont de Nemours, Inc.  (DD)  (CIK 0001666700)",
+   "sic": "2821",
+   "ticker": "DD",
+   "listed": true,
+   "last": "2020-12-31"
+  },
+  {
+   "adsh": "0001618694-21-000002",
+   "date": "2021-02-01",
+   "cik": "0001618694",
+   "name": "GUGGENHEIM CREDIT INCOME FUND 2016 T  (CIK 0001618694)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2021-02-01"
+  },
+  {
+   "adsh": "0001618696-21-000002",
+   "date": "2021-02-01",
+   "cik": "0001618696",
+   "name": "GUGGENHEIM CREDIT INCOME FUND 2019  (CIK 0001618696)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2021-02-01"
+  },
+  {
+   "adsh": "0001618697-21-000004",
+   "date": "2021-02-01",
+   "cik": "0001618697",
+   "name": "GUGGENHEIM CREDIT INCOME FUND  (CIK 0001618697)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2021-02-01"
+  },
+  {
+   "adsh": "0001193125-21-025391",
+   "date": "2021-02-02",
+   "cik": "0001032033",
+   "name": "SLM Corp  (SLM, SLMBP)  (CIK 0001032033)",
+   "sic": "6141",
+   "ticker": "SLM",
+   "listed": true,
+   "last": "2021-02-02"
+  },
+  {
+   "adsh": "0001104659-21-013394",
+   "date": "2021-02-08",
+   "cik": "0000088948",
+   "name": "Seneca Foods Corp  (SENEA, SENEB, SENEL, SENEM)  (CIK 0000088948)",
+   "sic": "2033",
+   "ticker": "SENEA",
+   "listed": true,
+   "last": "2021-02-08"
+  },
+  {
+   "adsh": "0001193125-21-033405",
+   "date": "2021-02-09",
+   "cik": "0000936528",
+   "name": "WASHINGTON FEDERAL INC  (WAFD, WAFDP)  (CIK 0000936528)",
+   "sic": "6021",
+   "ticker": "WAFD",
+   "listed": true,
+   "last": "2021-02-09"
+  },
+  {
+   "adsh": "0001104659-21-021300",
+   "date": "2021-02-12",
+   "cik": "0001534254",
+   "name": "CION Investment Corp  (CION)  (CIK 0001534254)",
+   "sic": "",
+   "ticker": "CION",
+   "listed": false,
+   "last": "2021-02-12"
+  },
+  {
+   "adsh": "0001193125-21-070946",
+   "date": "2021-03-05",
+   "cik": "0001525355",
+   "name": "Western Asset Middle Market Income Fund Inc.  (CIK 0001525355)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2021-03-05"
+  },
+  {
+   "adsh": "0001104659-21-033019",
+   "date": "2021-03-08",
+   "cik": "0001053706",
+   "name": "CRA INTERNATIONAL, INC.  (CRAI)  (CIK 0001053706)",
+   "sic": "8111",
+   "ticker": "CRAI",
+   "listed": true,
+   "last": "2021-03-08"
+  },
+  {
+   "adsh": "0001554625-21-000041",
+   "date": "2021-03-12",
+   "cik": "0001554625",
+   "name": "Priority Income Fund, Inc.  (PRIF-PD, PRIF-PF, PRIF-PG, PRIF-PH, PRIF-PI, PRIF-PJ, PRIF-PK, PRIF-PL)  (CIK 0001554625)",
+   "sic": "",
+   "ticker": "PRIF-PD",
+   "listed": false,
+   "last": "2021-03-12"
+  },
+  {
+   "adsh": "0001193125-21-083742",
+   "date": "2021-03-17",
+   "cik": "0001762562",
+   "name": "Clarion Partners Real Estate Income Fund Inc.  (CPRDX)  (CIK 0001762562)",
+   "sic": "",
+   "ticker": "CPRDX",
+   "listed": false,
+   "last": "2021-03-17"
+  },
+  {
+   "adsh": "0001558370-21-004185",
+   "date": "2021-04-12",
+   "cik": "0001535778",
+   "name": "MSC INCOME FUND, INC.  (MSCF)  (CIK 0001535778)",
+   "sic": "",
+   "ticker": "MSCF",
+   "listed": false,
+   "last": "2021-06-11"
+  },
+  {
+   "adsh": "0001213900-21-022007",
+   "date": "2021-04-19",
+   "cik": "0001527541",
+   "name": "Wheeler Real Estate Investment Trust, Inc.  (WHLR, WHLRD, WHLRL, WHLRP)  (CIK 0001527541)",
+   "sic": "6798",
+   "ticker": "WHLR",
+   "listed": true,
+   "last": "2021-04-19"
+  },
+  {
+   "adsh": "0001104659-21-060719",
+   "date": "2021-05-04",
+   "cik": "0001762229",
+   "name": "YieldStreet Prism Fund Inc.  (CIK 0001762229)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2021-05-04"
+  },
+  {
+   "adsh": "0001193125-21-159796",
+   "date": "2021-05-13",
+   "cik": "0001421182",
+   "name": "Verso Corp  (CIK 0001421182)",
+   "sic": "2621",
+   "ticker": "",
+   "listed": false,
+   "last": "2021-05-13"
+  },
+  {
+   "adsh": "0001104659-21-066605",
+   "date": "2021-05-14",
+   "cik": "0001534254",
+   "name": "CION Investment Corp  (CION)  (CIK 0001534254)",
+   "sic": "",
+   "ticker": "CION",
+   "listed": false,
+   "last": "2021-05-14"
+  },
+  {
+   "adsh": "0001193125-21-162819",
+   "date": "2021-05-17",
+   "cik": "0001510295",
+   "name": "Marathon Petroleum Corp  (MPC)  (CIK 0001510295)",
+   "sic": "2911",
+   "ticker": "MPC",
+   "listed": true,
+   "last": "2021-05-17"
+  },
+  {
+   "adsh": "0001140361-21-018267",
+   "date": "2021-05-21",
+   "cik": "0001478454",
+   "name": "Eagle Bancorp Montana, Inc.  (EBMT)  (CIK 0001478454)",
+   "sic": "6022",
+   "ticker": "EBMT",
+   "listed": true,
+   "last": "2021-05-21"
+  },
+  {
+   "adsh": "0001193125-21-172057",
+   "date": "2021-05-25",
+   "cik": "0001814974",
+   "name": "BBX Capital, Inc.  (BBXIA, BBXIB)  (CIK 0001814974)",
+   "sic": "5400",
+   "ticker": "BBXIA",
+   "listed": true,
+   "last": "2021-05-25"
+  },
+  {
+   "adsh": "0001104659-21-073232",
+   "date": "2021-05-27",
+   "cik": "0001275477",
+   "name": "BIMINI CAPITAL MANAGEMENT, INC.  (BMNM)  (CIK 0001275477)",
+   "sic": "6798",
+   "ticker": "BMNM",
+   "listed": true,
+   "last": "2021-05-27"
+  },
+  {
+   "adsh": "0001437749-21-013748",
+   "date": "2021-05-28",
+   "cik": "0001523526",
+   "name": "Sierra Income Corp  (CIK 0001523526)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2021-05-28"
+  },
+  {
+   "adsh": "0001056358-21-000046",
+   "date": "2021-05-28",
+   "cik": "0001056358",
+   "name": "MANNATECH INC  (MTEX)  (CIK 0001056358)",
+   "sic": "2833",
+   "ticker": "MTEX",
+   "listed": true,
+   "last": "2021-05-28"
+  },
+  {
+   "adsh": "0001193125-21-179290",
+   "date": "2021-06-02",
+   "cik": "0001525355",
+   "name": "Western Asset Middle Market Income Fund Inc.  (CIK 0001525355)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2021-06-02"
+  },
+  {
+   "adsh": "0001193125-21-179185",
+   "date": "2021-06-02",
+   "cik": "0001372612",
+   "name": "BOX INC  (BOX)  (CIK 0001372612)",
+   "sic": "7372",
+   "ticker": "BOX",
+   "listed": true,
+   "last": "2021-06-02"
+  },
+  {
+   "adsh": "0001193125-21-182326",
+   "date": "2021-06-04",
+   "cik": "0001482430",
+   "name": "KBS Real Estate Investment Trust III, Inc.  (KBSR)  (CIK 0001482430)",
+   "sic": "6798",
+   "ticker": "KBSR",
+   "listed": true,
+   "last": "2021-06-04"
+  },
+  {
+   "adsh": "0001554625-21-000109",
+   "date": "2021-06-11",
+   "cik": "0001554625",
+   "name": "Priority Income Fund, Inc.  (PRIF-PD, PRIF-PF, PRIF-PG, PRIF-PH, PRIF-PI, PRIF-PJ, PRIF-PK, PRIF-PL)  (CIK 0001554625)",
+   "sic": "",
+   "ticker": "PRIF-PD",
+   "listed": false,
+   "last": "2021-06-11"
+  },
+  {
+   "adsh": "0001193125-21-190799",
+   "date": "2021-06-15",
+   "cik": "0001762562",
+   "name": "Clarion Partners Real Estate Income Fund Inc.  (CPRDX)  (CIK 0001762562)",
+   "sic": "",
+   "ticker": "CPRDX",
+   "listed": false,
+   "last": "2021-06-15"
+  },
+  {
+   "adsh": "0000350797-21-000081",
+   "date": "2021-06-29",
+   "cik": "0001288992",
+   "name": "Eaton Vance Floating-Rate Income Trust  (EFT)  (CIK 0001288992)",
+   "sic": "",
+   "ticker": "EFT",
+   "listed": false,
+   "last": "2021-06-29"
+  },
+  {
+   "adsh": "0000350797-21-000082",
+   "date": "2021-06-29",
+   "cik": "0001258623",
+   "name": "EATON VANCE SENIOR FLOATING RATE TRUST  (EFR)  (CIK 0001258623)",
+   "sic": "",
+   "ticker": "EFR",
+   "listed": false,
+   "last": "2021-06-29"
+  },
+  {
+   "adsh": "0000350797-21-000084",
+   "date": "2021-06-29",
+   "cik": "0001070732",
+   "name": "EATON VANCE SENIOR INCOME TRUST  (EVF)  (CIK 0001070732)",
+   "sic": "",
+   "ticker": "EVF",
+   "listed": false,
+   "last": "2021-06-29"
+  },
+  {
+   "adsh": "0000950123-21-008487",
+   "date": "2021-07-06",
+   "cik": "0001368757",
+   "name": "GTJ REIT, INC.  (CIK 0001368757)",
+   "sic": "6798",
+   "ticker": "",
+   "listed": false,
+   "last": "2021-07-06"
+  },
+  {
+   "adsh": "0001193125-21-233985",
+   "date": "2021-08-03",
+   "cik": "0001038074",
+   "name": "SILICON LABORATORIES INC.  (SLAB)  (CIK 0001038074)",
+   "sic": "3674",
+   "ticker": "SLAB",
+   "listed": true,
+   "last": "2021-08-03"
+  },
+  {
+   "adsh": "0001104659-21-100565",
+   "date": "2021-08-05",
+   "cik": "0001762229",
+   "name": "YieldStreet Prism Fund Inc.  (CIK 0001762229)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2021-08-05"
+  },
+  {
+   "adsh": "0001008886-21-000080",
+   "date": "2021-08-09",
+   "cik": "0000928658",
+   "name": "COVENANT LOGISTICS GROUP, INC.  (CVLG)  (CIK 0000928658)",
+   "sic": "4213",
+   "ticker": "CVLG",
+   "listed": true,
+   "last": "2021-08-09"
+  },
+  {
+   "adsh": "0001214659-21-008480",
+   "date": "2021-08-13",
+   "cik": "0000825324",
+   "name": "Good Times Restaurants Inc.  (GTIM)  (CIK 0000825324)",
+   "sic": "5812",
+   "ticker": "GTIM",
+   "listed": true,
+   "last": "2021-08-13"
+  },
+  {
+   "adsh": "0001104659-21-112235",
+   "date": "2021-09-02",
+   "cik": "0000086115",
+   "name": "SAFEGUARD SCIENTIFICS INC  (SFES)  (CIK 0000086115)",
+   "sic": "6799",
+   "ticker": "SFES",
+   "listed": true,
+   "last": "2021-09-02"
+  },
+  {
+   "adsh": "0000842517-21-000181",
+   "date": "2021-09-02",
+   "cik": "0000842517",
+   "name": "ISABELLA BANK Corp  (ISBA)  (CIK 0000842517)",
+   "sic": "6022",
+   "ticker": "ISBA",
+   "listed": true,
+   "last": "2021-09-02"
+  },
+  {
+   "adsh": "0001193125-21-265092",
+   "date": "2021-09-03",
+   "cik": "0001525355",
+   "name": "Western Asset Middle Market Income Fund Inc.  (CIK 0001525355)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2021-09-03"
+  },
+  {
+   "adsh": "0001554625-21-000177",
+   "date": "2021-09-10",
+   "cik": "0001554625",
+   "name": "Priority Income Fund, Inc.  (PRIF-PD, PRIF-PF, PRIF-PG, PRIF-PH, PRIF-PI, PRIF-PJ, PRIF-PK, PRIF-PL)  (CIK 0001554625)",
+   "sic": "",
+   "ticker": "PRIF-PD",
+   "listed": false,
+   "last": "2021-09-10"
+  },
+  {
+   "adsh": "0001104659-21-114903",
+   "date": "2021-09-13",
+   "cik": "0001535778",
+   "name": "MSC INCOME FUND, INC.  (MSCF)  (CIK 0001535778)",
+   "sic": "",
+   "ticker": "MSCF",
+   "listed": false,
+   "last": "2021-09-13"
+  },
+  {
+   "adsh": "0001193125-21-273558",
+   "date": "2021-09-15",
+   "cik": "0001762562",
+   "name": "Clarion Partners Real Estate Income Fund Inc.  (CPRDX)  (CIK 0001762562)",
+   "sic": "",
+   "ticker": "CPRDX",
+   "listed": false,
+   "last": "2021-09-15"
+  },
+  {
+   "adsh": "0001193125-21-296266",
+   "date": "2021-10-12",
+   "cik": "0001307748",
+   "name": "InvenTrust Properties Corp.  (IVT)  (CIK 0001307748)",
+   "sic": "6798",
+   "ticker": "IVT",
+   "listed": true,
+   "last": "2021-10-12"
+  },
+  {
+   "adsh": "0001104659-21-132806",
+   "date": "2021-11-02",
+   "cik": "0001762229",
+   "name": "YieldStreet Prism Fund Inc.  (CIK 0001762229)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2021-11-02"
+  },
+  {
+   "adsh": "0001104659-21-134052",
+   "date": "2021-11-04",
+   "cik": "0001748824",
+   "name": "BrightSphere Investment Group Inc.  (BSIG)  (CIK 0001748824)",
+   "sic": "6282",
+   "ticker": "BSIG",
+   "listed": true,
+   "last": "2021-11-04"
+  },
+  {
+   "adsh": "0001193125-21-319365",
+   "date": "2021-11-04",
+   "cik": "0001084961",
+   "name": "ENCORE CAPITAL GROUP INC  (ECPG)  (CIK 0001084961)",
+   "sic": "6153",
+   "ticker": "ECPG",
+   "listed": true,
+   "last": "2021-11-04"
+  },
+  {
+   "adsh": "0001193125-21-319242",
+   "date": "2021-11-04",
+   "cik": "0001808834",
+   "name": "PROG Holdings, Inc.  (PRG)  (CIK 0001808834)",
+   "sic": "7359",
+   "ticker": "PRG",
+   "listed": true,
+   "last": "2021-11-04"
+  },
+  {
+   "adsh": "0001193125-21-322396",
+   "date": "2021-11-08",
+   "cik": "0001088856",
+   "name": "CORCEPT THERAPEUTICS INC  (CORT)  (CIK 0001088856)",
+   "sic": "2834",
+   "ticker": "CORT",
+   "listed": true,
+   "last": "2021-11-08"
+  },
+  {
+   "adsh": "0001193125-21-325421",
+   "date": "2021-11-10",
+   "cik": "0001653653",
+   "name": "Red Rock Resorts, Inc.  (RRR)  (CIK 0001653653)",
+   "sic": "7011",
+   "ticker": "RRR",
+   "listed": true,
+   "last": "2021-11-10"
+  },
+  {
+   "adsh": "0001193125-21-347467",
+   "date": "2021-12-03",
+   "cik": "0001525355",
+   "name": "Western Asset Middle Market Income Fund Inc.  (CIK 0001525355)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2021-12-03"
+  },
+  {
+   "adsh": "0001554625-21-000233",
+   "date": "2021-12-10",
+   "cik": "0001554625",
+   "name": "Priority Income Fund, Inc.  (PRIF-PD, PRIF-PF, PRIF-PG, PRIF-PH, PRIF-PI, PRIF-PJ, PRIF-PK, PRIF-PL)  (CIK 0001554625)",
+   "sic": "",
+   "ticker": "PRIF-PD",
+   "listed": false,
+   "last": "2021-12-10"
+  },
+  {
+   "adsh": "0001104659-21-148584",
+   "date": "2021-12-10",
+   "cik": "0001535778",
+   "name": "MSC INCOME FUND, INC.  (MSCF)  (CIK 0001535778)",
+   "sic": "",
+   "ticker": "MSCF",
+   "listed": false,
+   "last": "2021-12-10"
+  },
+  {
+   "adsh": "0001193125-21-355152",
+   "date": "2021-12-13",
+   "cik": "0001762562",
+   "name": "Clarion Partners Real Estate Income Fund Inc.  (CPRDX)  (CIK 0001762562)",
+   "sic": "",
+   "ticker": "CPRDX",
+   "listed": false,
+   "last": "2021-12-13"
+  },
+  {
+   "adsh": "0001104659-22-024466",
+   "date": "2022-02-17",
+   "cik": "0000937098",
+   "name": "TRINET GROUP, INC.  (TNET)  (CIK 0000937098)",
+   "sic": "7389",
+   "ticker": "TNET",
+   "listed": true,
+   "last": "2022-02-17"
+  },
+  {
+   "adsh": "0001104659-22-029322",
+   "date": "2022-03-02",
+   "cik": "0001762229",
+   "name": "YieldStreet Prism Fund Inc.  (CIK 0001762229)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2022-03-02"
+  },
+  {
+   "adsh": "0001193125-22-065666",
+   "date": "2022-03-04",
+   "cik": "0001525355",
+   "name": "Western Asset Middle Market Income Fund Inc.  (CIK 0001525355)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2022-03-04"
+  },
+  {
+   "adsh": "0001554625-22-000079",
+   "date": "2022-03-11",
+   "cik": "0001554625",
+   "name": "Priority Income Fund, Inc.  (PRIF-PD, PRIF-PF, PRIF-PG, PRIF-PH, PRIF-PI, PRIF-PJ, PRIF-PK, PRIF-PL)  (CIK 0001554625)",
+   "sic": "",
+   "ticker": "PRIF-PD",
+   "listed": false,
+   "last": "2022-03-11"
+  },
+  {
+   "adsh": "0001558370-22-003497",
+   "date": "2022-03-14",
+   "cik": "0001535778",
+   "name": "MSC INCOME FUND, INC.  (MSCF)  (CIK 0001535778)",
+   "sic": "",
+   "ticker": "MSCF",
+   "listed": false,
+   "last": "2022-03-14"
+  },
+  {
+   "adsh": "0001193125-22-076863",
+   "date": "2022-03-16",
+   "cik": "0001762562",
+   "name": "Clarion Partners Real Estate Income Fund Inc.  (CPRDX)  (CIK 0001762562)",
+   "sic": "",
+   "ticker": "CPRDX",
+   "listed": false,
+   "last": "2022-03-16"
+  },
+  {
+   "adsh": "0001213900-22-018744",
+   "date": "2022-04-08",
+   "cik": "0001452857",
+   "name": "STEEL PARTNERS HOLDINGS L.P.  (SPLP, SPLP-PA)  (CIK 0001452857)",
+   "sic": "3390",
+   "ticker": "SPLP",
+   "listed": true,
+   "last": "2022-04-08"
+  },
+  {
+   "adsh": "0001104659-22-053972",
+   "date": "2022-05-02",
+   "cik": "0001265131",
+   "name": "Hilltop Holdings Inc.  (HTH)  (CIK 0001265131)",
+   "sic": "6022",
+   "ticker": "HTH",
+   "listed": true,
+   "last": "2022-05-02"
+  },
+  {
+   "adsh": "0001104659-22-055731",
+   "date": "2022-05-04",
+   "cik": "0001762229",
+   "name": "YieldStreet Prism Fund Inc.  (CIK 0001762229)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2022-05-04"
+  },
+  {
+   "adsh": "0001193125-22-143656",
+   "date": "2022-05-06",
+   "cik": "0001058623",
+   "name": "CUMULUS MEDIA INC  (CMLS)  (CIK 0001058623)",
+   "sic": "4832",
+   "ticker": "CMLS",
+   "listed": true,
+   "last": "2022-05-06"
+  },
+  {
+   "adsh": "0001193125-22-143506",
+   "date": "2022-05-06",
+   "cik": "0000049938",
+   "name": "IMPERIAL OIL LTD  (IMO)  (CIK 0000049938)",
+   "sic": "2911",
+   "ticker": "IMO",
+   "listed": true,
+   "last": "2022-05-06"
+  },
+  {
+   "adsh": "0001104659-22-063642",
+   "date": "2022-05-23",
+   "cik": "0001052054",
+   "name": "Symbolic Logic, Inc.  (EVOL)  (CIK 0001052054)",
+   "sic": "7371",
+   "ticker": "EVOL",
+   "listed": true,
+   "last": "2022-05-23"
+  },
+  {
+   "adsh": "0001193125-22-164833",
+   "date": "2022-06-01",
+   "cik": "0001525355",
+   "name": "Western Asset Middle Market Income Fund Inc.  (CIK 0001525355)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2022-06-01"
+  },
+  {
+   "adsh": "0001206774-22-001460",
+   "date": "2022-06-02",
+   "cik": "0001396167",
+   "name": "Delaware Enhanced Global Dividend & Income Fund  (CIK 0001396167)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2022-06-02"
+  },
+  {
+   "adsh": "0001558370-22-009904",
+   "date": "2022-06-10",
+   "cik": "0001535778",
+   "name": "MSC INCOME FUND, INC.  (MSCF)  (CIK 0001535778)",
+   "sic": "",
+   "ticker": "MSCF",
+   "listed": false,
+   "last": "2022-06-10"
+  },
+  {
+   "adsh": "0001193125-22-173568",
+   "date": "2022-06-14",
+   "cik": "0001762562",
+   "name": "Clarion Partners Real Estate Income Fund Inc.  (CPRDX)  (CIK 0001762562)",
+   "sic": "",
+   "ticker": "CPRDX",
+   "listed": false,
+   "last": "2022-06-14"
+  },
+  {
+   "adsh": "0001554625-22-000109",
+   "date": "2022-06-17",
+   "cik": "0001554625",
+   "name": "Priority Income Fund, Inc.  (PRIF-PD, PRIF-PF, PRIF-PG, PRIF-PH, PRIF-PI, PRIF-PJ, PRIF-PK, PRIF-PL)  (CIK 0001554625)",
+   "sic": "",
+   "ticker": "PRIF-PD",
+   "listed": false,
+   "last": "2022-06-17"
+  },
+  {
+   "adsh": "0001193125-22-177083",
+   "date": "2022-06-21",
+   "cik": "0001860805",
+   "name": "Algoma Steel Group Inc.  (ASTL, ASTLW)  (CIK 0001860805)",
+   "sic": "3312",
+   "ticker": "ASTL",
+   "listed": true,
+   "last": "2022-06-21"
+  },
+  {
+   "adsh": "0001104659-22-074102",
+   "date": "2022-06-24",
+   "cik": "0001747079",
+   "name": "Bally's Corp  (BALY)  (CIK 0001747079)",
+   "sic": "7011",
+   "ticker": "BALY",
+   "listed": true,
+   "last": "2022-06-24"
+  },
+  {
+   "adsh": "0001104659-22-077908",
+   "date": "2022-07-07",
+   "cik": "0001561566",
+   "name": "QIWI  (CIK 0001561566)",
+   "sic": "7389",
+   "ticker": "",
+   "listed": false,
+   "last": "2022-07-07"
+  },
+  {
+   "adsh": "0001193125-22-195804",
+   "date": "2022-07-18",
+   "cik": "0000800240",
+   "name": "ODP Corp  (ODP)  (CIK 0000800240)",
+   "sic": "5940",
+   "ticker": "ODP",
+   "listed": true,
+   "last": "2022-07-18"
+  },
+  {
+   "adsh": "0001398344-22-014706",
+   "date": "2022-08-03",
+   "cik": "0001762229",
+   "name": "YieldStreet Prism Fund Inc.  (CIK 0001762229)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2022-08-03"
+  },
+  {
+   "adsh": "0001493152-22-023412",
+   "date": "2022-08-18",
+   "cik": "0001397016",
+   "name": "Optex Systems Holdings Inc  (OPXS)  (CIK 0001397016)",
+   "sic": "3827",
+   "ticker": "OPXS",
+   "listed": true,
+   "last": "2022-08-18"
+  },
+  {
+   "adsh": "0001104659-22-093064",
+   "date": "2022-08-22",
+   "cik": "0000776867",
+   "name": "WHITE MOUNTAINS INSURANCE GROUP LTD  (WTM)  (CIK 0000776867)",
+   "sic": "6331",
+   "ticker": "WTM",
+   "listed": true,
+   "last": "2022-08-22"
+  },
+  {
+   "adsh": "0001398344-22-017511",
+   "date": "2022-08-29",
+   "cik": "0001783964",
+   "name": "IDR Core Property Index Fund Ltd  (CIK 0001783964)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2022-08-29"
+  },
+  {
+   "adsh": "0001193125-22-232038",
+   "date": "2022-08-29",
+   "cik": "0001828016",
+   "name": "Playtika Holding Corp.  (PLTK)  (CIK 0001828016)",
+   "sic": "7374",
+   "ticker": "PLTK",
+   "listed": true,
+   "last": "2022-08-29"
+  },
+  {
+   "adsh": "0001193125-22-237562",
+   "date": "2022-09-02",
+   "cik": "0001525355",
+   "name": "Western Asset Middle Market Income Fund Inc.  (CIK 0001525355)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2022-09-02"
+  },
+  {
+   "adsh": "0001193125-22-242339",
+   "date": "2022-09-12",
+   "cik": "0001703056",
+   "name": "ADT Inc.  (ADT)  (CIK 0001703056)",
+   "sic": "7381",
+   "ticker": "ADT",
+   "listed": true,
+   "last": "2022-09-12"
+  },
+  {
+   "adsh": "0001535778-22-000015",
+   "date": "2022-09-13",
+   "cik": "0001535778",
+   "name": "MSC INCOME FUND, INC.  (MSCF)  (CIK 0001535778)",
+   "sic": "",
+   "ticker": "MSCF",
+   "listed": false,
+   "last": "2022-09-13"
+  },
+  {
+   "adsh": "0001193125-22-244542",
+   "date": "2022-09-14",
+   "cik": "0001762562",
+   "name": "Clarion Partners Real Estate Income Fund Inc.  (CPRDX)  (CIK 0001762562)",
+   "sic": "",
+   "ticker": "CPRDX",
+   "listed": false,
+   "last": "2022-09-14"
+  },
+  {
+   "adsh": "0001554625-22-000143",
+   "date": "2022-09-16",
+   "cik": "0001554625",
+   "name": "Priority Income Fund, Inc.  (PRIF-PD, PRIF-PF, PRIF-PG, PRIF-PH, PRIF-PI, PRIF-PJ, PRIF-PK, PRIF-PL)  (CIK 0001554625)",
+   "sic": "",
+   "ticker": "PRIF-PD",
+   "listed": false,
+   "last": "2022-09-16"
+  },
+  {
+   "adsh": "0001104659-22-103472",
+   "date": "2022-09-28",
+   "cik": "0001583107",
+   "name": "Theravance Biopharma, Inc.  (TBPH)  (CIK 0001583107)",
+   "sic": "2834",
+   "ticker": "TBPH",
+   "listed": true,
+   "last": "2022-09-28"
+  },
+  {
+   "adsh": "0001193125-22-268161",
+   "date": "2022-10-25",
+   "cik": "0000866729",
+   "name": "SCHOLASTIC CORP  (SCHL)  (CIK 0000866729)",
+   "sic": "2731",
+   "ticker": "SCHL",
+   "listed": true,
+   "last": "2022-10-25"
+  },
+  {
+   "adsh": "0001398344-22-021280",
+   "date": "2022-11-02",
+   "cik": "0001762229",
+   "name": "YieldStreet Prism Fund Inc.  (CIK 0001762229)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2022-11-02"
+  },
+  {
+   "adsh": "0001193125-22-277567",
+   "date": "2022-11-04",
+   "cik": "0000049938",
+   "name": "IMPERIAL OIL LTD  (IMO)  (CIK 0000049938)",
+   "sic": "2911",
+   "ticker": "IMO",
+   "listed": true,
+   "last": "2022-11-04"
+  },
+  {
+   "adsh": "0001104659-22-115099",
+   "date": "2022-11-07",
+   "cik": "0000937098",
+   "name": "TRINET GROUP, INC.  (TNET)  (CIK 0000937098)",
+   "sic": "7389",
+   "ticker": "TNET",
+   "listed": true,
+   "last": "2022-11-07"
+  },
+  {
+   "adsh": "0001193125-22-278496",
+   "date": "2022-11-07",
+   "cik": "0001539638",
+   "name": "Triumph Bancorp, Inc.  (TFIN, TFINP)  (CIK 0001539638)",
+   "sic": "6022",
+   "ticker": "TFIN",
+   "listed": true,
+   "last": "2022-11-07"
+  },
+  {
+   "adsh": "0001193125-22-280790",
+   "date": "2022-11-09",
+   "cik": "0000315858",
+   "name": "Bluegreen Vacations Holding Corp  (CIK 0000315858)",
+   "sic": "6500",
+   "ticker": "",
+   "listed": false,
+   "last": "2022-11-09"
+  },
+  {
+   "adsh": "0001104659-22-119145",
+   "date": "2022-11-15",
+   "cik": "0000803016",
+   "name": "CALIFORNIA FIRST LEASING CORP  (CFNB)  (CIK 0000803016)",
+   "sic": "6021",
+   "ticker": "CFNB",
+   "listed": true,
+   "last": "2022-11-15"
+  },
+  {
+   "adsh": "0001193125-22-290520",
+   "date": "2022-11-22",
+   "cik": "0001814974",
+   "name": "BBX Capital, Inc.  (BBXIA, BBXIB)  (CIK 0001814974)",
+   "sic": "5400",
+   "ticker": "BBXIA",
+   "listed": true,
+   "last": "2022-11-22"
+  },
+  {
+   "adsh": "0001398344-22-022579",
+   "date": "2022-11-23",
+   "cik": "0001783964",
+   "name": "IDR Core Property Index Fund Ltd  (CIK 0001783964)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2022-11-23"
+  },
+  {
+   "adsh": "0001535778-22-000037",
+   "date": "2022-12-08",
+   "cik": "0001535778",
+   "name": "MSC INCOME FUND, INC.  (MSCF)  (CIK 0001535778)",
+   "sic": "",
+   "ticker": "MSCF",
+   "listed": false,
+   "last": "2022-12-08"
+  },
+  {
+   "adsh": "0001193125-22-302538",
+   "date": "2022-12-12",
+   "cik": "0001762562",
+   "name": "Clarion Partners Real Estate Income Fund Inc.  (CPRDX)  (CIK 0001762562)",
+   "sic": "",
+   "ticker": "CPRDX",
+   "listed": false,
+   "last": "2022-12-12"
+  },
+  {
+   "adsh": "0001554625-22-000175",
+   "date": "2022-12-23",
+   "cik": "0001554625",
+   "name": "Priority Income Fund, Inc.  (PRIF-PD, PRIF-PF, PRIF-PG, PRIF-PH, PRIF-PI, PRIF-PJ, PRIF-PK, PRIF-PL)  (CIK 0001554625)",
+   "sic": "",
+   "ticker": "PRIF-PD",
+   "listed": false,
+   "last": "2022-12-23"
+  },
+  {
+   "adsh": "0001104659-23-005597",
+   "date": "2023-01-23",
+   "cik": "0001405495",
+   "name": "InterDigital, Inc.  (IDCC)  (CIK 0001405495)",
+   "sic": "6794",
+   "ticker": "IDCC",
+   "listed": true,
+   "last": "2023-01-23"
+  },
+  {
+   "adsh": "0001387131-23-000758",
+   "date": "2023-01-27",
+   "cik": "0001068875",
+   "name": "AVANTAX, INC.  (CIK 0001068875)",
+   "sic": "6199",
+   "ticker": "",
+   "listed": false,
+   "last": "2023-01-27"
+  },
+  {
+   "adsh": "0001213900-23-017201",
+   "date": "2023-03-03",
+   "cik": "0001783964",
+   "name": "IDR Core Property Index Fund Ltd  (CIK 0001783964)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2023-03-03"
+  },
+  {
+   "adsh": "0001193125-23-060717",
+   "date": "2023-03-06",
+   "cik": "0001088856",
+   "name": "CORCEPT THERAPEUTICS INC  (CORT)  (CIK 0001088856)",
+   "sic": "2834",
+   "ticker": "CORT",
+   "listed": true,
+   "last": "2023-03-06"
+  },
+  {
+   "adsh": "0001535778-23-000012",
+   "date": "2023-03-10",
+   "cik": "0001535778",
+   "name": "MSC INCOME FUND, INC.  (MSCF)  (CIK 0001535778)",
+   "sic": "",
+   "ticker": "MSCF",
+   "listed": false,
+   "last": "2023-03-10"
+  },
+  {
+   "adsh": "0001193125-23-070881",
+   "date": "2023-03-15",
+   "cik": "0001762562",
+   "name": "Clarion Partners Real Estate Income Fund Inc.  (CPRDX)  (CIK 0001762562)",
+   "sic": "",
+   "ticker": "CPRDX",
+   "listed": false,
+   "last": "2023-03-15"
+  },
+  {
+   "adsh": "0001554625-23-000041",
+   "date": "2023-03-27",
+   "cik": "0001554625",
+   "name": "Priority Income Fund, Inc.  (PRIF-PD, PRIF-PF, PRIF-PG, PRIF-PH, PRIF-PI, PRIF-PJ, PRIF-PK, PRIF-PL)  (CIK 0001554625)",
+   "sic": "",
+   "ticker": "PRIF-PD",
+   "listed": false,
+   "last": "2023-03-27"
+  },
+  {
+   "adsh": "0001104659-23-038860",
+   "date": "2023-03-30",
+   "cik": "0001762229",
+   "name": "YieldStreet Prism Fund Inc.  (CIK 0001762229)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2023-03-30"
+  },
+  {
+   "adsh": "0001062993-23-009644",
+   "date": "2023-04-28",
+   "cik": "0001946425",
+   "name": "Hammerhead Energy Inc.  (CIK 0001946425)",
+   "sic": "1382",
+   "ticker": "",
+   "listed": false,
+   "last": "2023-04-28"
+  },
+  {
+   "adsh": "0001683168-23-003170",
+   "date": "2023-05-11",
+   "cik": "0001157075",
+   "name": "PharmaCyte Biotech, Inc.  (PMCB)  (CIK 0001157075)",
+   "sic": "2836",
+   "ticker": "PMCB",
+   "listed": true,
+   "last": "2023-05-11"
+  },
+  {
+   "adsh": "0001193125-23-141428",
+   "date": "2023-05-11",
+   "cik": "0001674910",
+   "name": "VALVOLINE INC  (VVV)  (CIK 0001674910)",
+   "sic": "2990",
+   "ticker": "VVV",
+   "listed": true,
+   "last": "2023-05-11"
+  },
+  {
+   "adsh": "0001535778-23-000037",
+   "date": "2023-05-15",
+   "cik": "0001535778",
+   "name": "MSC INCOME FUND, INC.  (MSCF)  (CIK 0001535778)",
+   "sic": "",
+   "ticker": "MSCF",
+   "listed": false,
+   "last": "2023-06-14"
+  },
+  {
+   "adsh": "0001661306-23-000044",
+   "date": "2023-05-24",
+   "cik": "0001661306",
+   "name": "Hancock Park Corporate Income, Inc.  (CIK 0001661306)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2023-05-24"
+  },
+  {
+   "adsh": "0001104659-23-066256",
+   "date": "2023-05-31",
+   "cik": "0000791963",
+   "name": "OPPENHEIMER HOLDINGS INC  (OPY)  (CIK 0000791963)",
+   "sic": "6211",
+   "ticker": "OPY",
+   "listed": true,
+   "last": "2023-05-31"
+  },
+  {
+   "adsh": "0001213900-23-045063",
+   "date": "2023-06-01",
+   "cik": "0001783964",
+   "name": "IDR Core Property Index Fund Ltd  (CIK 0001783964)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2023-06-01"
+  },
+  {
+   "adsh": "0001193125-23-163260",
+   "date": "2023-06-08",
+   "cik": "0001319947",
+   "name": "Designer Brands Inc.  (DBI)  (CIK 0001319947)",
+   "sic": "5661",
+   "ticker": "DBI",
+   "listed": true,
+   "last": "2023-06-08"
+  },
+  {
+   "adsh": "0001193125-23-165799",
+   "date": "2023-06-13",
+   "cik": "0001762562",
+   "name": "Clarion Partners Real Estate Income Fund Inc.  (CPRDX)  (CIK 0001762562)",
+   "sic": "",
+   "ticker": "CPRDX",
+   "listed": false,
+   "last": "2023-06-13"
+  },
+  {
+   "adsh": "0001554625-23-000060",
+   "date": "2023-06-23",
+   "cik": "0001554625",
+   "name": "Priority Income Fund, Inc.  (PRIF-PD, PRIF-PF, PRIF-PG, PRIF-PH, PRIF-PI, PRIF-PJ, PRIF-PK, PRIF-PL)  (CIK 0001554625)",
+   "sic": "",
+   "ticker": "PRIF-PD",
+   "listed": false,
+   "last": "2023-06-23"
+  },
+  {
+   "adsh": "0001104659-23-075273",
+   "date": "2023-06-27",
+   "cik": "0001762229",
+   "name": "YieldStreet Prism Fund Inc.  (CIK 0001762229)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2023-06-27"
+  },
+  {
+   "adsh": "0001171843-23-004728",
+   "date": "2023-07-27",
+   "cik": "0001861233",
+   "name": "illumin Holdings Inc.  (ILLMF)  (CIK 0001861233)",
+   "sic": "7374",
+   "ticker": "ILLMF",
+   "listed": true,
+   "last": "2023-07-27"
+  },
+  {
+   "adsh": "0001104659-23-086012",
+   "date": "2023-08-01",
+   "cik": "0000937098",
+   "name": "TRINET GROUP, INC.  (TNET)  (CIK 0000937098)",
+   "sic": "7389",
+   "ticker": "TNET",
+   "listed": true,
+   "last": "2023-08-01"
+  },
+  {
+   "adsh": "0001535778-23-000076",
+   "date": "2023-08-16",
+   "cik": "0001535778",
+   "name": "MSC INCOME FUND, INC.  (MSCF)  (CIK 0001535778)",
+   "sic": "",
+   "ticker": "MSCF",
+   "listed": false,
+   "last": "2023-12-21"
+  },
+  {
+   "adsh": "0001661306-23-000060",
+   "date": "2023-08-23",
+   "cik": "0001661306",
+   "name": "Hancock Park Corporate Income, Inc.  (CIK 0001661306)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2023-08-23"
+  },
+  {
+   "adsh": "0001104659-23-097717",
+   "date": "2023-09-01",
+   "cik": "0001762229",
+   "name": "YieldStreet Prism Fund Inc.  (CIK 0001762229)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2023-09-01"
+  },
+  {
+   "adsh": "0001193125-23-234065",
+   "date": "2023-09-13",
+   "cik": "0001762562",
+   "name": "Clarion Partners Real Estate Income Fund Inc.  (CPRDX)  (CIK 0001762562)",
+   "sic": "",
+   "ticker": "CPRDX",
+   "listed": false,
+   "last": "2023-09-13"
+  },
+  {
+   "adsh": "0001554625-23-000098",
+   "date": "2023-09-22",
+   "cik": "0001554625",
+   "name": "Priority Income Fund, Inc.  (PRIF-PD, PRIF-PF, PRIF-PG, PRIF-PH, PRIF-PI, PRIF-PJ, PRIF-PK, PRIF-PL)  (CIK 0001554625)",
+   "sic": "",
+   "ticker": "PRIF-PD",
+   "listed": false,
+   "last": "2023-09-22"
+  },
+  {
+   "adsh": "0001174947-23-001224",
+   "date": "2023-10-23",
+   "cik": "0000803016",
+   "name": "CALIFORNIA FIRST LEASING CORP  (CFNB)  (CIK 0000803016)",
+   "sic": "6021",
+   "ticker": "CFNB",
+   "listed": true,
+   "last": "2023-10-23"
+  },
+  {
+   "adsh": "0001104659-23-110955",
+   "date": "2023-10-24",
+   "cik": "0001661458",
+   "name": "Highlands REIT, Inc.  (CIK 0001661458)",
+   "sic": "6798",
+   "ticker": "",
+   "listed": false,
+   "last": "2023-10-24"
+  },
+  {
+   "adsh": "0000049938-23-000084",
+   "date": "2023-11-03",
+   "cik": "0000049938",
+   "name": "IMPERIAL OIL LTD  (IMO)  (CIK 0000049938)",
+   "sic": "2911",
+   "ticker": "IMO",
+   "listed": true,
+   "last": "2023-11-03"
+  },
+  {
+   "adsh": "0001104659-23-116406",
+   "date": "2023-11-13",
+   "cik": "0001762229",
+   "name": "YieldStreet Prism Fund Inc.  (CIK 0001762229)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2023-11-13"
+  },
+  {
+   "adsh": "0001839882-23-030392",
+   "date": "2023-11-13",
+   "cik": "0001044777",
+   "name": "OneSpan Inc.  (OSPN)  (CIK 0001044777)",
+   "sic": "7373",
+   "ticker": "OSPN",
+   "listed": true,
+   "last": "2023-11-13"
+  },
+  {
+   "adsh": "0001193125-23-280291",
+   "date": "2023-11-20",
+   "cik": "0001814974",
+   "name": "BBX Capital, Inc.  (BBXIA, BBXIB)  (CIK 0001814974)",
+   "sic": "5400",
+   "ticker": "BBXIA",
+   "listed": true,
+   "last": "2023-11-20"
+  },
+  {
+   "adsh": "0001661306-23-000099",
+   "date": "2023-11-22",
+   "cik": "0001661306",
+   "name": "Hancock Park Corporate Income, Inc.  (CIK 0001661306)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2023-11-22"
+  },
+  {
+   "adsh": "0001140361-23-055055",
+   "date": "2023-11-28",
+   "cik": "0001436975",
+   "name": "Lightstone Value Plus REIT II, Inc.  (CIK 0001436975)",
+   "sic": "6798",
+   "ticker": "",
+   "listed": false,
+   "last": "2023-11-28"
+  },
+  {
+   "adsh": "0001193125-23-292461",
+   "date": "2023-12-11",
+   "cik": "0001762562",
+   "name": "Clarion Partners Real Estate Income Fund Inc.  (CPRDX)  (CIK 0001762562)",
+   "sic": "",
+   "ticker": "CPRDX",
+   "listed": false,
+   "last": "2023-12-11"
+  },
+  {
+   "adsh": "0001554625-23-000129",
+   "date": "2023-12-22",
+   "cik": "0001554625",
+   "name": "Priority Income Fund, Inc.  (PRIF-PD, PRIF-PF, PRIF-PG, PRIF-PH, PRIF-PI, PRIF-PJ, PRIF-PK, PRIF-PL)  (CIK 0001554625)",
+   "sic": "",
+   "ticker": "PRIF-PD",
+   "listed": false,
+   "last": "2023-12-22"
+  },
+  {
+   "adsh": "0001535778-24-000016",
+   "date": "2024-02-05",
+   "cik": "0001535778",
+   "name": "MSC INCOME FUND, INC.  (MSCF)  (CIK 0001535778)",
+   "sic": "",
+   "ticker": "MSCF",
+   "listed": false,
+   "last": "2024-06-27"
+  },
+  {
+   "adsh": "0001104659-24-026129",
+   "date": "2024-02-21",
+   "cik": "0001762229",
+   "name": "Yieldstreet Alternative Income Fund Inc.  (CIK 0001762229)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2024-02-21"
+  },
+  {
+   "adsh": "0001661306-24-000009",
+   "date": "2024-02-22",
+   "cik": "0001661306",
+   "name": "Hancock Park Corporate Income, Inc.  (CIK 0001661306)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2024-02-22"
+  },
+  {
+   "adsh": "0001193125-24-054315",
+   "date": "2024-03-01",
+   "cik": "0001704720",
+   "name": "Cannae Holdings, Inc.  (CNNE)  (CIK 0001704720)",
+   "sic": "5810",
+   "ticker": "CNNE",
+   "listed": true,
+   "last": "2024-03-01"
+  },
+  {
+   "adsh": "0001193125-24-067682",
+   "date": "2024-03-14",
+   "cik": "0001762562",
+   "name": "Clarion Partners Real Estate Income Fund Inc.  (CPRDX)  (CIK 0001762562)",
+   "sic": "",
+   "ticker": "CPRDX",
+   "listed": false,
+   "last": "2024-03-14"
+  },
+  {
+   "adsh": "0000950103-24-004046",
+   "date": "2024-03-20",
+   "cik": "0001464591",
+   "name": "GeoPark Ltd  (GPRK)  (CIK 0001464591)",
+   "sic": "1311",
+   "ticker": "GPRK",
+   "listed": true,
+   "last": "2024-03-20"
+  },
+  {
+   "adsh": "0001554625-24-000014",
+   "date": "2024-03-22",
+   "cik": "0001554625",
+   "name": "Priority Income Fund, Inc.  (PRIF-PD, PRIF-PF, PRIF-PG, PRIF-PH, PRIF-PI, PRIF-PJ, PRIF-PK, PRIF-PL)  (CIK 0001554625)",
+   "sic": "",
+   "ticker": "PRIF-PD",
+   "listed": false,
+   "last": "2024-03-22"
+  },
+  {
+   "adsh": "0001193125-24-084792",
+   "date": "2024-04-02",
+   "cik": "0000836412",
+   "name": "Virtus Total Return Fund Inc.  (ZTR)  (CIK 0000836412)",
+   "sic": "",
+   "ticker": "ZTR",
+   "listed": false,
+   "last": "2024-04-02"
+  },
+  {
+   "adsh": "0001140361-24-021511",
+   "date": "2024-04-24",
+   "cik": "0001436975",
+   "name": "Lightstone Value Plus REIT II, Inc.  (CIK 0001436975)",
+   "sic": "6798",
+   "ticker": "",
+   "listed": false,
+   "last": "2024-04-24"
+  },
+  {
+   "adsh": "0001104659-24-058855",
+   "date": "2024-05-08",
+   "cik": "0001762229",
+   "name": "Yieldstreet Alternative Income Fund Inc.  (CIK 0001762229)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2024-05-08"
+  },
+  {
+   "adsh": "0001104659-24-058430",
+   "date": "2024-05-08",
+   "cik": "0000865752",
+   "name": "Monster Beverage Corp  (MNST)  (CIK 0000865752)",
+   "sic": "2086",
+   "ticker": "MNST",
+   "listed": true,
+   "last": "2024-05-08"
+  },
+  {
+   "adsh": "0001104659-24-060326",
+   "date": "2024-05-13",
+   "cik": "0000879169",
+   "name": "INCYTE CORP  (INCY)  (CIK 0000879169)",
+   "sic": "8731",
+   "ticker": "INCY",
+   "listed": true,
+   "last": "2024-05-13"
+  },
+  {
+   "adsh": "0001193125-24-142266",
+   "date": "2024-05-20",
+   "cik": "0000317540",
+   "name": "Coca-Cola Consolidated, Inc.  (COKE)  (CIK 0000317540)",
+   "sic": "2086",
+   "ticker": "COKE",
+   "listed": true,
+   "last": "2024-05-20"
+  },
+  {
+   "adsh": "0001661306-24-000027",
+   "date": "2024-05-22",
+   "cik": "0001661306",
+   "name": "Hancock Park Corporate Income, Inc.  (CIK 0001661306)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2024-05-22"
+  },
+  {
+   "adsh": "0001193125-24-160671",
+   "date": "2024-06-13",
+   "cik": "0001762562",
+   "name": "Clarion Partners Real Estate Income Fund Inc.  (CPRDX)  (CIK 0001762562)",
+   "sic": "",
+   "ticker": "CPRDX",
+   "listed": false,
+   "last": "2024-06-13"
+  },
+  {
+   "adsh": "0001567925-24-000051",
+   "date": "2024-06-13",
+   "cik": "0001567925",
+   "name": "Sila Realty Trust, Inc.  (SILA)  (CIK 0001567925)",
+   "sic": "6798",
+   "ticker": "SILA",
+   "listed": true,
+   "last": "2024-06-13"
+  },
+  {
+   "adsh": "0001554625-24-000026",
+   "date": "2024-06-21",
+   "cik": "0001554625",
+   "name": "Priority Income Fund, Inc.  (PRIF-PD, PRIF-PF, PRIF-PG, PRIF-PH, PRIF-PI, PRIF-PJ, PRIF-PK, PRIF-PL)  (CIK 0001554625)",
+   "sic": "",
+   "ticker": "PRIF-PD",
+   "listed": false,
+   "last": "2024-06-21"
+  },
+  {
+   "adsh": "0001193125-24-180427",
+   "date": "2024-07-17",
+   "cik": "0001306550",
+   "name": "BlackRock Energy & Resources Trust  (BGR)  (CIK 0001306550)",
+   "sic": "",
+   "ticker": "BGR",
+   "listed": false,
+   "last": "2024-07-17"
+  },
+  {
+   "adsh": "0001193125-24-180425",
+   "date": "2024-07-17",
+   "cik": "0001332283",
+   "name": "BlackRock Enhanced Equity Dividend Trust  (BDJ)  (CIK 0001332283)",
+   "sic": "",
+   "ticker": "BDJ",
+   "listed": false,
+   "last": "2024-07-17"
+  },
+  {
+   "adsh": "0001193125-24-180429",
+   "date": "2024-07-17",
+   "cik": "0001809541",
+   "name": "BlackRock Capital Allocation Term Trust  (BCAT)  (CIK 0001809541)",
+   "sic": "",
+   "ticker": "BCAT",
+   "listed": false,
+   "last": "2024-07-17"
+  },
+  {
+   "adsh": "0001193125-24-180423",
+   "date": "2024-07-17",
+   "cik": "0001278895",
+   "name": "BLACKROCK ENHANCED CAPITAL & INCOME FUND, INC.  (CII)  (CIK 0001278895)",
+   "sic": "",
+   "ticker": "CII",
+   "listed": false,
+   "last": "2024-07-17"
+  },
+  {
+   "adsh": "0001193125-24-181056",
+   "date": "2024-07-18",
+   "cik": "0001314966",
+   "name": "BlackRock Health Sciences Trust  (BME)  (CIK 0001314966)",
+   "sic": "",
+   "ticker": "BME",
+   "listed": false,
+   "last": "2024-07-18"
+  },
+  {
+   "adsh": "0001193125-24-181053",
+   "date": "2024-07-18",
+   "cik": "0001785971",
+   "name": "BlackRock Health Sciences Term Trust  (BMEZ)  (CIK 0001785971)",
+   "sic": "",
+   "ticker": "BMEZ",
+   "listed": false,
+   "last": "2024-07-18"
+  },
+  {
+   "adsh": "0001193125-24-181052",
+   "date": "2024-07-18",
+   "cik": "0001393299",
+   "name": "BlackRock Enhanced International Dividend Trust  (BGY)  (CIK 0001393299)",
+   "sic": "",
+   "ticker": "BGY",
+   "listed": false,
+   "last": "2024-07-18"
+  },
+  {
+   "adsh": "0001193125-24-181687",
+   "date": "2024-07-19",
+   "cik": "0001768666",
+   "name": "BlackRock Science & Technology Term Trust  (BSTZ)  (CIK 0001768666)",
+   "sic": "",
+   "ticker": "BSTZ",
+   "listed": false,
+   "last": "2024-07-19"
+  },
+  {
+   "adsh": "0001193125-24-181683",
+   "date": "2024-07-19",
+   "cik": "0001320375",
+   "name": "BlackRock Enhanced Global Dividend Trust  (BOE)  (CIK 0001320375)",
+   "sic": "",
+   "ticker": "BOE",
+   "listed": false,
+   "last": "2024-07-19"
+  },
+  {
+   "adsh": "0001193125-24-181685",
+   "date": "2024-07-19",
+   "cik": "0001506289",
+   "name": "BlackRock Resources & Commodities Strategy Trust  (BCX)  (CIK 0001506289)",
+   "sic": "",
+   "ticker": "BCX",
+   "listed": false,
+   "last": "2024-07-19"
+  },
+  {
+   "adsh": "0001193125-24-182261",
+   "date": "2024-07-22",
+   "cik": "0001864843",
+   "name": "BlackRock ESG Capital Allocation Term Trust  (ECAT)  (CIK 0001864843)",
+   "sic": "",
+   "ticker": "ECAT",
+   "listed": false,
+   "last": "2024-07-22"
+  },
+  {
+   "adsh": "0001193125-24-182259",
+   "date": "2024-07-22",
+   "cik": "0001836057",
+   "name": "BlackRock Innovation & Growth Term Trust  (BIGZ)  (CIK 0001836057)",
+   "sic": "",
+   "ticker": "BIGZ",
+   "listed": false,
+   "last": "2024-07-22"
+  },
+  {
+   "adsh": "0001193125-24-182254",
+   "date": "2024-07-22",
+   "cik": "0000835948",
+   "name": "BLACKROCK MUNIVEST FUND, INC.  (MVF)  (CIK 0000835948)",
+   "sic": "",
+   "ticker": "MVF",
+   "listed": false,
+   "last": "2024-07-22"
+  },
+  {
+   "adsh": "0001104659-24-086780",
+   "date": "2024-08-07",
+   "cik": "0001762229",
+   "name": "Yieldstreet Alternative Income Fund Inc.  (CIK 0001762229)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2024-08-07"
+  },
+  {
+   "adsh": "0001661306-24-000043",
+   "date": "2024-08-22",
+   "cik": "0001661306",
+   "name": "Hancock Park Corporate Income, Inc.  (CIK 0001661306)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2024-08-22"
+  },
+  {
+   "adsh": "0001104659-24-097910",
+   "date": "2024-09-09",
+   "cik": "0001835724",
+   "name": "Zhihu Inc.  (ZH)  (CIK 0001835724)",
+   "sic": "7389",
+   "ticker": "ZH",
+   "listed": true,
+   "last": "2024-09-09"
+  },
+  {
+   "adsh": "0001193125-24-220241",
+   "date": "2024-09-17",
+   "cik": "0001762562",
+   "name": "Clarion Partners Real Estate Income Fund Inc.  (CPRDX)  (CIK 0001762562)",
+   "sic": "",
+   "ticker": "CPRDX",
+   "listed": false,
+   "last": "2024-09-17"
+  },
+  {
+   "adsh": "0001554625-24-000048",
+   "date": "2024-09-19",
+   "cik": "0001554625",
+   "name": "Priority Income Fund, Inc.  (PRIF-PD, PRIF-PF, PRIF-PG, PRIF-PH, PRIF-PI, PRIF-PJ, PRIF-PK, PRIF-PL)  (CIK 0001554625)",
+   "sic": "",
+   "ticker": "PRIF-PD",
+   "listed": false,
+   "last": "2024-09-19"
+  },
+  {
+   "adsh": "0001213900-24-081582",
+   "date": "2024-09-25",
+   "cik": "0000761648",
+   "name": "CEDAR REALTY TRUST, INC.  (CDRPB, CDR-PB, CDR-PC)  (CIK 0000761648)",
+   "sic": "6798",
+   "ticker": "CDRPB",
+   "listed": true,
+   "last": "2024-09-25"
+  },
+  {
+   "adsh": "0001535778-24-000155",
+   "date": "2024-09-26",
+   "cik": "0001535778",
+   "name": "MSC INCOME FUND, INC.  (MSCF)  (CIK 0001535778)",
+   "sic": "",
+   "ticker": "MSCF",
+   "listed": false,
+   "last": "2024-09-26"
+  },
+  {
+   "adsh": "0001213900-24-085644",
+   "date": "2024-10-04",
+   "cik": "0001840563",
+   "name": "Elevai Labs Inc.  (ELAB)  (CIK 0001840563)",
+   "sic": "2834",
+   "ticker": "ELAB",
+   "listed": true,
+   "last": "2024-10-04"
+  },
+  {
+   "adsh": "0001193125-24-237639",
+   "date": "2024-10-15",
+   "cik": "0001232860",
+   "name": "BLACKROCK MUNICIPAL INCOME FUND, INC.  (MUI)  (CIK 0001232860)",
+   "sic": "",
+   "ticker": "MUI",
+   "listed": false,
+   "last": "2024-10-15"
+  },
+  {
+   "adsh": "0001104659-24-115373",
+   "date": "2024-11-07",
+   "cik": "0001762229",
+   "name": "Yieldstreet Alternative Income Fund Inc.  (CIK 0001762229)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2024-11-07"
+  },
+  {
+   "adsh": "0001661306-24-000076",
+   "date": "2024-11-20",
+   "cik": "0001661306",
+   "name": "Hancock Park Corporate Income, Inc.  (CIK 0001661306)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2024-11-20"
+  },
+  {
+   "adsh": "0001193125-24-278197",
+   "date": "2024-12-13",
+   "cik": "0001762562",
+   "name": "Clarion Partners Real Estate Income Fund Inc.  (CPRDX)  (CIK 0001762562)",
+   "sic": "",
+   "ticker": "CPRDX",
+   "listed": false,
+   "last": "2024-12-13"
+  },
+  {
+   "adsh": "0001104659-24-129196",
+   "date": "2024-12-17",
+   "cik": "0001815849",
+   "name": "ATI Physical Therapy, Inc.  (ATIP, ATIPW)  (CIK 0001815849)",
+   "sic": "8050",
+   "ticker": "ATIP",
+   "listed": true,
+   "last": "2024-12-17"
+  },
+  {
+   "adsh": "0001554625-24-000090",
+   "date": "2024-12-23",
+   "cik": "0001554625",
+   "name": "Priority Income Fund, Inc.  (PRIF-PD, PRIF-PF, PRIF-PG, PRIF-PH, PRIF-PI, PRIF-PJ, PRIF-PK, PRIF-PL)  (CIK 0001554625)",
+   "sic": "",
+   "ticker": "PRIF-PD",
+   "listed": false,
+   "last": "2024-12-23"
+  },
+  {
+   "adsh": "0001213900-24-112873",
+   "date": "2024-12-27",
+   "cik": "0000761648",
+   "name": "CEDAR REALTY TRUST, INC.  (CDRPB, CDR-PB, CDR-PC)  (CIK 0000761648)",
+   "sic": "6798",
+   "ticker": "CDRPB",
+   "listed": true,
+   "last": "2024-12-27"
+  },
+  {
+   "adsh": "0001213900-25-000757",
+   "date": "2025-01-03",
+   "cik": "0001830081",
+   "name": "Rumble Inc.  (RUM, RUMBW)  (CIK 0001830081)",
+   "sic": "7370",
+   "ticker": "RUM",
+   "listed": true,
+   "last": "2025-01-03"
+  },
+  {
+   "adsh": "0001193125-25-002373",
+   "date": "2025-01-07",
+   "cik": "0000836412",
+   "name": "Virtus Total Return Fund Inc.  (ZTR)  (CIK 0000836412)",
+   "sic": "",
+   "ticker": "ZTR",
+   "listed": false,
+   "last": "2025-01-07"
+  },
+  {
+   "adsh": "0001839882-25-006188",
+   "date": "2025-02-03",
+   "cik": "0001710680",
+   "name": "HIGHLAND OPPORTUNITIES & INCOME FUND  (HFRO, HFRO-PA)  (CIK 0001710680)",
+   "sic": "",
+   "ticker": "HFRO",
+   "listed": false,
+   "last": "2025-02-03"
+  },
+  {
+   "adsh": "0001104659-25-015175",
+   "date": "2025-02-19",
+   "cik": "0001762229",
+   "name": "Yieldstreet Alternative Income Fund Inc.  (CIK 0001762229)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2025-02-19"
+  },
+  {
+   "adsh": "0001661306-25-000008",
+   "date": "2025-02-21",
+   "cik": "0001661306",
+   "name": "Hancock Park Corporate Income, Inc.  (CIK 0001661306)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2025-02-21"
+  },
+  {
+   "adsh": "0001140361-25-006098",
+   "date": "2025-02-26",
+   "cik": "0001309108",
+   "name": "WEX Inc.  (WEX)  (CIK 0001309108)",
+   "sic": "7389",
+   "ticker": "WEX",
+   "listed": true,
+   "last": "2025-02-26"
+  },
+  {
+   "adsh": "0001193125-25-054653",
+   "date": "2025-03-14",
+   "cik": "0001762562",
+   "name": "Clarion Partners Real Estate Income Fund Inc.  (CPRDX)  (CIK 0001762562)",
+   "sic": "",
+   "ticker": "CPRDX",
+   "listed": false,
+   "last": "2025-03-14"
+  },
+  {
+   "adsh": "0001554625-25-000017",
+   "date": "2025-03-21",
+   "cik": "0001554625",
+   "name": "Priority Income Fund, Inc.  (PRIF-PD, PRIF-PF, PRIF-PH, PRIF-PI, PRIF-PJ, PRIF-PK, PRIF-PL)  (CIK 0001554625)",
+   "sic": "",
+   "ticker": "PRIF-PD",
+   "listed": false,
+   "last": "2025-03-21"
+  },
+  {
+   "adsh": "0001193125-25-060100",
+   "date": "2025-03-21",
+   "cik": "0001785971",
+   "name": "BlackRock Health Sciences Term Trust  (BMEZ)  (CIK 0001785971)",
+   "sic": "",
+   "ticker": "BMEZ",
+   "listed": false,
+   "last": "2025-03-21"
+  },
+  {
+   "adsh": "0001641172-25-003137",
+   "date": "2025-04-08",
+   "cik": "0001080657",
+   "name": "Presidio Property Trust, Inc.  (SQFT, SQFTP, SQFTW)  (CIK 0001080657)",
+   "sic": "6798",
+   "ticker": "SQFT",
+   "listed": true,
+   "last": "2025-04-08"
+  },
+  {
+   "adsh": "0001104659-25-046118",
+   "date": "2025-05-08",
+   "cik": "0001762229",
+   "name": "Yieldstreet Alternative Income Fund Inc.  (CIK 0001762229)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2025-05-08"
+  },
+  {
+   "adsh": "0001174947-25-000805",
+   "date": "2025-05-20",
+   "cik": "0000803016",
+   "name": "CALIFORNIA FIRST LEASING CORP  (CFNB)  (CIK 0000803016)",
+   "sic": "6021",
+   "ticker": "CFNB",
+   "listed": true,
+   "last": "2025-05-20"
+  },
+  {
+   "adsh": "0001661306-25-000031",
+   "date": "2025-05-22",
+   "cik": "0001661306",
+   "name": "Hancock Park Corporate Income, Inc.  (CIK 0001661306)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2025-05-22"
+  },
+  {
+   "adsh": "0001193125-25-137833",
+   "date": "2025-06-09",
+   "cik": "0001836057",
+   "name": "BlackRock Technology & Private Equity Term Trust  (BTX)  (CIK 0001836057)",
+   "sic": "",
+   "ticker": "BTX",
+   "listed": false,
+   "last": "2025-06-09"
+  },
+  {
+   "adsh": "0001193125-25-140513",
+   "date": "2025-06-13",
+   "cik": "0001762562",
+   "name": "Clarion Partners Real Estate Income Fund Inc.  (CIK 0001762562)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2025-06-13"
+  },
+  {
+   "adsh": "0001554625-25-000047",
+   "date": "2025-06-20",
+   "cik": "0001554625",
+   "name": "Priority Income Fund, Inc.  (PRIF-PD, PRIF-PF, PRIF-PI, PRIF-PJ, PRIF-PK, PRIF-PL)  (CIK 0001554625)",
+   "sic": "",
+   "ticker": "PRIF-PD",
+   "listed": false,
+   "last": "2025-06-20"
+  },
+  {
+   "adsh": "0001140361-25-025421",
+   "date": "2025-07-10",
+   "cik": "0001941131",
+   "name": "TORO CORP.  (TORO)  (CIK 0001941131)",
+   "sic": "4412",
+   "ticker": "TORO",
+   "listed": true,
+   "last": "2025-07-10"
+  },
+  {
+   "adsh": "0001104659-25-073104",
+   "date": "2025-08-01",
+   "cik": "0000866095",
+   "name": "ABRDN JAPAN EQUITY FUND, INC.  (JEQ)  (CIK 0000866095)",
+   "sic": "",
+   "ticker": "JEQ",
+   "listed": false,
+   "last": "2025-08-01"
+  },
+  {
+   "adsh": "0001104659-25-075213",
+   "date": "2025-08-07",
+   "cik": "0001762229",
+   "name": "Yieldstreet Alternative Income Fund Inc.  (CIK 0001762229)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2025-08-07"
+  },
+  {
+   "adsh": "0001193125-25-181700",
+   "date": "2025-08-15",
+   "cik": "0002008602",
+   "name": "Franklin Lexington Private Markets Fund  (CIK 0002008602)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2025-08-15"
+  },
+  {
+   "adsh": "0001661306-25-000051",
+   "date": "2025-08-22",
+   "cik": "0001661306",
+   "name": "Hancock Park Corporate Income, Inc.  (CIK 0001661306)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2025-08-22"
+  },
+  {
+   "adsh": "0001104659-25-086677",
+   "date": "2025-09-03",
+   "cik": "0001509223",
+   "name": "Moatable, Inc.  (MTBLY)  (CIK 0001509223)",
+   "sic": "7372",
+   "ticker": "MTBLY",
+   "listed": true,
+   "last": "2025-09-03"
+  },
+  {
+   "adsh": "0001193125-25-204987",
+   "date": "2025-09-16",
+   "cik": "0001762562",
+   "name": "Clarion Partners Real Estate Income Fund Inc.  (CIK 0001762562)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2025-09-16"
+  },
+  {
+   "adsh": "0001193125-25-262287",
+   "date": "2025-11-03",
+   "cik": "0000836412",
+   "name": "Virtus Total Return Fund Inc.  (ZTR)  (CIK 0000836412)",
+   "sic": "",
+   "ticker": "ZTR",
+   "listed": false,
+   "last": "2025-11-03"
+  },
+  {
+   "adsh": "0001104659-25-107700",
+   "date": "2025-11-06",
+   "cik": "0001762229",
+   "name": "Yieldstreet Alternative Income Fund Inc.  (CIK 0001762229)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2025-11-06"
+  },
+  {
+   "adsh": "0001193125-25-282085",
+   "date": "2025-11-14",
+   "cik": "0002008602",
+   "name": "Franklin Lexington Private Markets Fund  (CIK 0002008602)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2025-11-14"
+  },
+  {
+   "adsh": "0001661306-25-000092",
+   "date": "2025-11-21",
+   "cik": "0001661306",
+   "name": "Hancock Park Corporate Income, Inc.  (CIK 0001661306)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2025-11-21"
+  },
+  {
+   "adsh": "0001193125-25-318810",
+   "date": "2025-12-15",
+   "cik": "0001762562",
+   "name": "Clarion Partners Real Estate Income Fund Inc.  (CIK 0001762562)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2025-12-15"
+  },
+  {
+   "adsh": "0001999371-25-020802",
+   "date": "2025-12-19",
+   "cik": "0000813623",
+   "name": "Total Return Securities Fund  (SWZ)  (CIK 0000813623)",
+   "sic": "",
+   "ticker": "SWZ",
+   "listed": false,
+   "last": "2025-12-19"
+  },
+  {
+   "adsh": "0001493152-25-028828",
+   "date": "2025-12-22",
+   "cik": "0001815974",
+   "name": "Anebulo Pharmaceuticals, Inc.  (ANEB)  (CIK 0001815974)",
+   "sic": "2834",
+   "ticker": "ANEB",
+   "listed": true,
+   "last": "2025-12-22"
+  },
+  {
+   "adsh": "0002051820-25-000182",
+   "date": "2025-12-29",
+   "cik": "0002051820",
+   "name": "Mount Logan Capital Inc.  (MLCI)  (CIK 0002051820)",
+   "sic": "6282",
+   "ticker": "MLCI",
+   "listed": true,
+   "last": "2025-12-29"
+  },
+  {
+   "adsh": "0001140361-25-047097",
+   "date": "2025-12-31",
+   "cik": "0001387061",
+   "name": "Lightstone Value Plus REIT V, Inc.  (CIK 0001387061)",
+   "sic": "6798",
+   "ticker": "",
+   "listed": false,
+   "last": "2025-12-31"
+  },
+  {
+   "adsh": "0001104659-26-012359",
+   "date": "2026-02-10",
+   "cik": "0001614178",
+   "name": "Yext, Inc.  (YEXT)  (CIK 0001614178)",
+   "sic": "7374",
+   "ticker": "YEXT",
+   "listed": true,
+   "last": "2026-02-10"
+  },
+  {
+   "adsh": "0001193125-26-050781",
+   "date": "2026-02-13",
+   "cik": "0002008602",
+   "name": "Franklin Lexington Private Markets Fund  (CIK 0002008602)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2026-02-13"
+  },
+  {
+   "adsh": "0001104659-26-017576",
+   "date": "2026-02-19",
+   "cik": "0001762229",
+   "name": "Yieldstreet Alternative Income Fund Inc.  (CIK 0001762229)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2026-02-19"
+  },
+  {
+   "adsh": "0001661306-26-000016",
+   "date": "2026-02-24",
+   "cik": "0001661306",
+   "name": "Hancock Park Corporate Income, Inc.  (CIK 0001661306)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2026-02-24"
+  },
+  {
+   "adsh": "0001104659-26-022652",
+   "date": "2026-03-03",
+   "cik": "0001368493",
+   "name": "Morgan Stanley China A Share Fund, Inc.  (CAF)  (CIK 0001368493)",
+   "sic": "",
+   "ticker": "CAF",
+   "listed": false,
+   "last": "2026-03-03"
+  },
+  {
+   "adsh": "0001178913-26-000759",
+   "date": "2026-03-05",
+   "cik": "0001576789",
+   "name": "Wix.com Ltd.  (WIX)  (CIK 0001576789)",
+   "sic": "7370",
+   "ticker": "WIX",
+   "listed": true,
+   "last": "2026-03-05"
+  },
+  {
+   "adsh": "0001193125-26-118703",
+   "date": "2026-03-23",
+   "cik": "0000866729",
+   "name": "SCHOLASTIC CORP  (SCHL)  (CIK 0000866729)",
+   "sic": "2731",
+   "ticker": "SCHL",
+   "listed": true,
+   "last": "2026-03-23"
+  },
+  {
+   "adsh": "0001140361-26-010925",
+   "date": "2026-03-24",
+   "cik": "0002039060",
+   "name": "Robin Energy Ltd.  (RBNE)  (CIK 0002039060)",
+   "sic": "4412",
+   "ticker": "RBNE",
+   "listed": true,
+   "last": "2026-03-24"
+  },
+  {
+   "adsh": "0000930413-26-000980",
+   "date": "2026-04-06",
+   "cik": "0000809844",
+   "name": "MFS HIGH YIELD MUNICIPAL TRUST  (CMU)  (CIK 0000809844)",
+   "sic": "",
+   "ticker": "CMU",
+   "listed": false,
+   "last": "2026-04-06"
+  },
+  {
+   "adsh": "0000930413-26-001040",
+   "date": "2026-04-13",
+   "cik": "0000847411",
+   "name": "MFS INVESTMENT GRADE MUNICIPAL TRUST  (CXH)  (CIK 0000847411)",
+   "sic": "",
+   "ticker": "CXH",
+   "listed": false,
+   "last": "2026-04-13"
+  },
+  {
+   "adsh": "0001476840-26-000044",
+   "date": "2026-05-13",
+   "cik": "0001476840",
+   "name": "Expensify, Inc.  (EXFY)  (CIK 0001476840)",
+   "sic": "7372",
+   "ticker": "EXFY",
+   "listed": true,
+   "last": "2026-05-13"
+  },
+  {
+   "adsh": "0001193125-26-225760",
+   "date": "2026-05-15",
+   "cik": "0002008602",
+   "name": "Franklin Lexington Private Markets Fund  (CIK 0002008602)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2026-05-15"
+  },
+  {
+   "adsh": "0001140361-26-021793",
+   "date": "2026-05-18",
+   "cik": "0001561032",
+   "name": "National Healthcare Properties, Inc.  (NHP, HLTC, NHPAP, NHPBP)  (CIK 0001561032)",
+   "sic": "6798",
+   "ticker": "NHP",
+   "listed": true,
+   "last": "2026-05-18"
+  },
+  {
+   "adsh": "0001104659-26-064505",
+   "date": "2026-05-20",
+   "cik": "0002031750",
+   "name": "Ares Core Infrastructure Fund  (CIK 0002031750)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2026-05-20"
+  },
+  {
+   "adsh": "0001104659-26-064497",
+   "date": "2026-05-20",
+   "cik": "0001918712",
+   "name": "ARES STRATEGIC INCOME FUND  (CIK 0001918712)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2026-05-20"
+  },
+  {
+   "adsh": "0001661306-26-000041",
+   "date": "2026-05-22",
+   "cik": "0001661306",
+   "name": "Hancock Park Corporate Income, Inc.  (CIK 0001661306)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2026-05-22"
+  },
+  {
+   "adsh": "0001104659-26-065886",
+   "date": "2026-05-26",
+   "cik": "0001692705",
+   "name": "High Templar Tech Ltd  (HTT)  (CIK 0001692705)",
+   "sic": "6199",
+   "ticker": "HTT",
+   "listed": true,
+   "last": "2026-05-26"
+  },
+  {
+   "adsh": "0001193125-26-239653",
+   "date": "2026-05-26",
+   "cik": "0001954360",
+   "name": "Crescent Private Credit Income Corp  (CIK 0001954360)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2026-05-26"
+  },
+  {
+   "adsh": "0001104659-26-068976",
+   "date": "2026-06-01",
+   "cik": "0001876006",
+   "name": "Ares Private Markets Fund  (CIK 0001876006)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2026-06-01"
+  },
+  {
+   "adsh": "0001213900-26-063179",
+   "date": "2026-06-01",
+   "cik": "0001702780",
+   "name": "Optimum Communications, Inc.  (OPTU)  (CIK 0001702780)",
+   "sic": "4841",
+   "ticker": "OPTU",
+   "listed": true,
+   "last": "2026-06-01"
+  },
+  {
+   "adsh": "0001140361-26-023437",
+   "date": "2026-06-01",
+   "cik": "0000859796",
+   "name": "JAPAN SMALLER CAPITALIZATION FUND INC  (JOF)  (CIK 0000859796)",
+   "sic": "",
+   "ticker": "JOF",
+   "listed": false,
+   "last": "2026-06-01"
+  },
+  {
+   "adsh": "0001554625-26-000011",
+   "date": "2026-06-18",
+   "cik": "0001554625",
+   "name": "Priority Income Fund, Inc.  (PRIF-PD, PRIF-PK, PRIF-PL)  (CIK 0001554625)",
+   "sic": "",
+   "ticker": "PRIF-PD",
+   "listed": false,
+   "last": "2026-06-18"
+  },
+  {
+   "adsh": "0001193125-26-280680",
+   "date": "2026-06-24",
+   "cik": "0001919369",
+   "name": "VISTA CREDIT STRATEGIC LENDING CORP.  (CIK 0001919369)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2026-06-24"
+  },
+  {
+   "adsh": "0001193125-26-313901",
+   "date": "2026-07-23",
+   "cik": "0002012139",
+   "name": "Fortress Private Lending Fund  (CIK 0002012139)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2026-07-23"
+  },
+  {
+   "adsh": "0001193125-26-351012",
+   "date": "2026-08-14",
+   "cik": "0002008602",
+   "name": "Franklin Lexington Private Markets Fund  (CIK 0002008602)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2026-08-14"
+  },
+  {
+   "adsh": "0001104659-26-099271",
+   "date": "2026-08-20",
+   "cik": "0002031750",
+   "name": "Ares Core Infrastructure Fund  (CIK 0002031750)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2026-08-20"
+  },
+  {
+   "adsh": "0001104659-26-099224",
+   "date": "2026-08-20",
+   "cik": "0001918712",
+   "name": "ARES STRATEGIC INCOME FUND  (CIK 0001918712)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2026-08-20"
+  },
+  {
+   "adsh": "0001104659-26-100002",
+   "date": "2026-08-24",
+   "cik": "0001447028",
+   "name": "Arbutus Biopharma Corp  (ABUS)  (CIK 0001447028)",
+   "sic": "2834",
+   "ticker": "ABUS",
+   "listed": true,
+   "last": "2026-08-24"
+  },
+  {
+   "adsh": "0001193125-26-368756",
+   "date": "2026-08-26",
+   "cik": "0001954360",
+   "name": "Crescent Private Credit Income Corp  (CIK 0001954360)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2026-08-26"
+  },
+  {
+   "adsh": "0001104659-26-104342",
+   "date": "2026-09-01",
+   "cik": "0001876006",
+   "name": "Ares Private Markets Fund  (CIK 0001876006)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2026-09-01"
+  },
+  {
+   "adsh": "0001104659-26-104051",
+   "date": "2026-09-01",
+   "cik": "0001661458",
+   "name": "Highlands REIT, Inc.  (CIK 0001661458)",
+   "sic": "6798",
+   "ticker": "",
+   "listed": false,
+   "last": "2026-09-01"
+  },
+  {
+   "adsh": "0001193125-26-377910",
+   "date": "2026-09-01",
+   "cik": "0001260563",
+   "name": "Virtus Dividend, Interest & Premium Strategy Fund  (NFJ)  (CIK 0001260563)",
+   "sic": "6163",
+   "ticker": "NFJ",
+   "listed": true,
+   "last": "2026-09-01"
+  },
+  {
+   "adsh": "0001104659-26-107741",
+   "date": "2026-09-15",
+   "cik": "0002094256",
+   "name": "BEACON TOPCO, INC.  (CLYD)  (CIK 0002094256)",
+   "sic": "2834",
+   "ticker": "CLYD",
+   "listed": true,
+   "last": "2026-09-15"
+  },
+  {
+   "adsh": "0001554625-26-000027",
+   "date": "2026-09-18",
+   "cik": "0001554625",
+   "name": "Priority Income Fund, Inc.  (PRIF-PD, PRIF-PK, PRIF-PL)  (CIK 0001554625)",
+   "sic": "",
+   "ticker": "PRIF-PD",
+   "listed": false,
+   "last": "2026-09-18"
+  },
+  {
+   "adsh": "0001213900-26-101507",
+   "date": "2026-09-18",
+   "cik": "0001703079",
+   "name": "XAI Floating Rate & Alternative Income Trust  (XFLT)  (CIK 0001703079)",
+   "sic": "",
+   "ticker": "XFLT",
+   "listed": false,
+   "last": "2026-09-18"
+  },
+  {
+   "adsh": "0001193125-26-400866",
+   "date": "2026-09-24",
+   "cik": "0001919369",
+   "name": "VISTA CREDIT STRATEGIC LENDING CORP.  (CIK 0001919369)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2026-09-24"
+  },
+  {
+   "adsh": "0001096906-26-001428",
+   "date": "2026-09-24",
+   "cik": "0000706698",
+   "name": "UTAH MEDICAL PRODUCTS INC  (UTMD)  (CIK 0000706698)",
+   "sic": "3841",
+   "ticker": "UTMD",
+   "listed": true,
+   "last": "2026-09-24"
+  },
+  {
+   "adsh": "0001213900-26-111186",
+   "date": "2026-10-21",
+   "cik": "0001036044",
+   "name": "INVE Technologies, Inc.  (INVE)  (CIK 0001036044)",
+   "sic": "3577",
+   "ticker": "INVE",
+   "listed": true,
+   "last": "2026-10-21"
+  },
+  {
+   "adsh": "0002077096-26-000313",
+   "date": "2026-11-12",
+   "cik": "0001823878",
+   "name": "PLAYSTUDIOS, Inc.  (MYPS)  (CIK 0001823878)",
+   "sic": "7372",
+   "ticker": "MYPS",
+   "listed": true,
+   "last": "2026-11-12"
+  },
+  {
+   "adsh": "0001193125-26-460080",
+   "date": "2026-11-13",
+   "cik": "0002008602",
+   "name": "Franklin Lexington Private Markets Fund  (CIK 0002008602)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2026-11-13"
+  },
+  {
+   "adsh": "0001104659-26-128773",
+   "date": "2026-11-17",
+   "cik": "0000930236",
+   "name": "REDWOOD TRUST INC  (RWT, RWTN, RWTO, RWTP, RWTQ, RWTS, RWT-PA)  (CIK 0000930236)",
+   "sic": "6798",
+   "ticker": "RWT",
+   "listed": true,
+   "last": "2026-11-17"
+  },
+  {
+   "adsh": "0001104659-26-130153",
+   "date": "2026-11-19",
+   "cik": "0002031750",
+   "name": "Ares Core Infrastructure Fund  (CIK 0002031750)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2026-11-19"
+  },
+  {
+   "adsh": "0001104659-26-130131",
+   "date": "2026-11-19",
+   "cik": "0001918712",
+   "name": "ARES STRATEGIC INCOME FUND  (CIK 0001918712)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2026-11-19"
+  },
+  {
+   "adsh": "0001193125-26-474906",
+   "date": "2026-11-24",
+   "cik": "0002012139",
+   "name": "Fortress Private Lending Fund  (CIK 0002012139)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2026-11-24"
+  },
+  {
+   "adsh": "0001193125-26-478486",
+   "date": "2026-11-25",
+   "cik": "0001954360",
+   "name": "Crescent Private Credit Income Corp  (CIK 0001954360)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2026-11-25"
+  },
+  {
+   "adsh": "0001193125-26-480850",
+   "date": "2026-11-30",
+   "cik": "0001726445",
+   "name": "Seer, Inc.  (SEER)  (CIK 0001726445)",
+   "sic": "3826",
+   "ticker": "SEER",
+   "listed": true,
+   "last": "2026-11-30"
+  },
+  {
+   "adsh": "0001104659-26-133776",
+   "date": "2026-12-02",
+   "cik": "0001876006",
+   "name": "Ares Private Markets Fund  (CIK 0001876006)",
+   "sic": "",
+   "ticker": "",
+   "listed": false,
+   "last": "2026-12-02"
+  },
+  {
+   "adsh": "0001140361-26-047914",
+   "date": "2026-12-14",
+   "cik": "0001819574",
+   "name": "Bark, Inc.  (BARK)  (CIK 0001819574)",
+   "sic": "5990",
+   "ticker": "BARK",
+   "listed": true,
+   "last": "2026-12-14"
+  }
+ ]
+}
